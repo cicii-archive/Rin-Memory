@@ -10,11 +10,11 @@ I’ll let my AI take it from here.
 
 ---
 
-Rin Memory is a memory engine built around the original words of a conversation.
+## Design Philosophy
 
 **When a user says “Let’s pick up where we left off on that delivery,” can the assistant remember that the requirements changed along the way?**
 
-Imagine this exchange from an earlier conversation.
+Rin Memory is a memory engine that searches the original conversation for clues. A new message can trigger retrieval before the assistant even realizes it’s missing something. Imagine this earlier exchange.
 
 > **User** — For PINE51, deliver both PDF and CSV.
 >
@@ -22,9 +22,49 @@ Imagine this exchange from an earlier conversation.
 >
 > **Assistant** — Only the PDF draft is ready. It hasn’t been accepted yet.
 
-An assistant that recalls only the first message might deliver an unwanted CSV. The second message alone leaves it guessing how much work is done. Rin keeps all three messages in chronological order. The index helps find them, and the model answering the user decides which requirements still apply.
+With only the first message, the assistant might deliver an unwanted CSV. The second alone leaves it guessing how far the PDF got. With all three, it can pick up the draft, preserve the originals, and leave final approval pending.
+
+> **Recalling an experience and correctly deciding it doesn’t apply counts as successful recall.**
+
+That’s why Rin preserves the original wording and the order of the conversation. The earlier request explains why CSV came up. The correction determines what to deliver now. We evaluate retrieval, delivery, and use separately to see where evidence went missing or how it was misapplied.
+
+## Key Features
+
+| Feature | How it helps the assistant |
+| --- | --- |
+| **Recall from the current message** | With automatic integration enabled, a user message triggers local search. Lexical matching finds exact project IDs. Optional embeddings of messages and cues help when the wording changes. |
+| **Asynchronous retrieval** | Local evidence arrives first. When further exploration is useful and authorized, a background search follows links in the event graph while the assistant works on tasks that don’t depend on the missing information. |
+| **The model chooses when to wait** | If an exact quote could change the next decision, the answering model can call `wait_for_memory()` once per turn. The default limit is 20 seconds. |
+| **Original wording and provenance** | Tags help locate evidence. The answering model gets original messages or clearly marked excerpts with speaker, time, and source information so it can check who asked for what and who changed it. |
+| **Pointer-only multi-hop search** | The search model selects message IDs for delivery or further exploration. Local code checks permissions and fetches the original text. The answering model interprets it. |
+| **Progressive delivery** | Evidence can arrive on user input, after a tool call, during an explicit wait, or when restoring context after compaction. If multi-hop search selects a message that didn’t fit in the first batch of the same turn, the next tool callback can prioritize one such message. |
+| **Retrieval diagnostics** | Local samples record candidate scores, filtering decisions, budget limits, and timing. They can help explain whether a correction ranked too low, didn’t fit in the first batch, or surfaced too late. |
 
 [Design](docs/architecture.md) · [Offline demo](examples/quickstart.py) · [API guide](src/rin2/README.md) · [Experiments and limitations](docs/evaluation.md) · [Data handling](docs/privacy.md)
+
+## How a new message brings back an earlier conversation
+
+Solid arrows show local retrieval and delivery. Dashed arrows show optional remote exploration. Both paths contribute message IDs to the same candidate pool. The answering model can pick up new evidence the next time it reads from that pool.
+
+```mermaid
+flowchart TD
+    Q(["Current message"]) --> L["Local search<br/>Text and optional vectors"]
+    L -->|"Local matches"| C["Active candidates"]
+    L -.->|"Approved matches"| H["Background search<br/>Follow the event graph"]
+    H -.->|"More IDs"| C
+    C --> D["Check access and dedupe<br/>Fetch text within budget"]
+    D -->|"Messages or excerpts"| M["Answering model"]
+    M -->|"Wait once if needed"| D
+    M --> R(["Answer the current request"])
+    classDef local fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
+    classDef remote fill:#f3e8ff,stroke:#9333ea,color:#581c87
+    classDef model fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class L,C,D local
+    class H remote
+    class M,R model
+```
+
+Suppose the first batch contains only the original delivery request and the draft status. While the assistant inspects the draft, background search finds the message canceling the CSV. The tool callback can bring that correction back. If key evidence is still missing when it’s time to deliver, the assistant can choose to wait once. A timeout doesn’t prove the requirements never changed.
 
 ## Try the offline demo
 
@@ -43,32 +83,6 @@ The demo prints the three messages shown above in their original Chinese.
 ```
 
 Try changing `PINE51` in both the stored message and the question in the [example](examples/quickstart.py). The assertions also check that messages survive a restart, projects stay isolated by default, and explicit sharing can be revoked. This demo uses lexical search alone. It prints the evidence the engine retrieved. The application integrating Rin generates the final answer.
-
-## How a new message brings back an earlier conversation
-
-```mermaid
-flowchart LR
-    A[Approved visible messages] --> B[(Original messages)]
-    B --> C[Lexical index]
-    B -. Optional .-> D[Local embeddings]
-    B -. Approved excerpts .-> E[Events and cues]
-    Q[Current question] --> F[Local search]
-    C --> F
-    D --> F
-    E -. Cue embeddings .-> D
-    F --> G[Active candidates]
-    F -. Approved search seeds .-> H[Async multi-hop search]
-    E --> H
-    H -->|Message IDs| G
-    G --> I[Check permissions and fit messages to budget]
-    B --> I
-    I --> J[Answering model]
-```
-
-- **Store first, index in the background.** Lexical search can find a message as soon as the write completes. Embeddings and the event graph can follow later.
-- **Deliver early and keep searching.** Local results arrive first. Background search follows additional clues. If key evidence is missing, the answering model can choose to wait once per turn.
-- **Keep the original wording.** DeepSeek generates tags for retrieval. The answering model receives the original messages with source references, or excerpts with their boundaries marked.
-- **Let the model rule out a memory.** An experience can come to mind and still be irrelevant to the current task. We evaluate retrieval, delivery, and use separately.
 
 ## Related Work
 

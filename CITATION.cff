@@ -1,0 +1,14 @@
+cff-version: "1.2.0"
+message: "如果你在研究或项目中使用了 Rin Memory，欢迎引用本仓库，并注明所用版本或提交号。"
+type: software
+title: "Rin Memory"
+authors:
+  - name: "cicii-archive"
+repository-code: "https://github.com/cicii-archive/Rin-Memory"
+license: Apache-2.0
+abstract: "Rin Memory 是一个保留对话原文的记忆引擎。它结合本地混合检索、事件图谱和异步多跳探索，为回答模型提供可以回查来源的对话片段。"
+keywords:
+  - agent memory
+  - episodic memory
+  - hybrid retrieval
+  - multi-hop retrieval

@@ -23,6 +23,8 @@ python -B -X utf8 -m unittest discover -s tests -t .
 | 能否区分筛选、发布和交付 | [采样](../tests/integration/test_sampling.py) |
 | 第一代的手动检索与约定关系 | [检索](../tests/legacy/test_retrieval.py)、[约定](../tests/legacy/test_decisions.py) |
 
+比较两种方案前，先核对[验收原则](design-boundaries.md#怎样判断一项改动值得保留)。每次对照都应保留反例，单列阻断验收的错误。
+
 ## 首批交付要不要先留一个位置？
 
 下面是一次历史实验的汇总。研究问题是本地首批已满时，较晚到达的多跳结果能否补全关键原文。实验固定同一批检索候选和多跳选择，在 74 道题上离线替换交付方式。58 道主试题、8 道旧段题和 8 道无答案题分别计数。输入 token 为估算均值。

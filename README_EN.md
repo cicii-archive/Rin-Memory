@@ -67,6 +67,14 @@ flowchart TD
 
 Suppose the first batch contains only the original delivery request and the draft status. While the assistant inspects the draft, background search finds the message canceling the CSV. The tool callback can bring that correction back. If key evidence is still missing when it’s time to deliver, the assistant can choose to wait once. A timeout doesn’t prove the requirements never changed.
 
+## Two engineering trade-offs
+
+**Retrieving one correction ten times still gives us one correction.** Dropping the CSV for PINE51 tells us little about the next report. Rin keeps individual experiences and leaves long-term preferences and personality traits unclassified. The trade-off is that the assistant may have to piece together a genuine habit from scattered conversations each time it matters.
+
+**The assistant can open a draft while retrieval continues. Before overwriting an original, it needs to check whether it may do so.** We let the answering model decide when to wait, knowing that some evidence will arrive too late for a quick reply. When evidence is missing, the assistant remains responsible for pausing actions that could cause harm.
+
+[Design boundaries and trade-offs (Chinese)](docs/design-boundaries.md) explains which decisions have changed, how to read the budgets, and which failures we report separately.
+
 ## Try the offline demo
 
 Run this command from the repository root with Python 3.11 or later. The demo uses only the standard library. It creates two synthetic projects in a temporary directory and cleans up when it exits. You don’t need an API key, a model download, or a desktop integration.

@@ -70,11 +70,18 @@ def _known(home, project, sid):
         return db.execute("SELECT 1 FROM sessions WHERE project=? AND sid=?", (project, sid)).fetchone()
 
 
-def _check(req, config):
+def _check(req, config, home=None):
     event = req.get("event")
     project = label(req.get("project"))
-    if project not in config["roots"] or event not in (_EVENTS | _ADMIN):
+    if event not in (_EVENTS | _ADMIN):
         raise Denied("unknown route")
+    if project not in config["roots"]:
+        if not home or not config.get("rin_roots") or not project.startswith("R"):
+            raise Denied("unknown project")
+        from .roots import enabled, connect
+        with closing(connect(home)) as db:
+            if not enabled(db, project):
+                raise Denied("inactive workspace")
     if event in _EVENTS:
         label(req.get("sid"))
     if event == "user":
@@ -110,7 +117,7 @@ def request(home, project, sid, event, **payload):
     home = Path(home).resolve()
     req = dict(project=project, sid=sid, event=event, **payload)
     config = profile(home)
-    _check(req, config)
+    _check(req, config, home)
     if event != "stop" and (home/"disabled").exists():
         raise Denied("profile suspended")
     pair = _connect(home)
@@ -184,6 +191,9 @@ class Service:
         if self.engine.graph and self.s.automatic:
             self.engine.graph.blocked = lambda: (self.shutdown.is_set() or (home/"disabled").exists()
                                                 or (home/"offline").exists())
+            if config.get("rin_roots"):
+                from .roots import offline_marker
+                self.engine.graph.offline = lambda sid: offline_marker(home, sid).exists()
         if config.get("diagnostics") and self.engine.graph:
             def audit(**meta):
                 with (home/"routes.jsonl").open("a",encoding="ascii") as f:
@@ -208,7 +218,7 @@ class Service:
         return Service._dispatch(self, req)
 
     def _dispatch(self, req):
-        event = _check(req, self.config)
+        event = _check(req, self.config, self.home)
         if event not in ("stop","inspect") and (self.shutdown.is_set() or (self.home/"disabled").exists()):
             raise Denied("profile stopped")
         p, sid = req["project"], req.get("sid")

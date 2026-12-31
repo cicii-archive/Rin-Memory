@@ -26,6 +26,38 @@ def resolve_project(config, cwd):
     return matches[0]
 
 
+def workspace(home, config, event=None):
+    """Resolve a registered project or ask once, only for a verified user submission."""
+    if config.get("rin_roots") and (not config.get("automatic") or set(config["roots"]) != {"A"}):
+        raise Denied("Rin folders require a single automatic base project A")
+    cwd = canonical(Path.cwd())
+    try:
+        return resolve_project(config, cwd)
+    except Denied:
+        if not config.get("rin_roots"):
+            raise
+    from .roots import locate, register, prompt
+    pair = locate(cwd)
+    if not pair or home.is_relative_to(pair[0]) or pair[0].is_relative_to(home):
+        raise Denied("outside Rin")
+    incoming = event and event.get("hook_event_name") == "UserPromptSubmit"
+    if incoming:
+        from .binding import source
+        sid = label(event["session_id"])
+        if (event.get("thread_id",sid) != sid or event.get("agent_id") or event.get("parent_thread_id")
+                or canonical(event["cwd"]) != cwd or not event.get("prompt")):
+            raise Denied("unverified request")
+        label(event["turn_id"])
+        source(config, cwd, sid, event)
+    project = register(home, pair, create=bool(incoming))
+    if not project:
+        if incoming:
+            prompt(home, pair[0])
+        raise Denied("pending consent")
+    config["roots"][project] = str(cwd)
+    return project
+
+
 def output(name, result):
     text = render(result)
     if not text:
@@ -79,16 +111,18 @@ def hook(home, config, project, event):
         from .binding import bind
         from .approval import allowed
         if name == "UserPromptSubmit":
-            from .engine import _SKIP
-            permitted = safe and allowed(text, "question") and not _SKIP.search(text)
+            from .engine import skip_recall
+            permitted = safe and allowed(text, "question") and not skip_recall(text)
+            from .roots import offline_marker
+            marker = offline_marker(home,sid) if config.get("rin_roots") else home/"offline"
             if not permitted:
-                (home/"offline").touch()
+                marker.touch()
         policy, capture = bind(home, config, project, sid, event)
         if name == "UserPromptSubmit":
             if permitted and policy["remote"]:
-                (home/"offline").unlink(missing_ok=True)
+                marker.unlink(missing_ok=True)
             else:
-                (home/"offline").touch()
+                marker.touch()
             epoch = policy["epoch"] if permitted and policy["remote"] else None
     try:
         counts = submit(home, project, sid, event, policy) if capture else None
@@ -119,13 +153,10 @@ def run(home, mode):
     if (home/"disabled").exists():
         return
     config = profile(home)
-    try:
-        project = resolve_project(config,Path.cwd())
-    except _ERRORS:
-        note(home,config,"entry","unknown_project",mode=mode)
-        return
     receipt = []
     def dispatch(sid,entry):
+        nonlocal project
+        project = workspace(home, profile(home))
         started = time.monotonic()
         opts = {}
         if config.get("automatic"):
@@ -133,6 +164,8 @@ def run(home, mode):
             grant = json.loads(_grant(home,sid).read_bytes())
             if grant["sid"]!=sid or grant["project"]!=project:
                 raise Denied("unbound reader")
+            if grant.get("cwd") and canonical(grant["cwd"]) != canonical(Path.cwd()):
+                raise Denied("wrong workspace")
             opts["expected_turn"] = label(grant["active_turn"])
         result = request(home,project,sid,entry,**opts)
         note(home, config, entry, result.get("status"), started=started, elapsed=round(time.monotonic()-started,3),
@@ -159,11 +192,13 @@ def run(home, mode):
         finally:
             receipt.clear()
 
+    project = None
     if mode == "hook":
         try:
             event = json.load(sys.stdin.buffer)
             if not isinstance(event,dict):
                 return
+            project = workspace(home, config, event)
             sid, result = hook(home,config,project,event)
             if result.get("batch"):
                 receipt.append((sid,result["batch"]))
@@ -172,6 +207,7 @@ def run(home, mode):
         except _ERRORS as exc:
             note(home,config,"hook","unavailable",reason=type(exc).__name__)
         return
+    # A user-level MCP server must still answer initialization outside Rin.
     for line in sys.stdin.buffer:
         try:
             reply = mcp.handle(json.loads(line),dispatch)

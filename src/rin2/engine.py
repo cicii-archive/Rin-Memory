@@ -39,6 +39,19 @@ _RENUMBER = re.compile(r"^\s*(?:更正[，,：:\s]*)?(?:编号|单号|代号|号
 _REPLY = re.compile(r"^\s*(?:好(?:的)?[，,。！!\s]|同意|可以[，,。！!\s]|就按|就这么办|不行|先别|暂缓|不同意)")
 
 
+# Only fold A-not-A at a plausible question boundary. In “摘要不要查” and
+# “费用不用查” the first 要/用 belongs to a noun, so the veto must stand.
+_RECALL_QUESTION = re.compile(
+    r"(^|[^\w]|你|您|我|我们|咱们|你们|那|现在|这次|这轮|还|到底|究竟|请问|看看|试试|一下)"
+    r"(能|要|用|可|查|搜|检索|调取|回忆|召回|看|读|读取|翻|参考|使用|调用)不\2"
+)
+
+
+def skip_recall(text):
+    # Keep scanning the whole prompt for independent vetoes, including “能不能不查”.
+    return bool(_SKIP.search(_RECALL_QUESTION.sub(r"\1\2", text)))
+
+
 @dataclass(frozen=True)
 class Ticket:
     project: str
@@ -149,7 +162,8 @@ class Engine:
 
     def _current(self, ticket):
         with self.s.lock:
-            if self.closed or time.monotonic() >= ticket.deadline or (self.graph and self.graph.blocked()):
+            if (self.closed or time.monotonic() >= ticket.deadline
+                    or (self.graph and (self.graph.blocked() or self.graph.offline(ticket.sid)))):
                 return False
             row = self.s.session(ticket.project, ticket.sid)
             return (row["generation"] == ticket.generation and row["mode"] == ticket.mode
@@ -396,7 +410,7 @@ class Engine:
         s = self.s
         if strategy not in ("mixed", "literal", "semantic") or mode not in ("all", "local", "turn", "off"):
             raise ValueError("invalid recall options")
-        if mode in ("off","turn") or not safe_text(text) or _SKIP.search(text):
+        if mode in ("off","turn") or not safe_text(text) or skip_recall(text):
             mode = "off"
         elif _LOCAL.search(text):
             mode = "local"

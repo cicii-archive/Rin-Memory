@@ -113,7 +113,7 @@ class RecoveryCases(unittest.TestCase):
                 self.assertEqual(lane.graph, [texts[0], texts[2], "OTHER54 已核对。"])
                 from rin2.service import Service
                 from types import SimpleNamespace
-                service = SimpleNamespace(config={"roots":{"A":""}}, engine=e, s=e.s)
+                service = SimpleNamespace(home=home, config={"roots":{"A":""}}, engine=e, s=e.s)
                 info = Service.dispatch(service, {"project":"A", "event":"inspect"})
                 self.assertEqual((info["ready"], info["graph_over_limit"]), (3,1))
                 self.assertEqual([tuple(r) for r in e.s.db.execute(

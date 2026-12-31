@@ -14,6 +14,8 @@ python -B -X utf8 -m unittest discover -s tests -t .
 
 | 要检查的问题 | 对应测试 |
 | --- | --- |
+| 目录首次确认、子项目归属、授权撤销与会话离线隔离 | [合成工作区](../tests/integration/test_roots.py) |
+| 区分「能不能查」与「能不能不查」，同时保留范围限制 | [查询范围](../tests/engine/test_scope.py) |
 | 来源隔离、撤销、拒绝重放与恢复 | [存储](../tests/engine/test_store.py)、[重建](../tests/engine/test_rebuild.py) |
 | 一条消息过滤后，后续消息是否仍被检查 | [采集边界](../tests/integration/test_chat_scope.py) |
 | 线索是否挤占原文候选位 | [向量检索](../tests/integration/test_cue_vectors.py) |

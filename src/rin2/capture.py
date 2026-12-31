@@ -86,7 +86,14 @@ def submit(home, project, sid, event, policy=None):
         if meta["epoch"] != _record_epoch(home, project):
             raise Denied("expired capture grant")
         path = canonical(meta["file"])
-        root = canonical(cfg["roots"][project])
+        if cfg.get("rin_roots") and project != "A":
+            from .roots import locate, register
+            root = canonical(meta["cwd"])
+            pair = locate(root)
+            if not pair or register(home, pair, create=False) != project:
+                raise Denied("changed workspace")
+        else:
+            root = canonical(cfg["roots"][project])
         if (meta["project"] != project or meta["sid"] != sid or
                 path != Path(meta["file"]) or
                 not path.is_relative_to(canonical(cfg["codex_home"])/"sessions") or
@@ -191,13 +198,13 @@ def submit(home, project, sid, event, policy=None):
                 external = False
                 if policy and policy["remote"] and policy["recall"]:
                     from .approval import allowed
-                    from .engine import _SKIP
+                    from .engine import skip_recall
                     # A reply can repeat the question. Bind it to a verified,
                     # shareable user item, including across separate callbacks.
                     scope = [turn, policy["epoch"]]
                     if phase == "user":
                         if (meta.get("submitted") == [turn, sha256(body.encode()).hexdigest(), policy["epoch"]]
-                                and not _SKIP.search(body) and allowed(body, "graph")):
+                                and not skip_recall(body) and allowed(body, "graph")):
                             meta["reply_scope"] = scope
                             external = True
                     elif meta.get("reply_scope") == scope:

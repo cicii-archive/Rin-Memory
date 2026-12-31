@@ -246,3 +246,33 @@ class Sampling(unittest.TestCase):
         for text, expected in [("我记错了", (False, False)), ("请回忆一下，你记反了", (True, True)),
                                ("不用回忆了", (False,False)), ("你还记得上次聊天吗", (True, False))]:
             self.assertEqual(signals(text), expected)
+
+    def test_indirect_corrections(self):
+        for text in (
+            "我怎么不记得自己说过要导出 CSV？", "我不记得我这样说过。",
+            "我们上次不是这么决定的。", "我们之前好像不是这样约定的呀",
+            "我印象中，好像不是这样。", "我记得不是这么回事啊",
+            "不对，我说的是文件格式。", "不对呀，我指的是另一个项目",
+            "请你再看看原文吧。", "要不你再核对一下原话？",
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(signals(text), (False, True))
+
+    def test_ordinary_questions_are_not_corrections(self):
+        for text in (
+            "我怎么不记得文件放哪了", "我不记得他说过什么", "你确定吗？",
+            "我们当初是怎么决定的？", "我印象里好像是这样。",
+            "我说的是另一件事。", "对不对，我说的是这个吗？",
+            "你再看看原文里的第二段，帮我翻译一下。", "不用再核对原话了。",
+            "你还记得我说过什么吗？", "我不记得自己说过什么了。",
+        ):
+            with self.subTest(text=text):
+                self.assertFalse(signals(text)[1])
+
+    def test_indirect_correction_in_user_batch(self):
+        self.question = "我怎么不记得自己说过要导出 CSV？"
+        self.ask()
+        batch, = self.events("batch")
+        self.assertTrue(batch["possible_correction"])
+        self.assertFalse(batch["recall_request"])
+        self.assertNotIn(self.question, json.dumps(batch, ensure_ascii=False))

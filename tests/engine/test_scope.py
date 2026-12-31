@@ -17,6 +17,31 @@ class RuleRegressionTests(unittest.TestCase):
         self.e.append("A", "authorA", [Message(1, "t1", "user", "PINE71 计划甲")])
         self.e.append("B", "authorB", [Message(1, "t2", "user", "PINE71 计划乙")])
 
+    def test_recall_questions_and_vetoes(self):
+        questions = (
+            "这次能不能召回导出计划？", "你能不能再帮我查一下",
+            "能不能检索", "能不能回忆", "那要不要查", "用不用搜", "查不查",
+            "你能不能用记忆", "可不可以调取",
+        )
+        vetoes = (
+            "不能召回", "不能再帮我查", "不要查", "不用搜", "别查", "不能用记忆",
+            "能不能不查", "能不能不要查", "能不能别再查", "能不能只看本轮",
+            "能不能查？先别查", "不要检索，你能不能回忆", "要不要查？拒查",
+            "这项功能不能查", "摘要不要查", "费用不用搜", "不查不查",
+        )
+        for i, phrase in enumerate(questions + vetoes):
+            with self.subTest(phrase=phrase):
+                sid = f"question{i}"
+                first = self.e.prompt("B", sid, "t", f"{phrase} PINE71", strategy="literal")
+                wait = self.e.wait("B", sid)
+                if phrase in questions:
+                    self.assertEqual({item["project"] for item in first["items"]}, {"A", "B"})
+                    self.assertNotEqual(wait["status"], "denied")
+                else:
+                    self.assertEqual(first["status"], "denied")
+                    self.assertEqual(wait["status"], "denied")
+                    self.assertFalse(self.e.compact("B", sid)["items"])
+
     def test_scope_through_all_entries(self):
         refusals = [
             "仅限本轮",

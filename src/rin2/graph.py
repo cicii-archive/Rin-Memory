@@ -63,6 +63,7 @@ class GraphIndex:
     audit = None
     recorder = None
     blocked = staticmethod(lambda: False)
+    offline = staticmethod(lambda sid: False)
 
     def __init__(self, store, client):
         self.store = store
@@ -84,6 +85,8 @@ class GraphIndex:
             rows = (s.db.execute(sql + " AND g.ready=0 ORDER BY g.seg", params)
                     if seg is None else s.db.execute(sql + " AND g.seg=?", (*params, seg)))
             for row in rows:
+                if self.offline(row["sid"]):
+                    continue
                 records = [r for r in s.db.execute(
                     "SELECT * FROM messages WHERE seg=? AND external ORDER BY pos", (row["seg"],))
                            if approved(s, r, "graph")]
@@ -225,7 +228,7 @@ class GraphIndex:
                 remaining = 6500
                 for mid, (root, tags) in choices.items():
                     row = s.get(project, mid, mode=mode)
-                    if not row or not approved(s, row, "candidate"):
+                    if not row or self.offline(row["sid"]) or not approved(s, row, "candidate"):
                         continue
                     if s.automatic:
                         tags = []  # Never echo untrusted, generated free text.

@@ -38,6 +38,7 @@ That’s why Rin preserves the original wording and the order of the conversatio
 | **Original wording and provenance** | Tags help locate evidence. The answering model gets original messages or clearly marked excerpts with speaker, time, and source information so it can check who asked for what and who changed it. |
 | **Pointer-only multi-hop search** | The search model selects message IDs for delivery or further exploration. Local code checks permissions and fetches the original text. The answering model interprets it. |
 | **Progressive delivery** | Evidence can arrive on user input, after a tool call, during an explicit wait, or when restoring context after compaction. If multi-hop search selects a message that didn’t fit in the first batch of the same turn, the next tool callback can prioritize one such message. |
+| **Cross-project recall** | Approved projects can share original messages while each window keeps its own active candidates. A question about an earlier export plan can reach another project. A caller can limit the same search to the current project with `mode="local"`. |
 | **Retrieval diagnostics** | Local samples record candidate scores, filtering decisions, budget limits, and timing. They can help explain whether a correction ranked too low, didn’t fit in the first batch, or surfaced too late. |
 
 [Design](docs/architecture.md) · [Offline demo](examples/quickstart.py) · [API guide](src/rin2/README.md) · [Experiments and limitations](docs/evaluation.md) · [Data handling](docs/privacy.md)
@@ -110,7 +111,7 @@ The detailed guides are currently in Simplified Chinese.
 
 This repository contains source code for research and experimentation. The second-generation engine runs independently. The Windows desktop adapter is included as a reference. The repository excludes personal configuration, an automatic installer, real conversation archives, and raw evaluation data.
 
-**Automatic desktop integration requires an initialized first-generation archive and matching workspace paths.** Check the [desktop prerequisites](src/rin2/README.md#desktop) first. Optional local semantic search uses Ollama and BGE-M3. Remote graph building and multi-hop search require separate permission and configuration. The default demo leaves these features off.
+The base desktop project needs an initialized first-generation archive and matching workspace paths. With [optional Rin folder consent](src/rin2/README.md#rin-roots), child projects share the engine without needing their own legacy archives. Approval covers future projects under the same folder. Sending excerpts to DeepSeek requires a separate opt-in. Check the [desktop prerequisites](src/rin2/README.md#desktop) first. Optional local semantic search uses Ollama and BGE-M3. Remote graph building and multi-hop search require separate permission and configuration. The default demo leaves these features off.
 
 **Known limitation.** Retrieval can miss a later correction or revocation. Before overwriting, deleting, or publishing anything, check the current authorization and the actual state of the work.
 

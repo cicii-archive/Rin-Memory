@@ -1,0 +1,8 @@
+{
+  "A": {"roots": [0, 4], "first": [[0, 0, 19], [3, 0, 13], [4, 0, 8], [5, 0, 4]], "hops": [{"offered": [0, 1, 4, 3, 5], "selected": [0, 1, 4, 3], "expand": [1], "view": null, "tokens": [524, 24]}, {"offered": [1, 0, 2], "selected": [0], "expand": [], "view": null, "tokens": [412, 12]}], "late": [[1, 0, 8]], "bytes": 1682},
+  "B": {"roots": [0, 4], "first": [[0, 0, 19], [3, 0, 13], [4, 0, 8], [5, 0, 4]], "hops": [{"offered": [0, 1, 4, 3, 5], "selected": [0, 4], "expand": [], "view": null, "tokens": [640, 15]}], "late": [], "bytes": 1316},
+  "C": {"roots": [0, 4], "first": [[0, 0, 19], [3, 0, 13], [4, 0, 8], [5, 0, 4]], "hops": [{"offered": [0, 1, 4, 3, 5], "selected": [0, 1, 4], "expand": [], "view": null, "tokens": [580, 25]}], "late": [[1, 0, 8]], "bytes": 1682},
+  "D": {"roots": [0, 4], "first": [[0, 0, 19], [3, 0, 13], [4, 0, 8], [5, 0, 4]], "hops": [{"offered": [0, 1, 4, 3, 5], "selected": [0, 1, 4], "expand": [], "view": null, "tokens": [580, 25]}], "late": [[1, 0, 8]], "bytes": 1682},
+  "old": {"roots": [0], "first": [[0, 0, 19]], "hops": [{"offered": [0, 1], "selected": [0, 1], "expand": [1], "view": null, "tokens": [357, 18]}, {"offered": [1, 0, 2], "selected": [0], "expand": [], "view": null, "tokens": [412, 12]}], "late": [[1, 0, 8]], "bytes": 891},
+  "new": {"roots": [0], "first": [[0, 0, 19]], "hops": [{"offered": [0, 1], "selected": [0, 1], "expand": [1], "view": null, "tokens": [357, 18]}, {"offered": [1, 0, 2], "selected": [0], "expand": [], "view": null, "tokens": [412, 12]}], "late": [[1, 0, 8]], "bytes": 891}
+}

@@ -2,6 +2,10 @@
 
 [首页](../README.md) / 验证　·　[设计导读](architecture.md)
 
+## 读题与复算
+
+[20 道合成题与实验过程](../benchmarks/README.md)公开了两组对照的合成历史、问题、标准证据区间和逐跳选择。可以直接[逐题查看](../benchmarks/cases/README.md)，也可以在仓库根目录运行 `python -B -X utf8 benchmarks/scoring/score.py` 离线复算。下文的 74 题与 25 题涉及私人材料，另行汇总。
+
 ## 可在副本复现的检查
 
 在仓库根目录运行。完整测试按 Windows 环境编写，部分用例会启动临时本地进程并连接回环地址。测试使用合成输入与临时库，外部模型用替身或模拟调用。NumPy 为可选依赖，缺失时跳过对应加速对照。

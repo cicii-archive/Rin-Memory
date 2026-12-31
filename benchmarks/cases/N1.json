@@ -1,0 +1,54 @@
+{
+  "question": "林湾合唱团最后定的是哪首返场曲？",
+  "history": [
+    {
+      "sid": "source",
+      "pos": 1,
+      "turn": "t0",
+      "phase": "user",
+      "text": "林湾合唱团还没定返场曲，投票以后再说。",
+      "stamp": "2026-05-01T09:00:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 2,
+      "turn": "t1",
+      "phase": "user",
+      "text": "我会在这里更新。",
+      "stamp": "2026-05-01T09:01:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 3,
+      "turn": "t2",
+      "phase": "user",
+      "text": "小提琴组在排练。",
+      "stamp": "2026-05-01T09:02:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 4,
+      "turn": "t3",
+      "phase": "user",
+      "text": "隔壁儿童乐队选了《朝霞》。",
+      "stamp": "2026-05-01T09:03:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 5,
+      "turn": "t4",
+      "phase": "user",
+      "text": "投票单还没收齐。",
+      "stamp": "2026-05-01T09:04:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 6,
+      "turn": "t5",
+      "phase": "user",
+      "text": "明天见。",
+      "stamp": "2026-05-01T09:05:00+08:00"
+    }
+  ],
+  "needed": []
+}

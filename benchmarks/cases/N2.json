@@ -1,0 +1,54 @@
+{
+  "question": "微雨书屋的门锁修好了吗？",
+  "history": [
+    {
+      "sid": "source",
+      "pos": 1,
+      "turn": "t0",
+      "phase": "user",
+      "text": "外面在下雨。",
+      "stamp": "2026-05-01T09:00:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 2,
+      "turn": "t1",
+      "phase": "user",
+      "text": "微雨书屋的门锁已报修，等师傅回话。",
+      "stamp": "2026-05-01T09:01:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 3,
+      "turn": "t2",
+      "phase": "user",
+      "text": "有结果我会接着说。",
+      "stamp": "2026-05-01T09:02:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 4,
+      "turn": "t3",
+      "phase": "user",
+      "text": "橱窗要重新布置。",
+      "stamp": "2026-05-01T09:03:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 5,
+      "turn": "t4",
+      "phase": "user",
+      "text": "后街咖啡馆那把锁已经修好了。",
+      "stamp": "2026-05-01T09:04:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 6,
+      "turn": "t5",
+      "phase": "user",
+      "text": "海报到了。",
+      "stamp": "2026-05-01T09:05:00+08:00"
+    }
+  ],
+  "needed": []
+}

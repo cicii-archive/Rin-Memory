@@ -1,0 +1,46 @@
+{
+  "question": "石桥棋社到底选谁做裁判？",
+  "history": [
+    {
+      "sid": "source",
+      "pos": 1,
+      "turn": "t0",
+      "phase": "user",
+      "text": "石桥棋社约了两位候选人，等答复。",
+      "stamp": "2026-05-01T09:00:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 2,
+      "turn": "t1",
+      "phase": "user",
+      "text": "我晚些时候再去问。",
+      "stamp": "2026-05-01T09:01:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 3,
+      "turn": "t2",
+      "phase": "user",
+      "text": "比赛是周六。",
+      "stamp": "2026-05-01T09:02:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 4,
+      "turn": "t3",
+      "phase": "user",
+      "text": "隔壁桥牌社定了小林。",
+      "stamp": "2026-05-01T09:03:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 5,
+      "turn": "t4",
+      "phase": "user",
+      "text": "只剩两天了。",
+      "stamp": "2026-05-01T09:04:00+08:00"
+    }
+  ],
+  "needed": []
+}

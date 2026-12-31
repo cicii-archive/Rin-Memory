@@ -1,0 +1,8 @@
+{
+  "A": {"roots": [6], "first": [[6, 0, 25]], "hops": [{"offered": [6, 5, 7], "selected": [6, 5], "expand": [5], "view": null, "tokens": [421, 18]}, {"offered": [5, 4, 6], "selected": [5, 6], "expand": [], "view": null, "tokens": [418, 15]}], "late": [[5, 0, 15]], "bytes": 931},
+  "B": {"roots": [6], "first": [[6, 0, 25]], "hops": [{"offered": [6, 5, 7], "selected": [6, 5], "expand": [], "view": null, "tokens": [537, 15]}], "late": [[5, 0, 15]], "bytes": 931},
+  "C": {"roots": [6], "first": [[6, 0, 25]], "hops": [{"offered": [6, 5, 7], "selected": [], "expand": [5], "view": [6, 2, 1], "tokens": [477, 32]}, {"offered": [4, 5, 6, 7], "selected": [5, 6], "expand": [], "view": null, "tokens": [532, 22]}], "late": [[5, 0, 15]], "bytes": 931},
+  "D": {"roots": [6], "first": [[6, 0, 25]], "hops": [{"offered": [6, 5, 7], "selected": [], "expand": [5], "view": [6, 2, 1], "tokens": [477, 32]}, {"offered": [0, 1, 2, 3, 4, 5, 6, 7], "selected": [0, 5, 6], "expand": [], "view": null, "tokens": [770, 25]}], "late": [[0, 0, 29], [5, 0, 15]], "bytes": 1320},
+  "old": {"roots": [6], "first": [[6, 0, 25]], "hops": [{"offered": [6, 5, 7], "selected": [6, 5], "expand": [5], "view": null, "tokens": [421, 18]}, {"offered": [5, 4, 6], "selected": [5, 6], "expand": [], "view": null, "tokens": [418, 15]}], "late": [[5, 0, 15]], "bytes": 931},
+  "new": {"roots": [6, 5], "first": [[5, 0, 15], [6, 0, 25]], "hops": [{"offered": [6, 5, 7, 0, 4], "selected": [6, 5, 0], "expand": [0], "view": null, "tokens": [545, 21]}, {"offered": [0, 1, 5, 6], "selected": [0, 5, 6], "expand": [1], "view": null, "tokens": [488, 21]}, {"offered": [1, 0, 2], "selected": [0], "expand": [], "view": null, "tokens": [419, 12]}], "late": [[0, 0, 29]], "bytes": 1226}
+}

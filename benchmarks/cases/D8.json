@@ -1,0 +1,84 @@
+{
+  "question": "石竹戏台的幕布后来用了哪一种？",
+  "history": [
+    {
+      "sid": "source",
+      "pos": 1,
+      "turn": "t0",
+      "phase": "user",
+      "text": "票已经卖完了。",
+      "stamp": "2026-05-01T09:00:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 2,
+      "turn": "t1",
+      "phase": "user",
+      "text": "石竹戏台的幕布先试深紫色，还要等彩排再决定。",
+      "stamp": "2026-05-01T09:01:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 3,
+      "turn": "t2",
+      "phase": "user",
+      "text": "我会把结果接着记下来。",
+      "stamp": "2026-05-01T09:02:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 4,
+      "turn": "t3",
+      "phase": "user",
+      "text": "前排灯要转一点角度。",
+      "stamp": "2026-05-01T09:03:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 5,
+      "turn": "t4",
+      "phase": "user",
+      "text": "昨天的背景板就很好。",
+      "stamp": "2026-05-01T09:04:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 6,
+      "turn": "t5",
+      "phase": "user",
+      "text": "边上的条幅改成了米白。",
+      "stamp": "2026-05-01T09:05:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 7,
+      "turn": "t6",
+      "phase": "user",
+      "text": "彩排结束了。",
+      "stamp": "2026-05-01T09:06:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 8,
+      "turn": "t7",
+      "phase": "user",
+      "text": "最后挂上去的是墨绿色那块，紫的退回去了。",
+      "stamp": "2026-05-01T09:07:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 9,
+      "turn": "t8",
+      "phase": "user",
+      "text": "效果很好。",
+      "stamp": "2026-05-01T09:08:00+08:00"
+    }
+  ],
+  "needed": [
+    [
+      7,
+      0,
+      20
+    ]
+  ]
+}

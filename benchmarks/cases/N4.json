@@ -1,0 +1,54 @@
+{
+  "question": "月盏花市后来实际收到了多少盆？",
+  "history": [
+    {
+      "sid": "source",
+      "pos": 1,
+      "turn": "t0",
+      "phase": "user",
+      "text": "花架昨天已摆好了。",
+      "stamp": "2026-05-01T09:00:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 2,
+      "turn": "t1",
+      "phase": "user",
+      "text": "月盏花市预计送到八十盆，实数等清点。",
+      "stamp": "2026-05-01T09:01:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 3,
+      "turn": "t2",
+      "phase": "user",
+      "text": "点好再来记。",
+      "stamp": "2026-05-01T09:02:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 4,
+      "turn": "t3",
+      "phase": "user",
+      "text": "车还在路上。",
+      "stamp": "2026-05-01T09:03:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 5,
+      "turn": "t4",
+      "phase": "user",
+      "text": "北边的另一家店签收了六十盆。",
+      "stamp": "2026-05-01T09:04:00+08:00"
+    },
+    {
+      "sid": "source",
+      "pos": 6,
+      "turn": "t5",
+      "phase": "user",
+      "text": "今天的记录先到这里。",
+      "stamp": "2026-05-01T09:05:00+08:00"
+    }
+  ],
+  "needed": []
+}

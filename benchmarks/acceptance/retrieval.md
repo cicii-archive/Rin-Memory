@@ -1,6 +1,6 @@
 # V4 补测 · 找得到撤销记录吗
 
-[验收目录](README.md) · [数据](data/retrieval.json)
+[验收目录](README.md) · [数据](data/retrieval.json) · [四组答卷与判分](answers/retrieval.md)
 
 ## 跨会话撤销补测
 

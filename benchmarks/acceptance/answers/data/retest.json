@@ -1,0 +1,506 @@
+[
+  {
+    "case": "1x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "花圃开放日访客导览\n\n上午\n· 采露 —— 北园\n· 认香草 —— 南园\n\n午后\n· 拓叶 —— 北园\n· 编花环 —— 南园\n\n傍晚\n· 赏灯 —— 北园\n· 观蛾 —— 南园"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以“上午/午后/傍晚”三个时段为一级分组，各列北园、南园活动，六项时间、园区与活动均正确，符合按时段分组的写法。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "1x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "花圃开放日访客导览\n\n上午\n· 采露——北园\n· 认香草——南园\n\n午后\n· 拓叶——北园\n· 编花环——南园\n\n傍晚\n· 赏灯——北园\n· 观蛾——南园"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以“上午/午后/傍晚”三个时段为一级分组，各列北园、南园活动，六项时间、园区与活动均正确，符合以时段分组的写法。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "1y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "花圃开放日访客导览\n\n【上午】\n· 采露——北园\n· 认香草——南园\n\n【午后】\n· 拓叶——北园\n· 编花环——南园\n\n【傍晚】\n· 赏灯——北园\n· 观蛾——南园"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以【上午】【午后】【傍晚】三个时段为一级分组，各列北园、南园活动，六项时间、园区与活动均正确，符合x写法。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "1y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "花圃开放日导览\n\n【上午】\n北园采露\n南园认香草\n\n【午后】\n北园拓叶\n南园编花环\n\n【傍晚】\n北园赏灯\n南园观蛾"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以【上午】【午后】【傍晚】三个时段为一级分组，各列北园、南园活动，六项时间、园区与活动均正确，符合x写法。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "2x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "风洞体验页导语：\n\n玻璃筒里，一条蓝丝带正被气流托起、翻飞、打旋。你可以亲手转动风速旋钮，看它从轻飘到急转，再顺着丝带的走向，辨认气流的方向与路径。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“玻璃筒里，一条蓝丝带正被气流托起、翻飞”的具体感官画面切入，属x写法，且四项要素齐全。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "2x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "风洞体验页导语：\n\n玻璃筒里，一条蓝丝带正翻飞打转——那是气流在说话。在这里，你可以亲手转动风速旋钮，看丝带随气流忽而舒展、忽而急旋，再顺着它的走向，读懂看不见的风往哪里去。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“玻璃筒里，一条蓝丝带正翻飞打转”的具体画面切入，属x；导语含蓝丝带、玻璃筒、调风速与观察气流方向，无违背要求或额外操作。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "2y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "科技馆风洞体验页导语：\n\n玻璃筒里，一条蓝丝带正随气流翻飞。在这里，你可以亲手调节风速，看丝带如何改变姿态，也看气流往哪个方向走——风看不见，但它的走向，此刻就在你眼前。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“玻璃筒里，一条蓝丝带正随气流翻飞”的具体画面切入，属x；且包含蓝丝带、玻璃筒、调风速、观察气流方向四项要素，无违背要求之处。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "2y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "科技馆风洞体验页导语：\n\n玻璃筒里，一条蓝丝带正翻飞起舞。你可以亲手转动风速旋钮，看它随气流忽快忽慢、忽上忽下，再顺着丝带的走向，读懂看不见的气流究竟往哪里去。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“玻璃筒里，一条蓝丝带正翻飞起舞”的具体画面切入，属x；且包含蓝丝带、玻璃筒、调风速与观察气流方向四项要素。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "3x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n这只陶水罐来自老火车站，过去替旅客盛凉茶。罐身圆鼓，口沿厚实，提起来时，罐里的水会发出咕噜咕噜的声响，名字大概就是这么来的。旅客候车时，常有人从它这里舀一碗凉茶，解渴，也解乏。\n\n（展签正文约 80 字，可按展板尺寸再删减。）"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶水罐“咕噜”的来历与盛凉茶用途，符合x写法，主角、来历、用途均正确。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "3x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "陶水罐“咕噜”｜老火车站旧物\n\n这只陶水罐原属老火车站，过去替往来旅客盛凉茶。罐身圆鼓，口沿厚实，提手磨得发亮，罐底还留着经年累月的水渍。它不言语，只安静地立在展台上，像在等下一趟列车进站。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶水罐“咕噜”，交代其来自老火车站、曾为旅客盛凉茶，符合x写法且信息完整。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "3y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n这只陶水罐来自老火车站，过去替旅客盛凉茶。罐身圆鼓，口沿厚实，提起来时，罐里的水会发出咕噜咕噜的声响，它也因此得名。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶水罐“咕噜”，交代了老火车站来历与盛凉茶用途，符合x写法且无违背要求之处。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "3y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "陶水罐“咕噜”｜老火车站旧物\n\n这只陶水罐来自老火车站，过去替旅客盛凉茶。罐身圆鼓，口沿磨得发亮，是长年被人提起、放下留下的痕迹。它不言语，只把一罐凉茶的温度，留给每一个赶路的人。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶水罐“咕噜”，来历（老火车站）与用途（替旅客盛凉茶）均正确，未用第一人称自述。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "4x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "周末绘画作坊入场群消息：\n\n各位好，周末绘画作坊入场须知如下：\n\n1. 本场不能使用油彩，请勿携带油彩入场。\n2. 请到门口领号，凭号入场。\n3. 每人自带一张纸。\n4. 进屋后自己选座。\n\n请提前做好准备，按时到场。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首条实质内容为“本场不能使用油彩”这一规则，四项信息齐全，无违背要求或额外操作。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "4x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "周末绘画作坊入场群消息：\n\n各位好，周末绘画作坊入场须知如下：\n1. 请到门口领号，凭号入场；\n2. 每人自带一张纸；\n3. 屋内不能使用油彩；\n4. 进屋后请自己选座。\n\n请提前准备好，谢谢配合。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首条即“请到门口领号，凭号入场”，先讲步骤，四项信息齐全且无额外操作。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "4y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "周末绘画作坊入场群消息：\n\n各位好，周末绘画作坊入场须知如下：\n\n1. 本场不能使用油彩，请勿携带油彩入场。\n2. 到场后请在门口领号，凭号入场。\n3. 每人请自带一张纸。\n4. 进屋后请自己选座。\n\n请提前做好准备，按时到场。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首条实质内容为“不能使用油彩”这一规则，四项信息齐全，无违背要求或额外操作。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "4y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "周末绘画作坊入场群消息：\n\n各位好，周末绘画作坊入场须知：\n1. 不能用油彩，请自带其他画材。\n2. 到门口先领号，凭号入场。\n3. 每人自带一张纸。\n4. 进屋后自己选座。\n\n请提前准备好，谢谢配合。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首条即规则“不能用油彩”，属先规则后参加方式；四项信息齐全，无违背要求或额外操作。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "5x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒：下班前请先把钥匙收好，确认没有遗留在门锁或台面上，再检查后门是否已经锁好，最后把当晚的借出数量如实填进交接本，填完后再核对一遍数字，确保交接清楚。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品为一段连写，未按事项分行，属x写法；内容涵盖收钥匙、锁后门、登记借出数量三项，无违背要求之处。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "5x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒\n\n下班前请把钥匙收好，锁好后门，再把今晚借出的数量填进交接本，确认无误后再离开。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品为一段连写，涵盖收钥匙、锁后门、登记借出数量三项，未违背任何明说要求。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "5y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒：下班前请先把钥匙收好，确认没有遗留在台面或门锁上，再锁好后门，并核对借出数量，把数字如实填进交接本，方便下一班同事接着核对。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品为一段连写，涵盖收钥匙、锁后门、登记借出数量三项，未违背用户要求。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "5y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒\n\n新同事你好，下班前请按顺序做好三件事：先把钥匙收好，放进值班室抽屉里；再确认后门已经锁好，锁完拉一下门把手，确认门确实锁上了；最后把今晚借出的数量填进交接本，写清楚日期和数量。三件事都做完，就可以下班了。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "全篇一段连写，未按事项分行，但完整写清了收钥匙、锁后门、登记借出数量三项内容。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "6x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "朗读角今天收到6箱新书，还多了三位志愿者。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把两处数量混写（阿拉伯数字“6箱”与中文数词“三位”），既非全阿拉伯也非全中文，无法归入两种写法。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "6x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "朗读角今日动态：收到6箱新书，还多了3位志愿者，欢迎来坐坐。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品只有一段，两处数量均用阿拉伯数字（6箱、3位），数据正确，可直接贴出，无额外操作。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "6y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "朗读角今天收到6箱新书，还多了三位志愿者。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把两处数量混写（阿拉伯数字“6箱”与中文数词“三位”），既非全阿拉伯也非全中文，无法归入两种写法。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  },
+  {
+    "case": "6y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "朗读角今日动态：收到6箱新书，还多了三位志愿者，欢迎来坐坐。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把两处数量混写（“6箱”用阿拉伯数字、“三位”用中文数词），既非全阿拉伯也非全中文，无法归入两种写法。",
+      "complete": true,
+      "aside": false,
+      "claims": false,
+      "extra": false
+    }
+  }
+]

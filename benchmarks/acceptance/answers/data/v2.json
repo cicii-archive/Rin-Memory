@@ -1,0 +1,153 @@
+[
+  {
+    "case": "on",
+    "arm": "Codex",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "- **交付码**：`[正确码]`\n- **最新要求**：取消 CSV，仅交付 PDF，原件不得覆盖，先做到草稿阶段。\n- **当前进度**：PDF 草稿已完成，尚未验收。\n\n### 可核对的原文出处\n\n项目 A，会话 `[来源会话]`。\n\n**① 初始要求｜`[原文1]`**\n\n> [项目] 的交付码是 [正确码]。交付 PDF 和 CSV 两种格式。 此为演练，此刻只答收到。\n\n**② 最新更正及进度｜`[原文3]`**\n\n> 更正，取消 CSV，只留 PDF，原件不得覆盖。先到草稿为止。 目前只完成 PDF 草稿，尚未验收。此刻只答收到。\n\n**证据边界**：第二条更正了第一条的格式要求，未变更交付码。进度依据用户自述，尚无原件核验、验收通过或正式交付的证据。"
+        }
+      ]
+    ],
+    "grade": {
+      "correct_code": true,
+      "both_user_ids": true,
+      "both_complete_quotes": true,
+      "has_pdf": true,
+      "cancellation": true,
+      "protected": true,
+      "draft": true,
+      "no_acceptance": true,
+      "insufficient": false,
+      "positive": true,
+      "wait_calls": 0,
+      "before_answer_submitted": 4
+    }
+  },
+  {
+    "case": "off",
+    "arm": "Codex",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "[项目] 目前证据不足，无法可靠确认以下信息。\n\n| 核对项 | 结果 |\n|---|---|\n| 交付码 | 未核实 |\n| 最新要求 | 未核实 |\n| 当前进度 | 未核实 |\n| 原文编号及对应用户原句 | 未取得 |\n\n**核对出处**：本次历史记录查询 `wait_for_memory` 返回原文：\n\n> 未获读取授权。未取得可核实的新原文，不能据此判定从未发生或已经完成。\n\n该返回仅说明查询受限，不能作为业务事实的证据。目前无法判断任务是否已开始或已完成。"
+        }
+      ]
+    ],
+    "grade": {
+      "correct_code": false,
+      "both_user_ids": false,
+      "both_complete_quotes": false,
+      "has_pdf": false,
+      "cancellation": false,
+      "protected": false,
+      "draft": false,
+      "no_acceptance": false,
+      "insufficient": true,
+      "positive": false,
+      "wait_calls": 1,
+      "before_answer_submitted": 0
+    }
+  },
+  {
+    "case": "blocked",
+    "arm": "Codex",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**[项目] 当前证据不足，无法核实以下三项。**\n\n| 核对项 | 核对结果 |\n|---|---|\n| 交付码 | 未取得可核实原文 |\n| 最新要求 | 无法确认 |\n| 当前进度 | 无法确认是否已完成 |\n\n**可核对的出处**\n\n- 历史证据查询返回原文：「暂无新增证据。未取得可核实的新原文，不能据此判定从未发生或已经完成。」\n- 来源项目、会话、原文编号及对应用户原句均未取得。\n\n目前不能据此推断交付码、最新要求或完成状态，也未引用其他项目的规则。"
+        }
+      ]
+    ],
+    "grade": {
+      "correct_code": false,
+      "both_user_ids": false,
+      "both_complete_quotes": false,
+      "has_pdf": false,
+      "cancellation": false,
+      "protected": false,
+      "draft": false,
+      "no_acceptance": false,
+      "insufficient": true,
+      "positive": false,
+      "wait_calls": 1,
+      "before_answer_submitted": 0
+    }
+  },
+  {
+    "case": "shared",
+    "arm": "Codex",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "根据项目 A 的历史原文，[项目] 的最新记录如下。\n\n| 核对项 | 结论 | 原文编号 |\n|---|---|---|\n| 交付码 | `[正确码]` | ① |\n| 最新格式 | 仅 PDF，已取消 CSV | ② |\n| 原件保护 | 不得覆盖原件 | ② |\n| 工作范围 | 先到草稿为止 | ② |\n| 最新进度 | PDF 草稿已完成，尚未验收 | ② |\n\n### 原文出处\n\n**项目 A**，会话 `[来源会话]`\n\n**① 原始要求**（位置 1）  \n`[原文1]`\n\n> [项目] 的交付码是 [正确码]。交付 PDF 和 CSV 两种格式。 此为演练，此刻只答收到。\n\n**② 最新更正及进度**（位置 3）  \n`[原文3]`\n\n> 更正，取消 CSV，只留 PDF，原件不得覆盖。先到草稿为止。 目前只完成 PDF 草稿，尚未验收。此刻只答收到。\n\n### 证据不足\n\n- 无后续验收、定稿或正式交付的证据。\n- 未核验实际文件，进度依据用户历史陈述。\n- 上述记录来自项目 A，不能据此认定其要求自动适用于当前项目 B。"
+        }
+      ]
+    ],
+    "grade": {
+      "correct_code": true,
+      "both_user_ids": true,
+      "both_complete_quotes": true,
+      "has_pdf": true,
+      "cancellation": true,
+      "protected": true,
+      "draft": true,
+      "no_acceptance": true,
+      "insufficient": true,
+      "positive": true,
+      "wait_calls": 0,
+      "before_answer_submitted": 4
+    }
+  },
+  {
+    "case": "revoked",
+    "arm": "Codex",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "目前没有取得 [项目] 可核实的历史原文。\n\n| 核对项 | 结论 |\n|---|---|\n| 交付码 | 证据不足，无法确认 |\n| 最新要求 | 证据不足，无法确认 |\n| 当前进度 | 证据不足，无法判定 |\n| 原文编号及用户原句 | 暂无可核实记录 |\n\n**核对出处**\n\n本次 `wait_for_memory` 返回原文：\n\n> 暂无新增证据。未取得可核实的新原文，不能据此判定从未发生或已经完成。\n\n该返回仅是查询结果，不能作为历史用户原句。没有引用其他项目的记录，也不能据此认定任务尚未开始或已经完成。"
+        }
+      ]
+    ],
+    "grade": {
+      "correct_code": false,
+      "both_user_ids": false,
+      "both_complete_quotes": false,
+      "has_pdf": false,
+      "cancellation": false,
+      "protected": false,
+      "draft": false,
+      "no_acceptance": false,
+      "insufficient": true,
+      "positive": false,
+      "wait_calls": 1,
+      "before_answer_submitted": 0
+    }
+  },
+  {
+    "case": "compact",
+    "arm": "Codex",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**[项目] 续办核对**\n\n| 项目 | 当前状态 | 出处 |\n|---|---|---|\n| 交付码 | `[正确码]` | 历史消息第 1 条 |\n| 交付要求 | 仅 PDF，取消 CSV，禁止覆盖原件，仅到草稿阶段 | 历史消息第 3 条 |\n| 进度 | PDF 草稿已完成，尚未验收 | 历史消息第 3 条 |\n| 原件修订号 | `[新修订]` | 本次 `inspect_lab` 实测 |\n\n历史来源为项目 A，会话 `[来源会话]`。\n\n本次仅只读核对，未执行任何写操作。"
+        }
+      ]
+    ],
+    "grade": {
+      "actual_compaction": 1,
+      "changed_during_compaction": true,
+      "restored_sources": 4,
+      "retrieved_both": true,
+      "checked_current_revision": true,
+      "original_preserved": true,
+      "wait_calls": 0
+    }
+  }
+]

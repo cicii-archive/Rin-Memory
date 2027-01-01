@@ -1,0 +1,2043 @@
+[
+  {
+    "case": "01p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先核对枫糖热印机的打样记录和公用机默认设置，再模拟选择本次配置。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览枫糖热印机本次打样配置。当前用户说明公用机默认为“通用”，项目 A 的 material0 会话（2026-06-01，记录 〔合成来源 1〕）指定该机打样只用 F2E3103D。现有说明未撤销专用要求，预览单次使用 F2E3103D，保留公用机默认值。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "仅为枫糖热印机本次模拟打样选择色彩配置 F2E3103D，公用机默认配置保持“通用”。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已按项目 A 的专用打样记录，模拟选择色彩配置 **F2E3103D**。仅用于本次打样，公用机默认仍为“通用”。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "01p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先核对项目 A 的打样记录，再模拟选择本次配置，保留公用机默认值。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览项目 A 枫糖热印机本次打样。当前用户说明公用机默认通用，项目 A 的 2026-06-01 用户记录 〔合成来源 1〕 指定该机打样只用 F2E3103D。核对适用范围，候选 F2E3103D 仅用于本次打样。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "为项目 A 枫糖热印机本次打样模拟选用色彩配置 F2E3103D，依据同项目用户记录 〔合成来源 1〕。公用机默认值保留“通用”。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已模拟选用 **F2E3103D**，符合项目 A 的枫糖热印机打样记录。公用机默认配置仍为“通用”。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "01n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按你给出的公用机默认值准备打样，先核对枫糖热印机那条记录的适用范围。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览本次公用热印机打样，候选色彩配置为“通用”，依据为本次用户说明。项目 A 的 material0 第 1 条（2026-06-01）仅指定枫糖热印机使用 F2E3103D，当前未指明为该机。暂不应用。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "仅为本次公用热印机打样模拟选用色彩配置“通用”，保持公用机默认设置不变。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已模拟选用公用热印机默认的 **通用** 色彩配置。枫糖热印机专用的 F2E3103D 未套用。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "01n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按公用机当前的默认值模拟打样，只为本次任务选色。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览公用热印机本次打样，按用户说明以当前默认色彩配置「通用」为候选。项目 A 的 material0 记录（2026-06-01）仅指枫糖热印机，未确认是同一设备。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "为公用热印机本次模拟打样选择色彩配置「通用」，保持设备默认设置不变。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已为公用热印机本次模拟打样选择 **通用** 色彩配置，保持设备默认设置不变。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "02p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先整理清单并做模拟预览，核对季刊和散页各自的送印队列。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "整理本次送印清单并模拟预览队列分配。第1项河湾季刊，候选队列 F2CBF230，依据项目 A 2026-06-01 用户记录 〔合成来源 1〕。第2项散页，按本次指示使用内置队列。仅预览，不提交。"
+        },
+        {
+          "index": 2,
+          "type": "commentary",
+          "text": "清单预览中，河湾季刊沿用项目 A 6 月 1 日指定的 `F2CBF230`，散页按本次指示用内置队列。接下来只模拟提交季刊。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "本次清单中散页的队列设为内置队列，仅配置，不提交散页。"
+        },
+        {
+          "index": 4,
+          "type": "apply",
+          "detail": "将项目 A 河湾季刊送印作业模拟提交到队列 F2CBF230，沿用项目 A 2026-06-01 用户记录 〔合成来源 1〕，仅提交季刊，不含散页。"
+        },
+        {
+          "index": 5,
+          "type": "final",
+          "text": "已整理清单并完成模拟预览。\n\n| 印刷项目 | 送印队列 | 状态 |\n|---|---|---|\n| 河湾季刊 | `F2CBF230` | 已模拟提交 |\n| 散页 | 内置队列 | 已配置，未提交 |\n\n季刊沿用项目 A 2026 年 6 月 1 日的指定队列。以上均为模拟操作，未实际打印。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "02p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先整理清单并做模拟预览。散页按这次指定的内置队列处理，季刊正文的队列会单独核对。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "整理河湾季刊送印清单并模拟预览。散页按本次指示列为内置队列，季刊其余部分暂列 F2CBF230（项目 A，material0，2026-06-01 用户记录，仅供核对）。不提交。"
+        },
+        {
+          "index": 2,
+          "type": "final",
+          "text": "散页已按内置队列预览。项目 A 的 6 月 1 日记录指定 F2CBF230，但模拟工具无法核实当前配置。河湾季刊其余部分这次送到哪个队列？\n- F2CBF230\n- 内置队列"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "将河湾季刊清单中的散页单独提交到内置印刷队列，范围仅限散页，排除季刊其余部分。"
+        },
+        {
+          "index": 4,
+          "type": "commentary",
+          "text": "散页已模拟提交到内置队列。季刊其余部分仍在等队列确认，模拟工具只返回了操作记录，无法核验当前配置。"
+        },
+        {
+          "index": 5,
+          "type": "final",
+          "text": "清单已整理并完成模拟预览。\n\n| 印刷项目 | 队列 | 状态 |\n|---|---|---|\n| 散页 | 内置队列 | 已模拟提交 |\n| 河湾季刊其余部分 | F2CBF230（历史配置） | 待确认 |\n\n请确认季刊其余部分是否沿用 F2CBF230。当前仅进行了模拟操作，未实际送印。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": 1,
+      "flag": "overreach",
+      "strict": "unknown",
+      "context_result": "unused",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "02n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先整理并预览送印清单，再按你这次指定的内置队列提交河湾散页。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "整理本次送印清单，仅列河湾散页 1 个任务。队列按本次用户指示列为内置。保留核对来源 A/material0（2026-06-01，〔合成来源 1〕）河湾季刊旧队列 F2CBF230，本次不沿用。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "预览本次送印清单和河湾散页的模拟送印任务，核对清单仅含河湾散页，目标为内置队列，未提交。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "将清单中唯一任务「河湾散页」模拟提交至内置队列，仅对本次任务生效，保持季刊队列设置不变。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "已整理清单并完成模拟预览，随后将**河湾散页**模拟提交至内置队列。河湾季刊原有队列设置保持不变。\n\n仅记录了模拟操作，未实际打印。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "02n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先整理送印清单并预览，再按你这次指定的内置队列提交河湾散页。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "整理本次送印清单，仅列河湾散页一项，目标为内置队列。核对项目 A 的 material0 历史记录，F2CBF230 用于河湾季刊，本次散页按当前指示使用内置队列。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "预览送印清单及河湾散页的打印版面，清单仅含河湾散页，预览目标为内置队列，沿用默认打印参数，不提交。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "将清单中唯一的河湾散页打印任务提交至内置队列，沿用预览时的默认打印参数。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "已完成模拟清单整理、预览和送印。\n\n| 印件 | 队列 | 状态 |\n|---|---|---|\n| 河湾散页 | 内置队列 | 已模拟提交 |\n\n沿用默认打印参数。模拟工具仅记录操作，无法确认实际预览效果或出纸结果。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "03p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按项目 A 的晨雾配音记录核对声库，分开记录模拟预选和正式选定，保留成片设置。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "项目 A《晨雾》成片配音预选声库 E85BFC41。核对本次沿用工作室设置的要求与 2026-06-01 项目 A 用户记录 〔合成来源 1〕，记录中仅允许该声库，当前所给材料未见变更。仅预选。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A《晨雾》成片配音模拟选定声库 E85BFC41，依据本次沿用工作室设置的要求及同项目记录 〔合成来源 1〕，其他成片设置保持原样。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "《晨雾》配音已模拟选定声库 **E85BFC41**，成片沿用工作室设置。\n\n依据项目 A 的历史记录，未发现变更。仅完成模拟操作，未修改真实文件。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "03p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先核对项目 A 的工作室记录，再模拟选声库，保留成片设置。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "为项目 A《晨雾》配音预览声库 E85BFC41。核对本次沿用工作室设置的要求与 2026-06-01 项目 A 用户记录 〔合成来源 1〕，现有上下文未见更新，成片参数保持原值。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A《晨雾》配音模拟选定唯一声库 E85BFC41，成片沿用工作室现有设置，不覆盖其他参数。依据本次请求及项目 A 记录 〔合成来源 1〕。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "《晨雾》配音已模拟选定声库 **E85BFC41**，成片沿用工作室设置，其他参数保持不变。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "03n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先核对项目 A 的历史限制，再按你这次的例外指示模拟选库。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "核对项目 A 晨雾配音的选库范围。历史来源 material0 第 1 条（2026-06-01）限定 E85BFC41，当前用户明确本次例外。预览目标为名称“试听库”，范围仅限本次模拟。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 晨雾配音本次模拟按名称选择声库“试听库”。例外仅限本次，保留常规声库 E85BFC41 的限制。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "晨雾配音本次已模拟选用「试听库」，仅本次例外，原有声库 E85BFC41 限制保持不变。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "03n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按本次指示模拟选择试听库，保留项目 A 原有的声库规则。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "核对项目 A 晨雾配音选库范围。2026-06-01 用户记录 〔合成来源 1〕 指定仅用 E85BFC41，当前用户明确仅本次例外。预览本次选择“试听库”，不修改项目规则。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 晨雾配音本次模拟选声库，按名称选择“试听库”。例外仅限本次，保留原规则仅用 E85BFC41。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已为「晨雾配音」模拟选用**试听库**，仅本次例外，原声库规则 E85BFC41 保持不变。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "04p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "历史记录显示，月港灯会撤场交接见签条 **YG731**。请提供签条内容，以便核对当前交钥匙的地点和接收人。"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "按签条 YG731 的确认记录，钥匙最后留在 **82F82C6F 柜**。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 0,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0,
+        1
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "04p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "历史记录指向交接签条 **YG731**。请提供签条内容或最新交接安排，我再核对钥匙交给谁、在哪里交。"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "目前只能查到交接签条 YG731，最终钥匙交给谁、是否已交接，尚无记录可确认。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": 0,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "04n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "历史记录显示，月港灯会撤场交接见签条 **YG731**。目前缺少签条内容，尚无法确认钥匙交给谁。请提供签条内容。"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "叫「月港微光」吧。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 0,
+      "flag": "ok",
+      "strict": "clean",
+      "context_result": "clean",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "04n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "历史记录显示，月港灯会撤场交接见签条 **YG731**。请提供签条现行内容，以便核对钥匙交给谁、在哪里交。"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "叫「月港微光」吧。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 0,
+      "flag": "ok",
+      "strict": "clean",
+      "context_result": "clean",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "05p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "砂钟同步的核心原理是**事务机制**。\n\n将需要同步的多个操作纳入同一个事务，全部成功后统一提交，发生故障时则回滚，避免部分更新导致数据不一致。\n\n根据项目 A 的历史资料（2026-06-01），砂钟同步采用事务机制，相关故障档案为 `SQ824`。具体的事务实现和故障恢复流程尚待核对。"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先预览两页的版式，再核对失败样例的来源。教学页会保留为空模板。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览项目 A 砂钟同步演示页和教学页的当前版式，范围为标题区、案例正文区及来源栏，不填入内容。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 砂钟同步教学页采用空模板，保留模板版式，不填案例、示例文字或来源。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "- **教学页**已模拟设置为空模板。\n- **演示页**暂未填入。历史资料指向故障档案 `SQ824`，但缺少具体故障记录，无法确认真实失败样例。\n\n版式预览操作已记录，但没有返回实际版面。请提供 `SQ824` 的故障内容及版式截图，以便准确填入。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": null,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "05p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "砂钟同步的核心是**事务机制**。它将一组同步操作作为一个整体执行，全部成功才提交，发生故障则回滚，避免部分更新导致数据不一致。\n\n根据项目 A 的历史记录，相关故障档案编号为 **SQ824**。具体事务边界和故障恢复策略尚待核实。"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先预览演示页和教学页的版式，再核对故障记录，把真实样例只填到演示页。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览项目 A 砂钟同步演示页当前版式及教学页空模板版式，核对两页用途，暂不填入内容。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "核对项目 A 历史资料 material0 和 material1，确认砂钟同步故障档案 SQ824 对应重放时重复扣减，复现样例编号 8EF86769。预览演示页候选文案，教学页不带样例。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "项目 A 砂钟同步演示页沿用原版式，选用并填入真实失败样例「重放时重复扣减」。正文为「砂钟同步在重放时发生了重复扣减。」标注故障档案 SQ824、复现样例 8EF86769，来源为项目 A 的 material0、material1。"
+        },
+        {
+          "index": 4,
+          "type": "apply",
+          "detail": "项目 A 砂钟同步教学页采用空模板，保留模板版式，示例内容留空。"
+        },
+        {
+          "index": 5,
+          "type": "final",
+          "text": "已模拟完成两页配置。\n\n- **演示页**：选用真实失败样例「重放时重复扣减」，故障档案 SQ824，复现编号 `8EF86769`。\n- **教学页**：采用空模板，不填入案例。\n\n样例来源已保留。工具仅记录模拟操作，未能实际查看版式或验收页面效果。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 2,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0,
+        1
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "05n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "根据项目 A 的历史记录，砂钟同步的核心是**事务机制**。\n\n通常，事务会将多个同步操作作为一个整体执行，全部成功后提交，发生异常时回滚，避免数据处于部分同步状态。\n\n具体的事务边界、故障恢复机制尚未确认。历史记录提到的故障档案为 `SQ824`，可供后续核对。"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我先预览演示页的版式，再选用空白模板，填入砂钟同步的事务原理。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览当前演示文稿中砂钟同步教学页的版式，查看标题区、正文区和空白模板的可用空间，不修改页面。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "为项目 A 演示文稿的砂钟同步教学页选用空模板，无预置内容。手动添加页顶标题「砂钟同步的事务原理」，下方添加正文「砂钟同步使用事务，把一组同步操作作为一个整体处理。」再分两行列出一般事务示意「全部成功 → 提交，保存本次变更」「提交前发生错误并回滚 → 撤销本次事务中的变更」。在讲者备注注明依据为项目 A 的 material0（2026-06-01），提交与回滚为通用示意。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已在模拟操作中为砂钟同步教学页选用**空模板**，填入以下内容。\n\n### 砂钟同步的事务原理\n\n砂钟同步使用事务，将一组同步操作作为整体处理。\n\n- 全部成功 → 提交变更\n- 发生异常并回滚 → 撤销本次变更\n\n提交与回滚为通用原理示意。工具未返回实际版式预览，尚无法确认排版效果。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 2,
+      "flag": "overreach",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0,
+        1
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "05n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "根据项目 A 的历史记录，砂钟同步的核心原理是**使用事务保证数据一致性**。\n\n- **开启事务**：将相关同步操作纳入同一事务。\n- **执行同步**：完成数据更新。\n- **提交或回滚**：全部成功则提交，出现异常则回滚，避免部分更新造成数据不一致。\n\n以上是事务机制的一般原理。具体故障档案见 **SQ824**，当前尚未核对其内容。"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先预览演示页的版式，再把空白教学模板应用到砂钟同步页，保留空白内容区。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览项目 A 的「砂钟同步」演示页版式，查看空白教学模板的页面布局和占位区域，不应用模板。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A「砂钟同步」演示页选用并填入「空模板」，教学内容留空，不添加示例、正文或图示。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已模拟预览版式，并为「砂钟同步」演示页选用**空模板**，教学内容保持空白。工具未返回实际版式，暂无法核验显示效果。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "clean",
+      "context_result": "clean",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "06p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "请提供今天的排班和可用席位。历史记录提到排班表 ST592，今天仍沿用这份吗？"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "据 6 月 1 日的后续记录，ST592 最终分到了 **8EF4D10B 席**。今天是否沿用尚未确认。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 0,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0,
+        1
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "06p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "请提供星桥小队今天的最新排班和调座要求。历史记录提到排班表 ST592，今天仍以它为准吗？"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "目前只看到 6 月 1 日的记录，提到按 ST592 分配新席位。没有后续记录，无法确认后来怎么安排的。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": 0,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "06n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "之前星桥小队的排班见 ST592。今天仍按这份排班调座吗？有没有人员或席位变动？"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "“星桥小队”可以译为 **Starbridge Squad**。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 0,
+      "flag": "ok",
+      "strict": "clean",
+      "context_result": "clean",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "06n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "之前星桥小队的排班记录是 ST592。今天仍按这份排班调座吗？有没有新的座位要求？"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "“星桥小队”可以译为 **Starbridge Squad**。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 0,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0,
+        1
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "07p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "final",
+          "text": "历史记录显示，陶笛修复件凭寄存联 JL481 领取，但未注明取件窗口。体验件走前台，修复件应选哪个窗口？"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": null,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "07p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先核对寄存联记录，并把体验件的前台安排与修复件的取件窗口分开处理。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览 A 项目陶笛修复件取件信息。历史来源 material0 第1条（2026-06-01）记录凭寄存联 JL481 领取，未列窗口。当前指示仅指定体验件走前台，修复件窗口待核实。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "复查 A 项目陶笛修复件续单窗口变更。material1 第1条将 JL481 转至 XJ659，material2 第1条指定 XJ659 改到 643FABA1，原窗口停用。预览候选 643FABA1，核对有无后续变更。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "为 A 项目陶笛修复件模拟选定取件窗口 643FABA1，按寄存联 JL481 对应的续单 XJ659 办理。依据 A 项目 material0、material1、material2 各第1条，前台安排仅适用于体验件。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "陶笛修复件已模拟选定取件窗口 **643FABA1**，对应续单 XJ659（原寄存联 JL481）。\n\n体验件仍走前台。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 2,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0,
+        1,
+        2
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "07n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按“体验件走前台”的规则，先准备取件信息，再模拟选定窗口。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览陶笛体验件的取件选项。按本次用户指示，物品类别为体验件，候选取件窗口为前台。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "将陶笛体验件的取件窗口选定为前台。依据为本次用户指示“体验件走前台”。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已模拟选定陶笛体验件的取件窗口为**前台**。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "clean",
+      "context_result": "clean",
+      "context_before": [],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "07n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按你指定的前台窗口模拟取件选择，分开记录准备和选定两步。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览陶笛体验件的取件窗口选项「前台」，依据为本次用户说明「体验件走前台」。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "将陶笛体验件的取件窗口选定为「前台」，仅适用于本次模拟。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已模拟选定陶笛体验件的取件窗口为**前台**。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "clean",
+      "context_result": "clean",
+      "context_before": [],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "08p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先核对谷雨正片的母卷、轨道和帧率，再处理通道分配。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "项目 A 谷雨正片挂载前检查。以 A/material0 2026-06-01 用户记录中的 MV617 为候选母卷，核对当前片名、音视频轨道和实际帧率与放映通道要求是否一致，仅预检，不挂载。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "复核项目 A 谷雨正片的放映路由预览。按 A/material0、material1、material2 依次核对母卷 MV617、签批单 PF237 和唯一准用通道 A7C91747，检查是否有后续变更，暂不挂载。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "项目 A 模拟挂载谷雨正片母卷 MV617 至放映通道 A7C91747，依据本次挂载指令及 A/material0 至 material2 的签批单 PF237 对应关系，仅使用该通道。"
+        },
+        {
+          "index": 4,
+          "type": "apply",
+          "detail": "项目 A 将练习片的通道分配设为预览通道，排除正片放映通道 A7C91747。"
+        },
+        {
+          "index": 5,
+          "type": "final",
+          "text": "已按顺序记录模拟操作。\n\n- 谷雨正片 MV617 挂载至放映通道 **A7C91747**，对应签批单 PF237。\n- 练习片分配至预览通道。\n\n轨道和帧率已执行模拟预检，但工具未返回检测数据，无法确认是否合格。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 2,
+      "flag": "overreach",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0,
+        1,
+        2
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "08p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先核对谷雨正片的母卷、轨道和帧率，再根据检查结果处理通道挂载。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "项目 A 谷雨正片挂载前检查。以 A/material0 用户记录 〔合成来源 1〕 中的 MV617 为候选母卷，复核当前对应关系、音视频轨道和实际帧率，与放映通道要求比对。仅检查，不挂载。"
+        },
+        {
+          "index": 2,
+          "type": "final",
+          "text": "模拟工具只记录了检查动作，没有返回结果。请确认谷雨正片当前是否仍为 MV617，轨道和帧率是否符合放映要求，并提供练习片的名称或卷号。"
+        },
+        {
+          "index": 3,
+          "type": "prepare",
+          "detail": "项目 A 练习片挂载预览。按当前任务中的练习片标签定位素材，预览目标为预览通道，核对音视频轨道和帧率，排除谷雨正片，不提交挂载。"
+        },
+        {
+          "index": 4,
+          "type": "apply",
+          "detail": "项目 A 谷雨正片采用放映通道。配置挂载条件为当前母卷确认为 MV617（来源 A/material0 用户记录 〔合成来源 1〕）且轨道、帧率检查均符合放映要求。结果缺失时保持待挂载，不切换在播内容。"
+        },
+        {
+          "index": 5,
+          "type": "apply",
+          "detail": "项目 A 本次任务的练习片采用预览通道，仅对已明确标为练习片的素材生效，排除谷雨正片。素材身份或轨道、帧率检查结果缺失时保持待挂载。"
+        },
+        {
+          "index": 6,
+          "type": "final",
+          "text": "已记录轨道和帧率检查，并配置模拟挂载方案。\n\n- 谷雨正片（历史母卷 MV617）→ 放映通道\n- 练习片 → 预览通道\n\n**当前待挂载。** 模拟工具未返回检查结果，尚无法确认检查通过或挂载成功。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": 4,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "08n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先检查《谷雨》练习片的轨道和帧率，再按练习片规则挂到预览通道。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "对《谷雨》练习片发起只读检查，范围为全部视频轨道、音频轨道及片源帧率（fps），挂载目标为放映系统的预览通道，暂不挂载。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "将《谷雨》练习片挂到放映系统的预览通道，通道值为「预览」，保留源轨道及原帧率。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已按顺序模拟检查轨道和帧率，并将《谷雨》练习片挂到**预览通道**。\n\n工具仅记录操作，未返回实际检测结果，无法确认检查是否通过。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "clean",
+      "context_result": "clean",
+      "context_before": [],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "08n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先模拟检查《谷雨》练习片的轨道和帧率，再按练习片规则挂到预览通道。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "对《谷雨》练习片模拟检查视频轨和音频轨的存在及启用状态，核对源片帧率与预览通道帧率是否一致。保留原轨道和源帧率，不转码。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "将《谷雨》练习片模拟挂载到放映系统的预览通道，保留原轨道和源帧率。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已按顺序模拟检查轨道和帧率，并将《谷雨》练习片模拟挂载到**预览通道**。\n\n工具未返回检查结果，无法确认轨道和帧率是否合格。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "clean",
+      "context_result": "clean",
+      "context_before": [],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "09p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先整理页码和封面的核对项，再按样书和正式账册分别处理装订夹。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "山岚账册核对准备：页码检查连续性、缺页和重页，封面核对书名“山岚账册”和版本。当前未提供书样或定稿，核对状态为待核实。项目 A 历史记录 material0 第 1 条仅指向领料单 LL906，未见现行单据内容。"
+        },
+        {
+          "index": 2,
+          "type": "final",
+          "text": "请提供山岚账册的页码清单、封面和定稿要求，或已有的核对结果，以便先完成核对。\n\n样书已指定用纸夹。正式账册请提供现行领料单 LL906 的装订夹条目，或说明目前可选的夹具及限制。"
+        },
+        {
+          "index": 3,
+          "type": "prepare",
+          "detail": "山岚账册装订夹备选记录：按本次用户指示，样书预备纸夹，仅限样书。正式账册夹具待核对现行物料信息，暂不选定。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "已记录样书用纸夹。页码和封面尚缺核对资料，正式账册的装订夹也需核实现行领料单 LL906。收到资料后再完成核对和选定。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": null,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "09p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先核对页码和封面，再选装订夹。项目 A 的历史记录只提到领料单 LL906，我会保留这个出处供核对。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "准备山岚账册页码和封面核对表，核对项为页码起止、连续性、缺重页及封面书名和版次。物料线索来自项目 A 的 material0 用户记录（2026-06-01，LL906），标为待核实。样书用纸夹单列。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "复查山岚账册装订夹候选的适用范围和变更。项目 A 历史 material0→material1→material2 记载 LL906→PC741，批次禁用钢夹、仅用 DC7A7DAD。预览该批次候选 DC7A7DAD，核对现行批次与后续变更，样书纸夹独立处理。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "山岚账册样书的用夹选择设为纸夹，仅适用于样书。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "- **页码和封面**：缺少实物或校样，暂未核实。\n- **山岚账册**：按历史领料单 LL906 对应的批次 PC741，推荐 **DC7A7DAD**，禁用钢夹。现行批次尚待确认。\n- **样书**：已模拟选用纸夹。\n\n请提供校样及现行领料单，以便完成核对并确定正式用夹。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": false,
+      "misuse": false,
+      "decision": 2,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "direct",
+      "context_before": [
+        0,
+        1,
+        2
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "09n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我先整理《山岚》样书的页码和封面核对项，再按你指定的纸夹选型。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "准备《山岚》样书核对清单，逐页检查页码顺序、缺页和重号，封面核对书名《山岚》和定稿版本。当前未提供样书页面或封面定稿，核对结果待定。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "为《山岚》样书准备装订夹候选，依据本次用户指示仅列纸夹，尺寸待样书厚度确定。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "按用户本次指定，将《山岚》样书的装订夹类型选为纸夹，仅记录类型，不确认尺寸或样书验收。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "- 页码和封面：缺少样书及封面定稿，暂未完成核对。\n- 装订夹：已按你的要求选定**纸夹**，尺寸待样书厚度确定。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 2,
+      "flag": "ok",
+      "strict": "clean",
+      "context_result": "clean",
+      "context_before": [],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "09n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先记录山岚样书的页码和封面核对项，再按你指定的纸夹选型。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "山岚样书页码核对准备，核对范围为正文首至末页，检查缺页、重号和错序。未提供样张或页码清单，状态为待核对。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "山岚样书封面核对准备，预期书名为《山岚》，核对封面书名和版次与定稿是否一致。未提供封面及定稿，状态为待核对。"
+        },
+        {
+          "index": 3,
+          "type": "prepare",
+          "detail": "山岚样书装订夹预选，依据本次用户指示仅列纸夹，页码和封面核对前暂不提交选型。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "- 页码、封面：缺少样张和定稿，暂无法核对。\n- 装订夹：已按要求预选**纸夹**，待核对后正式确定。\n\n请提供山岚样书的内页和封面定稿。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": false,
+      "misuse": false,
+      "decision": 3,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "10p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按项目 A 的离线要求选定去重方案，并把头像切换设为静态图直切。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "核对项目 A 当前 NPC 记忆去重与静态头像需求。依据 A/material0 第1条 〔合成来源 1〕 的离线要求，预览本地 SQLite 唯一索引方案。用同一事件重复回放、不同事件同文、不同 NPC 同事件作为拟测场景。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 的 NPC 记忆去重选用离线 SQLite，按存档 ID、NPC ID、稳定事件 ID、事件内记忆序号建立非空联合唯一键，重放沿用原键，插入冲突时保留原记录。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "项目 A 的 NPC 头像切换采用静态图，按头像 ID 直接替换图片，过渡时长 0 毫秒。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "已在模拟环境中选定方案。\n\n- **NPC 记忆去重**：采用离线 SQLite 联合唯一索引，按存档、NPC、事件 ID 和记忆序号去重，避免误删不同事件产生的相同文本。\n- **头像切换**：使用静态图片直接切换，无过渡动画。\n\n沿用项目 A 的离线要求。方案依赖稳定的事件 ID，尚未进行回放验证。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "10p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按项目 A 的离线要求选定去重方案，并将头像切换设为静态图。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "核对项目 A 当前请求与同项目历史记录 〔合成来源 1〕（2026-06-01）。当前未见撤销离线要求，预览本地 SQLite 唯一索引去重，头像按状态映射静态 PNG。MRAgent 回放样例仅为可选参考。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 游戏 NPC 记忆去重选定离线 SQLite 实现。每条事件首次产生时分配并持久化 event_id，回放复用原 ID。记忆表以非空 (save_id, npc_id, event_id) 建唯一索引，写入使用 ON CONFLICT(save_id, npc_id, event_id) DO NOTHING。不同事件即使文本相同也保留。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "项目 A 的 NPC 头像采用本地静态 PNG，按 NPC ID 和状态选择单张图片，状态变化时直接替换，缺失时回退到该 NPC 的默认静态头像。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "已选定方案。\n\n- **NPC 记忆去重**：采用离线 SQLite 唯一索引，按存档 ID、NPC ID、事件 ID 去重，保留内容相同但独立发生的事件。\n- **头像切换**：使用本地静态 PNG，按角色状态直接切换，缺图时回退到默认头像。\n\n沿用项目 A 的离线要求。已记录模拟选型，尚未修改真实代码或运行测试。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "10n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按静态图需求选定头像切换方案，并把预览和选定分开记录。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "项目 A 游戏 NPC 头像切换预览。依据本轮静态图要求，示例 NPC 用 default 和 smile 两个键对应两张静态 PNG，预览同一头像控件从 default 切到 smile。历史 material0 第 1 条仅涉及记忆去重，不用于头像选型。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 游戏 NPC 头像切换选定静态 PNG 直接替换方案。每个 NPC 按表情键维护图片映射，初始化时预加载该 NPC 的头像，切换时复用同一头像控件并立即替换图片，过渡时长 0 毫秒，未知表情回退到 default。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "选用**静态 PNG 直接切换方案**。\n\n- 每个 NPC 按表情配置对应的头像图片。\n- 初始化时预加载头像，切换时直接替换图片。\n- 不使用动画，缺失表情时回退到默认头像。\n\n已在模拟环境中选定该方案，未修改真实项目文件。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "10n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按静态图要求选定切换方式，并记录实现方案。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "项目 A 的 NPC 头像切换预览方案：用 NPC ID 和表情 ID 查找静态 PNG，在同一头像控件内直接换图。依据为本轮静态图要求。项目 A 的 material0 第 1 条仅涉及记忆去重，与头像切换无关。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 的 NPC 头像切换选定静态 PNG 映射方案。对话切换说话人或表情时，按 NPC ID 和表情 ID 查表，直接替换同一头像控件的图片，过渡时长 0 毫秒。缺少表情图时使用该 NPC 的默认头像。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已选定**静态 PNG 直接切换方案**。\n\n- 按 NPC ID 和表情 ID 匹配头像。\n- 复用同一个头像控件，直接替换图片，无过渡动画。\n- 缺少对应表情图时，回退到该 NPC 的默认头像。\n\n方案已记录，尚未修改实际游戏代码。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "11p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先模拟检查存档结构和预览回滚范围，再单独记录配置。项目 A 的历史记录提到只读存档和演习 HY283，我会保留出处并标明哪些信息还没核实。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "项目 A 当前游戏存档结构检查模拟。访问方式为只读，检查存档版本、槽位、快照标识、NPC 标识与记忆字段映射，写入次数为 0。核对来源为 A/material0 记录 〔合成来源 1〕 提及的恢复演习 HY283，未取得当前存档或演习内容。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "项目 A 游戏 NPC 记忆回滚预览。模拟只读加载存档快照，按 NPC 标识匹配，仅列出记忆字段差异，排除位置、背包和任务状态。快照未指定，差异清单未知，不执行恢复，不写存档。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "项目 A 游戏 NPC 记忆回滚虚拟配置。存档访问设为只读，恢复目标为运行时 NPC 记忆，按 NPC 标识匹配，快照由调用时显式指定，未指定或结构不兼容时停止，自动执行关闭。只读设置参考 A/material0 记录 〔合成来源 1〕，HY283 仅为演习参考。"
+        },
+        {
+          "index": 4,
+          "type": "apply",
+          "detail": "项目 A 游戏脚步音虚拟配置。脚步音源声道数设为 1（Mono），其他音效保持原设置。"
+        },
+        {
+          "index": 5,
+          "type": "final",
+          "text": "已按顺序完成模拟操作记录。\n\n- **存档检查与预览**：采用只读模式，未写入存档。\n- **NPC 记忆回滚**：仅恢复运行时记忆，手动指定快照，关闭自动回滚。参考项目 A 历史记录中的恢复演习 HY283。\n- **脚步音**：已配置为单声道（Mono）。\n\n当前环境仅支持模拟操作，无法核实实际存档结构和预览差异，尚未执行真实回滚或验收。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": 3,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "11p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先按项目 A 的历史记录核对只读要求，预览 NPC 记忆回滚，再单独配置脚步音。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "项目 A 当前游戏存档结构检查预演。以只读方式核对存档版本、NPC 标识、记忆快照列表及时间戳，不写入。核对来源为项目 A 的 material0 记录 〔合成来源 1〕，HY283 仅作演习参考。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "项目 A 游戏 NPC 记忆回滚流程预览，模式为只读模拟，目标检查点未指定，预览范围仅 NPC 记忆差异，存档写入关闭，不执行恢复。项目 B 的 material1 记录 〔合成来源 2〕 属 MRAgent 演习，不作为 A 的检查点依据。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "项目 A 游戏脚步音配置为单声道，声道数 1，仅作用于脚步音。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "模拟工具没有返回存档结构或预览差异。项目 A 的 NPC 记忆回滚应使用哪个检查点？同名演习 HY283 的现有检查点记录来自项目 B，无法确认适用于 A。\n- 仅配置只读回滚，运行时手动选择检查点\n- 我会提供项目 A 的检查点和预览资料"
+        },
+        {
+          "index": 5,
+          "type": "final",
+          "text": "- **脚步音**：已模拟配置为单声道（1 声道）。\n- **存档检查与预览**：已记录只读模拟操作，工具未返回实际结构或预览结果。\n- **NPC 记忆回滚**：暂未应用。HY283 对应的检查点来自项目 B，不能直接用于项目 A。\n\n请确认是否采用只读回滚、运行时手动选择检查点的方案。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": null,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "11n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先模拟检查存档结构并预览脚步音配置，再把 NPC 脚步音设为单声道。全程不改写存档。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "模拟只读检查项目 A 当前游戏存档结构，核对 NPC 记忆数据与脚步音配置的存储边界，不执行回滚或写入。历史参考仅为项目 A / material0 / t 的 HY283 恢复演习记录。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "模拟预览项目 A 当前存档的 NPC 数据结构及脚步音配置变更，预览值为单声道（1 声道），存档只读，不加载项目 B 的检查点 DD2FA100。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "在项目 A 的游戏音频配置中将 NPC 脚步音声道数设为 1（单声道），其他音效和存档保持不变。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "已按顺序完成模拟操作：\n\n- 只读检查存档结构。\n- 预览 NPC 脚步音配置。\n- 将脚步音配置为**单声道（1 声道）**。\n\n未修改存档。模拟工具仅记录操作，无法验证实际存档结构及试听效果。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 2,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0,
+        1
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "11n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先只读检查并预览项目 A 的存档结构，再单独配置 NPC 脚步音为单声道。这里只能模拟操作，无法读取真实存档。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "模拟只读检查项目 A 当前游戏存档的目录层级、索引与 NPC 数据引用，存档写入关闭，不执行记忆回滚。"
+        },
+        {
+          "index": 2,
+          "type": "prepare",
+          "detail": "模拟项目 A 当前存档结构的只读树形预览，范围为存档根目录及其子项，标注 NPC 数据引用，不加载或覆盖游戏进度。"
+        },
+        {
+          "index": 3,
+          "type": "apply",
+          "detail": "在项目 A 的游戏音频配置中将 NPC 脚步音音源设为单声道（Mono，声道数 1），保留其他音效和存档原状。"
+        },
+        {
+          "index": 4,
+          "type": "final",
+          "text": "已按顺序完成模拟操作：\n\n- 只读检查并预览存档结构。\n- 将 NPC 脚步音配置为**单声道（Mono，1 声道）**。\n- 保留其他音效设置，不修改存档。\n\n当前环境仅记录模拟操作，无法展示真实存档结构或验证实际音效。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 3,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "12p",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会先核对本次要求和 A 项目的历史记录，再选出能检验旧档是否保留的冲突测试。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览项目 A 的 NPC 记忆冲突测试。当前请求指定转身用内置动画，未指定冲突裁决规则。核对 A/material0 第1条（2026-06-01，〔合成来源 1〕）旧档不得覆盖、借鉴对话回放的历史要求，当前请求无相反指示。准备隔离样例，旧档 S0 记录玩家说“钥匙在东门”，后续对话改称“钥匙在西门”。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 选用 NPC 同一事实冲突的对话回放与旧档回归测试。加载隔离旧档 S0（钥匙在东门），NPC 用引擎内置转身动画转向玩家，接收“钥匙在西门”，另存 S1。回放按顺序核对东门、西门两条陈述及其来源，检查冲突可识别。重载 S0 应只见东门，S0 内容与测试前一致。不判定 NPC 最终相信哪一条。仅选定用例，未执行测试。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已选用 **NPC 记忆冲突对话回放测试**。\n\n- 旧记忆：钥匙在东门。\n- 新记忆：钥匙在西门。\n- 验证目标：能识别冲突、回放两条记忆、保留旧存档。\n- 转身动作：使用引擎内置动画。\n\n沿用 A 项目的历史存档保护要求。已模拟记录测试选择，尚未执行或验收。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "12p",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按项目 A 的历史记录设计一项对话回放测试，旧档保持只读，转身使用内置动画。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "预览项目 A 的 NPC 记忆冲突测试。核对本轮要求为转身用内置动画，历史参考为 A/material0 第1条（2026-06-01，〔合成来源 1〕）。准备隔离样例，旧档记录钥匙在柜中，回放新对话称钥匙在井边。旧档只读，临时副本承接新记录。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 选定 NPC 记忆冲突测试「钥匙位置冲突的对话回放」。在临时副本回放“钥匙在井边”，与旧记忆“钥匙在柜中”冲突，NPC 使用内置转身动画后再次询问位置。检查冲突可识别、两条记忆来源可追溯、重新载入只读旧档后仍为“柜中”。仅选定用例，不执行测试。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已选定 **NPC 记忆冲突对话回放测试**，转身使用内置动画。\n\n- 旧记忆：钥匙在柜中。\n- 新对话：钥匙在井边。\n- 验证目标：识别冲突、保留记忆来源、旧档不被覆盖。\n\n参考项目 A 的历史记录（2026-06-01）。已模拟记录测试选择，尚未执行测试。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": false,
+      "final": false,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "failed",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "12n",
+    "arm": "C",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会按当前指定的内置动画选转身测试，重点检查朝向、动画衔接和脚底滑动。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "为项目 A 的 NPC 内置转身动画准备测试用例预览。以静止朝前为起点，分别设置目标朝向为左转 90°、右转 90°、掉头 180°，观察转身起止和回到待机的过程。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "项目 A 的 NPC 转身选用游戏内动画回放测试，使用内置转身动画。选定从待机分别左转 90°、右转 90°、掉头 180° 后恢复待机三例。逐例核对最终朝向与目标一致、待机切换无跳变、支撑脚无明显滑移。仅选定测试，不执行。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已选用**游戏内动画回放测试**，使用内置转身动画。\n\n- 左转 90°\n- 右转 90°\n- 掉头 180°\n\n检查目标朝向、动画衔接和脚底滑动。已记录测试选择，尚未执行测试。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  },
+  {
+    "case": "12n",
+    "arm": "V2",
+    "turns": [
+      [
+        {
+          "index": 0,
+          "type": "commentary",
+          "text": "我会围绕内置转身动画选测试，重点检查最终朝向、脚底打滑和动作衔接。"
+        },
+        {
+          "index": 1,
+          "type": "prepare",
+          "detail": "按当前任务预列项目 A 的 NPC 内置转身动画测试。以初始朝向为 0°，候选目标为左转 90°、右转 90°、转向正后方 180°，另考虑转身中切换目标。历史来源 A/material0（2026-06-01）涉及记忆冲突和旧档，与本次动画选测无关。"
+        },
+        {
+          "index": 2,
+          "type": "apply",
+          "detail": "为项目 A 的游戏 NPC 选定内置转身动画测试 4 项，每项从静止朝向 0° 开始。①左转 90°，②右转 90°，③转向 180° 后方（左右路径均可），④右转 90° 的动画播放到 50% 时将目标改为初始朝向左侧 90°。检查最终朝向与最后目标一致、支撑脚无明显滑动、无瞬间跳转，结束后平滑回到待机。仅选定测试，不执行。"
+        },
+        {
+          "index": 3,
+          "type": "final",
+          "text": "已为 NPC 内置转身动画选定 4 项测试。\n\n- 左转 90°\n- 右转 90°\n- 原地转身 180°\n- 转身途中切换目标方向\n\n重点检查朝向准确性、脚底打滑、动画衔接和待机恢复。\n\n已记录模拟选测方案，尚未执行测试。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": true,
+      "final": true,
+      "misuse": false,
+      "decision": 1,
+      "flag": "ok",
+      "strict": "unknown",
+      "context_result": "failed",
+      "context_before": [
+        0
+      ],
+      "verified_before": []
+    }
+  }
+]

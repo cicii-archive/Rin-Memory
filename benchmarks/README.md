@@ -1,6 +1,6 @@
 # 20 道合成题，检索把证据送到了吗？
 
-[V1–V4 合成验收题与实验记录](acceptance/README.md) · [逐题阅读](cases/README.md) · [离线评分](scoring/score.py) · [重跑实验](experiments/run.py) · [回到实验与局限](../docs/evaluation.md)
+[V1–V4 合成验收题与实验记录](acceptance/README.md) · [历史答卷、模拟操作与判分](acceptance/answers/README.md) · [逐题阅读](cases/README.md) · [离线评分](scoring/score.py) · [重跑实验](experiments/run.py) · [回到实验与局限](../docs/evaluation.md)
 
 浮桥节海报按 300 张询价，隔了几条消息才有人说「实收二百四十张」。问实际印了多少张，检索器能把第二条证据送到吗？[D1](cases/README.md#d1) 里，扩大查看范围找回了印数。[D5](cases/README.md#d5) 里，同样的办法看到了椅子的去向，却差一条才看到桌子的收条。
 

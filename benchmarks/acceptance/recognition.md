@@ -1,6 +1,6 @@
 # V4 专项 · 从多次反馈形成认识
 
-[验收目录](README.md) · [数据](data/recognition.json)
+[验收目录](README.md) · [数据](data/recognition.json) · [原答卷](answers/recognition.md) · [提示词复测答卷](answers/retest.md)
 
 ## 跨场景归纳能否改变做法？
 

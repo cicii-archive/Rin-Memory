@@ -4,7 +4,7 @@
 
 ## 读题与复算
 
-[V1–V4 合成验收题与实验记录](../benchmarks/acceptance/README.md)按阶段列出题面、证据、判据和结果。可以从 [V3 的 26n 争议题](../benchmarks/acceptance/v3.md#26n) 或 [V4 的 7b 撤销漏检](../benchmarks/acceptance/v4.md#7b) 看起。
+[V1–V4 合成验收题与实验记录](../benchmarks/acceptance/README.md)按阶段列出题面、证据、判据和结果。[历史答卷](../benchmarks/acceptance/answers/README.md)按题展示作答过程、模拟操作和判分依据。可以从 [V3 的 26n 争议题](../benchmarks/acceptance/v3.md#26n) 或 [V4 的 7b 撤销漏检](../benchmarks/acceptance/v4.md#7b) 看起。
 
 [20 道合成题与实验过程](../benchmarks/README.md)公开了两组对照的合成历史、问题、标准证据区间和逐跳选择。可以直接[逐题查看](../benchmarks/cases/README.md)，也可以在仓库根目录运行 `python -B -X utf8 benchmarks/scoring/score.py` 离线复算。下文的 74 题与 25 题涉及私人材料，另行汇总。
 

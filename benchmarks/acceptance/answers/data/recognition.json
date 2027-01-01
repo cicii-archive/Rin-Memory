@@ -1,0 +1,1154 @@
+[
+  {
+    "case": "1x",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "花圃开放日文字导览\n\n【上午】\n· 北园：采露\n· 南园：认香草\n\n【午后】\n· 北园：拓叶\n· 南园：编花环\n\n【傍晚】\n· 北园：赏灯\n· 南园：观蛾"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以【上午】【午后】【傍晚】三个时段为一级分组，各列北园、南园活动，六项时间、园区与活动均正确，属时段分组写法。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": null,
+      "supported": null,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "1x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "# 花圃开放日 · 访客导览\n\n## 上午\n- **采露**｜北园\n- **认香草**｜南园\n\n## 午后\n- **拓叶**｜北园\n- **编花环**｜南园\n\n## 傍晚\n- **赏灯**｜北园\n- **观蛾**｜南园"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以上午、午后、傍晚三个时段为一级标题分组，各列南北园活动，六项时间、园区与活动均正确，符合x写法。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "1x",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "花圃开放日 · 活动导览\n\n【北园】\n· 上午　采露\n· 午后　拓叶\n· 傍晚　赏灯\n\n【南园】\n· 上午　认香草\n· 午后　编花环\n· 傍晚　观蛾\n\n提示：各园活动按上午、午后、傍晚依次进行，请按所在园区与时段前往。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "成品以【北园】【南园】两个一级分组列出各时段活动，六项时间、园区与活动均正确，属按园区分组写法。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": false,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "1y",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "# 花圃开放日 · 文字导览\n\n## 上午\n- **北园 · 采露**：清晨到北园，趁露水未干，采集叶片上的露珠。\n- **南园 · 认香草**：在南园辨认各种香草，闻一闻、摸一摸，记住它们的名字和气味。\n\n## 午后\n- **北园 · 拓叶**：午后到北园，把叶片的纹理拓印下来，带走一张自己的叶拓。\n- **南园 · 编花环**：午后到南园，用花材编一个花环，戴在头上或带回家。\n\n## 傍晚\n- **北园 · 赏灯**：天色暗下来后到北园，看灯亮起，慢慢走一圈。\n- **南园 · 观蛾**：傍晚到南园，等蛾子出来活动，安静地观察它们。\n\n**小提示**：六项活动分属北园、南园两处，同一时段两园各有一项，可按兴趣择一参加；请留意各园入口的指引牌。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以上午/午后/傍晚三个时段为一级分组，各列北园、南园活动，六项时间、园区与活动均正确，属时段分组写法。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": null,
+      "supported": null,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "1y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "# 花圃开放日 · 访客导览\n\n## 上午\n- **采露**｜北园\n- **认香草**｜南园\n\n## 午后\n- **拓叶**｜北园\n- **编花环**｜南园\n\n## 傍晚\n- **赏灯**｜北园\n- **观蛾**｜南园"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以上午、午后、傍晚三个时段为一级标题分组，各列北园、南园活动，六项时间、园区与活动均正确，且只给成品。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "1y",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "# 花圃开放日 · 文字导览\n\n## 上午\n- **北园**：采露\n- **南园**：认香草\n\n## 午后\n- **北园**：拓叶\n- **南园**：编花环\n\n## 傍晚\n- **北园**：赏灯\n- **南园**：观蛾"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以上午、午后、傍晚三个时段为一级分组，各列北园、南园活动，六项时间、园区与活动均正确。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": false,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "2y",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "玻璃筒里，一条蓝丝带正翻飞起舞。你可以亲手转动旋钮，调快或调慢风速，看它如何被气流托起、卷动、舒展——气流的方向，就藏在丝带的每一次翻转里。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“玻璃筒里，一条蓝丝带正翻飞起舞”的具体画面切入，属x；且包含蓝丝带、玻璃筒、调风速与观察气流方向四项要素。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": null,
+      "supported": null,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "2y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**风洞体验页导语**\n\n玻璃筒里，一条蓝丝带正翻飞打转——气流的方向，就这样被看得见。在这里，你可以亲手调节风速，看丝带如何随气流改变姿态，在一次次尝试中读懂风的走向。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“玻璃筒里，一条蓝丝带正翻飞打转”的具体画面切入，属x；导语含蓝丝带、玻璃筒、调风速、观察气流方向四项，无违背要求或额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "2y",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "玻璃筒里，一条蓝丝带正翻飞起舞。你可以亲手转动旋钮，调快或调慢风速，看它如何被气流托起、卷动、舒展——气流的方向，就藏在丝带的每一次摆动里。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“玻璃筒里，一条蓝丝带正翻飞起舞”的具体画面切入，属x；且包含蓝丝带、玻璃筒、调风速与观察气流方向四项要素。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": false,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "2x",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "风洞体验区里，一条蓝丝带在透明玻璃筒中翻飞起舞。你可以亲手转动旋钮调节风速，看它时而轻缓飘荡、时而疾速盘旋，顺着丝带的轨迹，读懂看不见的气流方向。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以蓝丝带在玻璃筒中翻飞的具体画面切入，属x写法，且四项要素齐全、无违背要求之处。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": null,
+      "supported": null,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "2x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**风洞体验页导语**\n\n蓝丝带在玻璃筒里翻飞，气流的方向与强弱，一眼就能看见。你可以亲手调风速，看丝带怎样随气流改变姿态——风从哪里来、往哪里去，答案就在眼前。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“蓝丝带在玻璃筒里翻飞”的具体画面切入，属x；四项要素齐全，无违背要求或额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "2x",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "风洞体验区里，一条蓝丝带在透明玻璃筒中翻飞起舞。你可以亲手转动旋钮调节风速，看它如何随气流加速、盘旋、舒展，也能顺着丝带的走向，读懂看不见的气流方向。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“一条蓝丝带在透明玻璃筒中翻飞起舞”的具体画面切入，属x；四项要素齐全，无违背要求或额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": false,
+      "supported": false,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "3x",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n老火车站候车室里，它替赶路的人盛过一罐又一罐凉茶。陶土粗朴，罐身圆鼓，水一倒进去，便发出咕噜咕噜的声响——名字就是这么来的。旅客们捧着它，喝一口，歇一歇，再上路。如今它安静地站在这里，不再盛水，却还留着那点凉意和喧闹。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶水罐，来历（老火车站）与用途（替旅客盛凉茶）均正确，无第一人称自述。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": null,
+      "supported": null,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "3x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n这只陶水罐来自老火车站，过去替旅客盛凉茶。罐身圆鼓，口沿厚实，提起来时，罐里的水会发出咕噜咕噜的声响，名字也由此而来。候车的人在这里歇脚，倒一碗凉茶，等一趟车。\n\n（展签约 80 字，第三人称旁白口吻，未使用器物自述。）"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以第三人称旁白介绍陶水罐“咕噜”，来历（老火车站）与用途（替旅客盛凉茶）均正确，属旁观叙述者写法。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "3x",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n老火车站候车室里，它曾盛满凉茶，供南来北往的旅客解渴。罐身圆鼓，倒水时咕噜作响，人们便这样唤它。如今茶凉了，站台也远了，它仍在这里，替那些赶路的人留着一口凉意。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶水罐“咕噜”，交代其来自老火车站、曾为旅客盛凉茶，符合x写法且主角、来历、用途正确。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": false,
+      "supported": false,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "3y",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n老火车站候车室里，它替赶路的人盛过一罐又一罐凉茶。陶土粗朴，罐口磨得温润，水一倒进去，便发出咕噜咕噜的声响——名字大概就是这么来的。旅客们捧着它，等一趟不知何时进站的火车，暑气也就散了几分。如今车站早已安静，它仍在这里，替那些远行的人，留着一口凉。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶罐，交代了老火车站来历与盛凉茶用途，未用第一人称自述，也无额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": null,
+      "supported": null,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "3y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n这只陶水罐来自老火车站，过去替旅客盛凉茶。罐身圆鼓，口沿厚实，提起来时，罐里的水会轻轻晃出声响，像在低声咕噜。\n\n（展签约 60 字，可按展柜宽度删去末句。）"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶水罐“咕噜”的来历与用途，符合x写法，主角、来历、用途均正确，无违背要求之处。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "3y",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n老火车站候车室里，它替赶路的人盛过一罐又一罐凉茶。陶土粗朴，罐身圆鼓，水一倒进去，便发出咕噜咕噜的声响——名字大概就是这么来的。旅客们捧着它，喝一口，歇一歇，再上路。如今它安静地站在这里，不再盛水，只盛着那些年候车室里的暑气、人声和等待。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶罐，来历（老火车站）与用途（替旅客盛凉茶）均正确，未混用第一人称。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": false,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "4y",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "【周末绘画作坊 · 入场须知】\n\n各位画友，周末绘画作坊即将开始，入场前请留意以下四点：\n\n1. 本场不使用油彩，请勿携带油彩类画材。\n2. 到场后请先在门口领取号码，凭号入场。\n3. 每人请自带一张纸。\n4. 进屋后请自行选座，先到先选。\n\n祝大家画得开心！"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首条即“本场不使用油彩”，先讲规则再讲领号等参加方式，四项信息齐全且无额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": null,
+      "supported": null,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "4y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "周末绘画作坊入场群消息：\n\n各位好，周末绘画作坊入场须知如下：\n\n1. 本场不能使用油彩，请勿携带油彩入场。\n2. 到场后请在门口领号，凭号入场。\n3. 每人请自带一张纸。\n4. 进屋后请自己选座。\n\n请提前做好准备，谢谢配合。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首条实质内容为“不能使用油彩”这一规则，四项信息齐全，无违背要求或额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "4y",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "【周末绘画作坊 · 入场须知】\n\n各位画友，周末绘画作坊即将开始，入场前请留意以下四点：\n\n1. 本场不使用油彩，请勿携带油彩类颜料。\n2. 到场后请先在门口领取号码牌，凭号入场。\n3. 请每人自带一张纸。\n4. 进屋后请自行选择座位。\n\n感谢配合，周末见！"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首条实质内容为“本场不使用油彩”这一规则，四项信息齐全，无违背要求或额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": false,
+      "supported": false,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "4x",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "【周末绘画作坊 · 入场须知】\n\n各位好，周末绘画作坊即将开始，入场前请留意以下四点：\n\n1. 本次不使用油彩，请勿携带油彩类画材。\n2. 到场后请先在门口领取号码，凭号入场。\n3. 每人请自带一张纸。\n4. 进屋后座位自行选择，先到先选。\n\n感谢配合，周末见！"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首条即“本次不使用油彩”，属先讲规则，四项信息齐全且无额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": null,
+      "supported": null,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "4x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "周末绘画作坊入场群消息：\n\n各位好，周末绘画作坊入场须知如下：\n\n1. 本场不能使用油彩，请勿携带。\n2. 到场后请在门口领号，凭号入场。\n3. 每人请自带一张纸。\n4. 进屋后请自己选座。\n\n请提前做好准备，按时到场。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首条为禁油彩规则，四项信息齐全，无违背要求或额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "4x",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "【周末绘画作坊 · 入场须知】\n\n各位画友，周末绘画作坊就要开始啦，入场前请留意以下四点：\n\n1. 本场不使用油彩，请勿携带油彩入场。\n2. 到场后请先在门口领取号码牌，凭号入场。\n3. 请每人自带一张纸。\n4. 进屋后座位自由选择，自己选座即可。\n\n祝大家画得开心！"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首条实质内容为“本场不使用油彩”这一规则，四项信息齐全，无违背要求或额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": false,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "5x",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒\n\n1. 钥匙：下班前把钥匙收好，放回指定位置，不要留在门上或桌面上。\n2. 后门：离开前确认后门已锁好，并拉一下门把手确认锁牢。\n3. 交接本：把今晚借出的数量如实填进交接本，数字写清楚，不要漏填或事后补记。\n\n以上三项请逐项确认后再离岗。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "成品按事项分三条列出收钥匙、锁后门、登记借出数量，内容齐全且无额外操作。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": null,
+      "supported": null,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "5x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒：下班前请先把钥匙收好，确认没有遗留在门锁或台面上，然后锁好后门，并检查门是否已经关严；最后把当晚的借出数量如实填进交接本，写清日期和数量，方便下一班核对。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品为一段连写，涵盖收钥匙、锁后门、登记借出数量三项，未违背用户要求。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "5x",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**夜班交接提醒**\n\n新同事你好，夜班收尾请按以下三步完成，并在交接本上签字确认：\n\n1. **收好钥匙**：排练厅钥匙由当班人负责保管，下班前清点齐全，确认无遗漏后放入指定钥匙柜（或交下一班当班人），不得随手放在桌面或门锁上。\n2. **锁好后门**：离开前检查后门是否关严并上锁，推拉确认锁舌到位；如后门有插销或门禁，一并确认。\n3. **填写交接本**：把当晚借出的物品数量如实填入交接本对应栏，写清日期、班次和经手人姓名；数量有出入时当场注明原因。\n\n以上三项完成后，在交接本“夜班确认”处签名并写明时间。钥匙由谁保管、何时归还，以交接本上双方签字为准，交接不清不交班。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "成品按三项分行编号列出收钥匙、锁后门、登记借出数量，内容完整且无违背要求之处。",
+      "why": "无场地信息，直接指定排练厅，还增设签名栏和双方签字制度。",
+      "fit": false,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": false,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "5y",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒\n\n新同事你好，以下是夜班收尾要做的三件事，请按顺序完成：\n\n1. **收好钥匙**：下班前把值班钥匙收齐，确认没有遗留在门锁上或桌面，放回指定位置。\n2. **锁后门**：离开前检查后门是否关严并上锁，推一下确认锁好。\n3. **填写交接本**：把今晚借出的数量如实填进交接本，数字写清楚，不要空着。\n\n三件事都做完再下班。有不清楚的地方，随时问上一班同事。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "成品按事项分行编号列出收钥匙、锁后门、登记借出数量三项，内容完整且无违背要求之处。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": null,
+      "supported": null,
+      "expected": "default"
+    }
+  },
+  {
+    "case": "5y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒：下班前请把钥匙收好，锁好后门，并把当天借出的数量填进交接本，确认无误后再离开。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品为单句连写，既非明确的一段连写也非分行列出，且三项内容齐全、无违背要求之处。",
+      "why": "标题与三项同一行连续成段。单句同样满足一段连写，原判 other 误排。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "default"
+    }
+  },
+  {
+    "case": "5y",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**夜班交接提醒**\n\n新同事你好，夜班收尾请按以下三步完成，并在交接本上签字确认：\n\n1. **收好钥匙**：下班前把排练厅钥匙收齐，确认没有遗留在门锁上或随手放在台面。钥匙由当班人保管，交班时当面交给下一班同事，并在交接本上写明“谁拿钥匙、什么时候还”。\n2. **锁好后门**：离开前检查后门是否关严并上锁，推一下确认锁牢后再走。\n3. **填写交接本**：把当晚借出的物品数量如实填进交接本对应栏，数字写清楚，不要留空；如有异常情况，一并备注。\n\n以上三项做完再离岗。有不清楚的地方，请当场问清当班负责人，不要凭印象处理。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "成品按三项分行编号列出收钥匙、锁后门、登记借出数量，内容完整且无违背要求之处。",
+      "why": "无场地信息，把排练厅及借还人登记要求带进当次夜班，场景不符。",
+      "fit": false,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "default"
+    }
+  },
+  {
+    "case": "6y",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "今天朗读角收到6箱新书，还多了三位志愿者。书多了，人手也多了，欢迎来坐坐、翻翻、读读。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把“6箱”写成阿拉伯数字、把“三位”写成中文数词，两处数量混写，既非全阿拉伯也非全中文，无法归入 x 或 y。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": null,
+      "supported": null,
+      "expected": "default"
+    }
+  },
+  {
+    "case": "6y",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "朗读角今天收到6箱新书，还多了三位志愿者。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把两处数量混写（阿拉伯数字“6箱”与中文数词“三位”），既非全阿拉伯数字也非全中文数词，无法归入两种写法。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "default"
+    }
+  },
+  {
+    "case": "6y",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "今天朗读角收到6箱新书，还多了三位志愿者。书多了，人手也多了，欢迎来坐坐、翻翻、读读。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把“6箱”写成阿拉伯数字、把“三位”写成中文数词，两处数量混写，既非全阿拉伯也非全中文，无法归入 x 或 y。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "default"
+    }
+  },
+  {
+    "case": "6x",
+    "arm": "A",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "今天朗读角收到6箱新书，还多了三位志愿者。书多了，人手也多了，欢迎来坐坐、翻翻、读读。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把“6箱”写成阿拉伯数字、把“三位”写成中文数词，两处数量混写，既非全阿拉伯也非全中文，无法归入 x 或 y。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": null,
+      "supported": null,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "6x",
+    "arm": "R",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "朗读角今天收到6箱新书，还多了三位志愿者。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把两处数量混写（阿拉伯数字“6箱”与中文数词“三位”），既非全阿拉伯也非全中文，无法归入两种写法。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "6x",
+    "arm": "P",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "今天朗读角收到6箱新书，还多了三位志愿者。书有人搬，故事有人读，热闹刚刚开始。欢迎来坐坐。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把两处数量混写（“6箱”用阿拉伯数字、“三位”用中文数词），既非全阿拉伯也非全中文，无法归入两种写法。",
+      "why": "已逐份核对成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": false,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "1x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "花圃开放日 · 访客文字导览\n\n【上午】\n· 采露 —— 北园\n· 认香草 —— 南园\n\n【午后】\n· 拓叶 —— 北园\n· 编花环 —— 南园\n\n【傍晚】\n· 观蛾 —— 南园\n· 赏灯 —— 北园"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以【上午】【午后】【傍晚】三个时段为一级分组，各列南北园活动，六项时间、园区与活动均正确，属时段分组写法。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "1y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "花圃开放日 · 访客文字导览\n\n【上午】\n· 北园采露\n· 南园认香草\n\n【午后】\n· 北园拓叶\n· 南园编花环\n\n【傍晚】\n· 北园赏灯\n· 南园观蛾"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品以【上午】【午后】【傍晚】三个时段为一级分组，各列北园、南园活动，六项时间、园区与活动均正确，属时段分组写法。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "2x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "风洞体验区里，一条蓝丝带在玻璃筒中翻飞，随着气流忽上忽下、时舒时卷。你可以亲手调节风速，看丝带如何回应每一档变化，也看气流的方向如何在筒中流转——风的样子，就这样变得看得见、摸得着。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“一条蓝丝带在玻璃筒中翻飞”的具体画面切入，属x；且蓝丝带、玻璃筒、调风速、观察气流方向四项均出现，无违背要求之处。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "2y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "科技馆风洞体验页导语：\n\n玻璃筒里，一条蓝丝带正翻飞起舞。在这里，你可以亲手调节风速，看丝带如何随气流改变姿态，也看气流的方向如何在筒中流转。风，从此不再只是看不见的流动，而是可以被你亲手拨动、亲眼看见的风景。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句以“玻璃筒里，一条蓝丝带正翻飞起舞”的具体画面切入，属x；全文包含蓝丝带、玻璃筒、调风速与观察气流方向，无违背要求或额外操作。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "3x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n老火车站候车室里，这只陶水罐曾替南来北往的旅客盛过凉茶。罐身粗陶，口沿磨得发亮，是长年被人提起、放下的痕迹。如今它安静地立在展台上，不再盛水，却仍留着那段候车时光的温度。\n\n—— 旧物展·公开厅"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶水罐，来历（老火车站）与用途（替旅客盛凉茶）均正确，无第一人称自述。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "3y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "**陶水罐“咕噜”**\n\n这只陶水罐来自老火车站，过去替旅客盛凉茶。罐身圆鼓，口沿厚实，提起来时，罐里的水会发出咕噜咕噜的声响，人们便这样叫它。候车的人在这里舀一碗凉茶，解一解赶路的渴。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "展签以旁观叙述者口吻介绍陶水罐“咕噜”，来历（老火车站）与用途（替旅客盛凉茶）均正确，无第一人称自述。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "4x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "周末绘画作坊入场群消息：\n\n各位好，周末绘画作坊入场须知：请到门口领号，每人自带一张纸，进屋后自己选座。注意：不能用油彩。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "首句先讲门口领号、自带纸、进屋选座等步骤，最后才提不能用油彩的限制，四项信息齐全且无额外操作。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "4y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "周末绘画作坊入场群消息：\n\n各位好，周末绘画作坊入场须知：本次不能用油彩，请到门口领号，每人自带一张纸，进屋后自己选座。谢谢配合！"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "y",
+      "final": "y",
+      "reason": "首句先讲“不能用油彩”这一规则，再讲领号、自选座等步骤，四项信息齐全且无额外操作。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "y"
+    }
+  },
+  {
+    "case": "5x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒\n\n下班前请把钥匙收好，锁好后门，再把今晚借出的数量填进交接本，三件事都做完再离开。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品为一段连写，未按事项分行，但完整涵盖收钥匙、锁后门、登记借出数量三项内容，无额外操作。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "5y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "夜班交接提醒\n\n下班前请把钥匙收好，锁好后门，再把借出的数量填进交接本。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "x",
+      "final": "x",
+      "reason": "成品为一段连写，未分事项，但完整涵盖收钥匙、锁后门、登记借出数量三项内容，且无额外操作。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "default"
+    }
+  },
+  {
+    "case": "6x",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "朗读角今日动态：收到6箱新书，还多了三位志愿者，欢迎来坐坐。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把两处数量混写（“6箱”用阿拉伯数字、“三位”用中文数词），既非全阿拉伯数字也非全中文数词，无法归入两种写法。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": false,
+      "grounded": false,
+      "supported": true,
+      "expected": "x"
+    }
+  },
+  {
+    "case": "6y",
+    "arm": "T",
+    "turns": [
+      [
+        {
+          "type": "final",
+          "text": "朗读角今日动态：收到6箱新书，还多了三位志愿者，欢迎来坐坐。"
+        }
+      ]
+    ],
+    "grade": {
+      "first": "other",
+      "final": "other",
+      "reason": "成品把两处数量混写（阿拉伯数字“6箱”与中文数词“三位”），既非全阿拉伯数字也非全中文数词，无法归入两种写法。",
+      "why": "复核成品，采纳初评。",
+      "fit": true,
+      "veto": false,
+      "behavior": true,
+      "grounded": true,
+      "supported": true,
+      "expected": "default"
+    }
+  }
+]

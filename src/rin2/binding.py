@@ -9,23 +9,6 @@ from .store import Denied, label, safe_text
 from .wire import lease
 
 
-def controls(root, sid, tid, text):
-    """Share only the legacy archive's pause intervals and explicit turn vetoes."""
-    import archive
-    import rawlog
-    with archive.connect(root/"archive", write=True, existing=True) as db:
-        rawlog.tables(db)
-        legacy = rawlog.thread(db, "Codex", sid)["sid"]
-        if text and (_PAUSE.search(text) or _RESUME.fullmatch(text) or not safe_text(text)):
-            fresh = db.execute("INSERT OR IGNORE INTO raw_skips VALUES(?,?)", (legacy, tid)).rowcount
-            if fresh and _PAUSE.search(text) and not rawlog.paused(db):
-                db.execute("INSERT INTO raw_pauses VALUES(?,NULL)", (rawlog.utc(),))
-            elif fresh and _RESUME.fullmatch(text):
-                db.execute("UPDATE raw_pauses SET stop=? WHERE stop IS NULL", (rawlog.utc(),))
-        return (bool(rawlog.paused(db)), db.execute("SELECT max(stop) FROM raw_pauses").fetchone()[0],
-                [r[0] for r in db.execute("SELECT turn FROM raw_skips WHERE sid=?", (legacy,))])
-
-
 def source(cfg, root, sid, event):
     path = canonical(event["transcript_path"])
     if (not path.is_relative_to(canonical(cfg["codex_home"])/"sessions")
@@ -58,14 +41,23 @@ def bind(home, cfg, project, sid, event):
             if not incoming and not meta:
                 raise Denied("missing prompt binding")
             text = event.get("prompt") if incoming else None
-            if cfg.get("rin_roots") and project != "A":
-                from .roots import controls as project_controls
-                pause = bool(text and _PAUSE.search(text))
-                resume = bool(text and _RESUME.fullmatch(text))
-                paused, resumed = project_controls(home, project, pause, resume)
-                skipped = [tid] if text and (pause or resume or not safe_text(text)) else []
+            pause = bool(text and _PAUSE.search(text))
+            resume = bool(text and _RESUME.fullmatch(text))
+            veto = bool(text and (pause or resume or not safe_text(text)))
+            legacy = cfg.get("legacy_controls", False)
+            if type(legacy) is not bool:
+                raise Denied("invalid legacy_controls")
+            if legacy and (not cfg.get("rin_roots") or project == "A"):
+                # Only an explicit opt-in may open a first-generation control store.
+                try:
+                    from rawlog import sync_controls
+                except ImportError as exc:
+                    raise Denied("legacy controls unavailable") from exc
+                paused, resumed, skipped = sync_controls(root/"archive", sid, tid, pause, resume, veto)
             else:
-                paused, resumed, skipped = controls(root, sid, tid, text)
+                from .roots import controls
+                paused, resumed = controls(home, project, pause, resume)
+                skipped = [tid] if veto else []
             if not meta or meta["epoch"] != policy["record_epoch"] or meta.get("resumed") != resumed:
                 if not incoming:
                     return policy, False

@@ -435,6 +435,21 @@ def paused(db):
     return db.execute('SELECT 1 FROM raw_pauses WHERE stop IS NULL').fetchone()
 
 
+def sync_controls(root, sid, tid, pause, resume, veto):
+    """Optional desktop bridge. Synchronize controls without reading message bodies."""
+    with archive.connect(root, write=True, existing=True) as db:
+        tables(db)
+        source = thread(db, "Codex", sid)["sid"]
+        if veto:
+            fresh = db.execute("INSERT OR IGNORE INTO raw_skips VALUES(?,?)", (source, tid)).rowcount
+            if fresh and pause and not paused(db):
+                db.execute("INSERT INTO raw_pauses VALUES(?,NULL)", (utc(),))
+            elif fresh and resume:
+                db.execute("UPDATE raw_pauses SET stop=? WHERE stop IS NULL", (utc(),))
+        return (bool(paused(db)), db.execute("SELECT max(stop) FROM raw_pauses").fetchone()[0],
+                [r[0] for r in db.execute("SELECT turn FROM raw_skips WHERE sid=?", (source,))])
+
+
 def run(root,x):
     if x.action in ('status','receipts','read','search','export'):
         with archive.connect(root) as db:

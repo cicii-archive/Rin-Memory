@@ -45,13 +45,16 @@ def connect(home):
     return db
 
 
-def setup(home):
+def setup(home, *, base_projects=()):
+    """A NULL token stores controls for a configured project, never a folder grant."""
     with closing(connect(home)) as db, db:
         db.execute("""CREATE TABLE IF NOT EXISTS rin_roots(
             token TEXT PRIMARY KEY, state TEXT NOT NULL) WITHOUT ROWID""")
         db.execute("""CREATE TABLE IF NOT EXISTS rin_projects(
             project TEXT PRIMARY KEY REFERENCES projects, token TEXT REFERENCES rin_roots,
             paused INTEGER DEFAULT 0, resumed INTEGER DEFAULT 0) WITHOUT ROWID""")
+        db.executemany("INSERT INTO rin_projects(project,token) VALUES(?,NULL) "
+                       "ON CONFLICT(project) DO NOTHING", ((p,) for p in base_projects))
 
 
 def state(db, token):
@@ -117,7 +120,7 @@ def register(home, pair, *, create):
             db.execute("INSERT OR IGNORE INTO rin_projects(project,token) VALUES(?,?)", (project, token))
             # Add only this new member. Never recreate removed edges between peers.
             for peer, in db.execute("""SELECT 'A' UNION SELECT r.project FROM rin_projects r
-                    JOIN projects p USING(project) WHERE r.project<>? AND p.recall""", (project,)):
+                    JOIN projects p USING(project) WHERE r.token IS NOT NULL AND r.project<>? AND p.recall""", (project,)):
                 db.executemany("INSERT OR IGNORE INTO shares(src,dst) VALUES(?,?)",
                                [(peer, project), (project, peer)])
         return project

@@ -50,7 +50,9 @@ def initialize(home, projects, *, idle=None, segment_idle=900, port=None,
     with closing(Store(home)) as s:
         for project, flags in grants.items():
             s.configure(project, **flags)
-    config = dict(roots=roots, idle=idle, segment_idle=segment_idle,
+    from .roots import setup
+    setup(home, base_projects=roots)
+    config = dict(roots=roots, legacy_controls=False, idle=idle, segment_idle=segment_idle,
                   port=port, manage_model=manage_model, official=official, sync_seconds=sync_seconds)
     with (home / PROFILE).open("x", encoding="utf8") as f:
         json.dump(config, f)

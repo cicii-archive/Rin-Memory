@@ -34,23 +34,16 @@ class Sink:
 
 class Chat(unittest.TestCase):
     def test_recording_veto_phrases(self):
-        from privacy import VETO
+        from tests.recording_cases import ORDINARY, VETOES
         from rin2.store import capture_eligible
-        for text in ("请不要把这句话记下来。", "别将这段对话存入记忆。", "请勿把我说的话记录下来。",
-                     "拒记本轮。", "请勿保存。", "不要将这段聊天记录写入长期记忆。",
-                     "Do not save this message.", "Please don’t store this conversation.",
-                     "DON'T LOG THIS.", "Please do not remember what I just said."):
+        for text in VETOES:
             with self.subTest(text=text):
                 self.assertFalse(capture_eligible(text))
-                self.assertTrue(VETO.search(text))
                 for purpose in ("question", "candidate", "graph", "previous"):
                     self.assertFalse(allowed(text, purpose))
-        for text in ("你记不记得那条回复？", "请识别记录控制指令。", "讨论一下隐私保护规则。",
-                     "别把这句话翻译成英文。", "I don't remember what we decided.",
-                     "Do not save this file.", "Please do not log in."):
+        for text in ORDINARY:
             with self.subTest(text=text):
                 self.assertTrue(capture_eligible(text))
-                self.assertIsNone(VETO.search(text))
 
     def test_language(self):
         for text in ("今晚大家想吃火锅还是烧烤呀？", "这版登录页的按钮对齐比上一版舒服多了，继续保持。",
@@ -94,7 +87,7 @@ class Chat(unittest.TestCase):
 
     def test_stream(self):
         # Use actual binding, hooks, reader and indexing. Replace only the IPC
-        # transport, independent legacy controls and external API.
+        # transport and external API.
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp).resolve()
             root = path/"A"
@@ -125,8 +118,7 @@ class Chat(unittest.TestCase):
                                payload=dict(type="item_completed", thread_id="s1", turn_id=turn, item=item))
                     with transcript.open("a", encoding="utf8") as f:
                         f.write(json.dumps(row)+"\n")
-                with patch("rin2.binding.controls", return_value=(False, None, [])), \
-                     patch("rin2.capture.request", send), patch("rin2.adapter.request", send):
+                with patch("rin2.capture.request", send), patch("rin2.adapter.request", send):
                     hook("UserPromptSubmit", "t1", prompt="那艘纸船呢？")
                     log("t1","user","那艘纸船呢？")
                     log("t1","commentary","我看一眼。")
@@ -180,8 +172,7 @@ class Chat(unittest.TestCase):
                 self.assertNotIn("同事",str(candidates))
 
                 # Each reply needs its own approval, even across hook callbacks.
-                with patch("rin2.binding.controls", return_value=(False, None, [])), \
-                     patch("rin2.capture.request", send), patch("rin2.adapter.request", send):
+                with patch("rin2.capture.request", send), patch("rin2.adapter.request", send):
                     question = "核对一下隐私保护规则。"
                     check = "示例邮箱仍被过滤。"
                     explanation = "用户明确拒绝外发时，仍然保护整轮对话。"

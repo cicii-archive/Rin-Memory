@@ -102,6 +102,29 @@ class RawTests(unittest.TestCase):
         self.file.write_text(json.dumps(self.meta)+'\n',encoding='utf8')
         self.cli('sync',fail=True)
 
+    def test_optional_desktop_controls(self):
+        def sync(turn=None, *, pause=False, resume=False, veto=False):
+            return rawlog.sync_controls(self.root, self.tid, turn, pause, resume, veto)
+        self.assertEqual(sync(), (False, None, []))
+        self.assertEqual(sync("a", pause=True, veto=True), (True, None, ["a"]))
+        self.assertTrue(sync()[0])
+        paused, end, skipped = sync("b", resume=True, veto=True)
+        self.assertFalse(paused)
+        self.assertIsNotNone(end)
+        self.assertEqual(set(skipped), {"a", "b"})
+        self.assertFalse(sync("a", pause=True, veto=True)[0])
+        self.assertEqual(set(sync("c", veto=True)[2]), {"a", "b", "c"})
+        with self.assertRaises(ValueError):
+            rawlog.sync_controls(self.folder/"missing", self.tid, None, False, False, False)
+
+    def test_recording_veto_phrases(self):
+        from privacy import VETO
+        from tests.recording_cases import ORDINARY, VETOES
+        for text in VETOES:
+            self.assertTrue(VETO.search(text), text)
+        for text in ORDINARY:
+            self.assertIsNone(VETO.search(text), text)
+
     def test_recording_veto_covers_replies_but_not_next_turn(self):
         self.add(self.msg(1, '请不要把这句话记下来。'))
         self.add(self.msg(2, '第一条回复', 'AgentMessage', '1'))

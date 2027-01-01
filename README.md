@@ -108,7 +108,7 @@ Rin Memory 从日常对话中的一个难题出发。用户说「接着做」时
 | 当初怎样做取舍 | [设计导读](docs/architecture.md) · [早期架构决议节选](docs/history/design-v1.md) |
 | 一次检索实际走哪些代码 | [引擎](src/rin2/engine.py) · [建图和多跳](src/rin2/graph.py) · [原文交付](src/rin2/delivery.py) |
 | 如何接入自己的程序 | [二代 API 和宿主接口](src/rin2/README.md) · [隐私与部署前检查](docs/privacy.md) |
-| 怎样判断改进有没有用 | [验证方法和已知失败](docs/evaluation.md) · [20 道合成题与实验过程](benchmarks/README.md) · [自动化测试](tests/) |
+| 怎样判断改进有没有用 | [验证方法和已知失败](docs/evaluation.md) · [V1–V4 合成验收](benchmarks/acceptance/README.md) · [20 道检索实验题](benchmarks/README.md) · [自动化测试](tests/) |
 | 第一代怎么工作 | [本地档案与手动回查](docs/legacy.md) |
 
 ## 范围

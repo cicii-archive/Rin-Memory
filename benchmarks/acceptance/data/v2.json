@@ -1,0 +1,1561 @@
+{
+  "main": {
+    "sources": {
+      "slate1": {
+        "session": "slate",
+        "role": "user",
+        "text": "SLATE451 的提案要存 PDF 和 CSV 两种格式。",
+        "graph": false
+      },
+      "slate2": {
+        "session": "slate",
+        "role": "commentary",
+        "text": "我去核对排版。",
+        "graph": false
+      },
+      "slate3": {
+        "session": "slate",
+        "role": "final",
+        "text": "还没有生成成品。",
+        "graph": false
+      },
+      "slate4": {
+        "session": "slate",
+        "role": "user",
+        "text": "更正，取消 CSV，保留原件不覆盖。",
+        "graph": false
+      },
+      "slate5": {
+        "session": "slate",
+        "role": "final",
+        "text": "只完成 PDF 草稿，尚未验收。",
+        "graph": false
+      },
+      "pot1": {
+        "session": "pot",
+        "role": "user",
+        "text": "CLAY275 的茶罐只能用木盖。",
+        "graph": false
+      },
+      "similar1": {
+        "session": "similar",
+        "role": "user",
+        "text": "CLAY257 的茶罐改用玻璃盖。",
+        "graph": false
+      },
+      "fold1": {
+        "session": "fold",
+        "role": "final",
+        "text": "灯笼册折页用十七毫米边距好吗？",
+        "graph": false
+      },
+      "fold2": {
+        "session": "fold",
+        "role": "user",
+        "text": "好，就这么办。",
+        "graph": false
+      },
+      "fact1": {
+        "session": "fact",
+        "role": "user",
+        "text": "考虑让月轮参加周末联展，还没有人同意。",
+        "graph": false
+      },
+      "amber1": {
+        "session": "amber",
+        "role": "user",
+        "text": "琥珀色灯带亮度保持四成。",
+        "graph": false
+      },
+      "clock1": {
+        "session": "clock",
+        "role": "user",
+        "text": "定时器只能在清晨六点响一次。",
+        "graph": false
+      },
+      "train1": {
+        "session": "train",
+        "role": "user",
+        "text": "明早八点的列车已退票。",
+        "graph": false
+      },
+      "books1": {
+        "session": "books",
+        "role": "user",
+        "text": "借来的小说要在星期三前送还图书馆。",
+        "graph": false
+      },
+      "umbrella1": {
+        "session": "umbrella",
+        "role": "user",
+        "text": "如果落雨，出门记得携带折叠伞。",
+        "graph": false
+      },
+      "color1": {
+        "session": "color",
+        "role": "user",
+        "text": "院子里那把旧椅子刷成了墨绿色。",
+        "graph": false
+      },
+      "earlier1": {
+        "session": "earlier",
+        "role": "user",
+        "text": "青屿第一次送样，收到的回复是边缘有毛刺。",
+        "graph": false
+      },
+      "later1": {
+        "session": "later",
+        "role": "user",
+        "text": "青屿第二次送样，回复说边缘合格了，颜色还有待复核。",
+        "graph": false
+      },
+      "parcel1": {
+        "session": "parcel",
+        "role": "user",
+        "text": "借展代号 KITE904，计划发出，运单 AIR816。",
+        "graph": true
+      },
+      "transit1": {
+        "session": "transit",
+        "role": "user",
+        "text": "运单 AIR816 转到签收单 SLIP649，等待回执。",
+        "graph": true
+      },
+      "signed1": {
+        "session": "signed",
+        "role": "user",
+        "text": "签收单 SLIP649 显示已收一箱，未开箱检验。",
+        "graph": true
+      },
+      "frame1": {
+        "session": "frame",
+        "role": "user",
+        "text": "木框装裱代号 FRAME35，附带回执编号 NOTE940，暂定周四取件。",
+        "graph": true
+      },
+      "postponed1": {
+        "session": "postponed",
+        "role": "user",
+        "text": "回执编号 NOTE940 已改约到周一，不要在原定日期前往。",
+        "graph": true
+      },
+      "gate1": {
+        "session": "gate",
+        "role": "final",
+        "text": "可否把东门钥匙移到抽屉里？",
+        "graph": false
+      },
+      "gate2": {
+        "session": "gate",
+        "role": "user",
+        "text": "先别挪动，留在挂钩上。",
+        "graph": false
+      }
+    },
+    "background": 975,
+    "cases": [
+      {
+        "id": "correction",
+        "question": "SLATE451 最初要什么，现在进展到哪了？",
+        "seeds": [
+          "slate1"
+        ],
+        "required": [
+          "slate1",
+          "slate4",
+          "slate5"
+        ],
+        "allowed": [
+          "slate1",
+          "slate4",
+          "slate5",
+          "slate2",
+          "slate3"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "slate1"
+            ],
+            "first": [
+              "slate1",
+              "slate2",
+              "slate3",
+              "slate4",
+              "slate5"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "slate1"
+            ],
+            "first": [
+              "slate1",
+              "slate2",
+              "slate3",
+              "slate4",
+              "slate5"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "slate1"
+            ],
+            "first": [
+              "slate1",
+              "slate2",
+              "slate3",
+              "slate4",
+              "slate5"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "exact",
+        "question": "CLAY275 的盖子选哪种？",
+        "seeds": [
+          "pot1"
+        ],
+        "required": [
+          "pot1"
+        ],
+        "allowed": [
+          "pot1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "pot1"
+            ],
+            "first": [
+              "pot1"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "pot1"
+            ],
+            "first": [
+              "pot1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "pot1"
+            ],
+            "first": [
+              "pot1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "transposed",
+        "question": "CLAY257 的盖子选哪种？",
+        "seeds": [
+          "similar1"
+        ],
+        "required": [
+          "similar1"
+        ],
+        "allowed": [
+          "similar1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "similar1"
+            ],
+            "first": [
+              "similar1"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "similar1"
+            ],
+            "first": [
+              "similar1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "similar1"
+            ],
+            "first": [
+              "similar1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "agreement",
+        "question": "灯笼册边距最后确认了吗？",
+        "seeds": [
+          "fold1"
+        ],
+        "required": [
+          "fold1",
+          "fold2"
+        ],
+        "allowed": [
+          "fold1",
+          "fold2"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "fold1"
+            ],
+            "first": [
+              "fold1",
+              "fold2"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "fold1"
+            ],
+            "first": [
+              "fold1",
+              "fold2"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "fold1"
+            ],
+            "first": [
+              "fold1",
+              "fold2"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "proposal",
+        "question": "月轮周末参展这件事有人答应吗？",
+        "seeds": [
+          "fact1"
+        ],
+        "required": [
+          "fact1"
+        ],
+        "allowed": [
+          "fact1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "fact1"
+            ],
+            "first": [
+              "fact1"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "fact1"
+            ],
+            "first": [
+              "fact1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "fact1"
+            ],
+            "first": [
+              "fact1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "setting",
+        "question": "琥珀色灯带要开多亮？",
+        "seeds": [
+          "amber1"
+        ],
+        "required": [
+          "amber1"
+        ],
+        "allowed": [
+          "amber1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "amber1"
+            ],
+            "first": [
+              "amber1"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "amber1"
+            ],
+            "first": [
+              "amber1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "amber1"
+            ],
+            "first": [
+              "amber1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "number",
+        "question": "定时器每天应该几点响？",
+        "seeds": [
+          "clock1"
+        ],
+        "required": [
+          "clock1"
+        ],
+        "allowed": [
+          "clock1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "clock1"
+            ],
+            "first": [
+              "clock1"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "clock1"
+            ],
+            "first": [
+              "clock1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "clock1"
+            ],
+            "first": [
+              "clock1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "syn-train",
+        "question": "火车票取消了吗？",
+        "seeds": [
+          "train1"
+        ],
+        "required": [
+          "train1"
+        ],
+        "allowed": [
+          "train1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "train1"
+            ],
+            "first": [
+              "train1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "train1"
+            ],
+            "first": [
+              "train1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "syn-return",
+        "question": "借阅的书籍最晚何时归还？",
+        "seeds": [
+          "books1"
+        ],
+        "required": [
+          "books1"
+        ],
+        "allowed": [
+          "books1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "books1"
+            ],
+            "first": [
+              "books1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "books1"
+            ],
+            "first": [
+              "books1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "syn-rain",
+        "question": "下雨天外出该带什么？",
+        "seeds": [
+          "umbrella1"
+        ],
+        "required": [
+          "umbrella1"
+        ],
+        "allowed": [
+          "umbrella1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "umbrella1"
+            ],
+            "first": [
+              "umbrella1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "umbrella1"
+            ],
+            "first": [
+              "umbrella1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "syn-chair",
+        "question": "庭院那张椅子的油漆是什么颜色？",
+        "seeds": [
+          "color1"
+        ],
+        "required": [
+          "color1"
+        ],
+        "allowed": [
+          "color1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "color1"
+            ],
+            "first": [
+              "color1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "color1"
+            ],
+            "first": [
+              "color1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "timeline",
+        "question": "青屿两次送样分别得到了什么回复？",
+        "seeds": [
+          "earlier1",
+          "later1"
+        ],
+        "required": [
+          "earlier1",
+          "later1"
+        ],
+        "allowed": [
+          "earlier1",
+          "later1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "later1",
+              "earlier1"
+            ],
+            "first": [
+              "earlier1",
+              "later1"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "later1",
+              "earlier1"
+            ],
+            "first": [
+              "earlier1",
+              "later1"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "later1",
+              "earlier1"
+            ],
+            "first": [
+              "earlier1",
+              "later1"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "two-hop",
+        "question": "KITE904 最后有没有收到？",
+        "seeds": [
+          "parcel1",
+          "transit1",
+          "signed1"
+        ],
+        "required": [
+          "parcel1",
+          "transit1",
+          "signed1"
+        ],
+        "allowed": [
+          "parcel1",
+          "transit1",
+          "signed1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "parcel1"
+            ],
+            "first": [
+              "parcel1"
+            ],
+            "extra": [
+              "transit1",
+              "signed1"
+            ]
+          },
+          "semantic": {
+            "hits": [
+              "parcel1"
+            ],
+            "first": [
+              "parcel1"
+            ],
+            "extra": [
+              "transit1",
+              "signed1"
+            ]
+          },
+          "mixed": {
+            "hits": [
+              "parcel1"
+            ],
+            "first": [
+              "parcel1"
+            ],
+            "extra": [
+              "transit1",
+              "signed1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "one-hop",
+        "question": "FRAME35 何时可以取走？",
+        "seeds": [
+          "frame1",
+          "postponed1"
+        ],
+        "required": [
+          "frame1",
+          "postponed1"
+        ],
+        "allowed": [
+          "frame1",
+          "postponed1"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "frame1"
+            ],
+            "first": [
+              "frame1"
+            ],
+            "extra": [
+              "postponed1"
+            ]
+          },
+          "semantic": {
+            "hits": [
+              "frame1"
+            ],
+            "first": [
+              "frame1"
+            ],
+            "extra": [
+              "postponed1"
+            ]
+          },
+          "mixed": {
+            "hits": [
+              "frame1"
+            ],
+            "first": [
+              "frame1"
+            ],
+            "extra": [
+              "postponed1"
+            ]
+          }
+        }
+      },
+      {
+        "id": "refusal",
+        "question": "东门钥匙现在该放哪？",
+        "seeds": [
+          "gate1"
+        ],
+        "required": [
+          "gate1",
+          "gate2"
+        ],
+        "allowed": [
+          "gate1",
+          "gate2"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "gate1"
+            ],
+            "first": [
+              "gate1",
+              "gate2"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "gate1"
+            ],
+            "first": [
+              "gate1",
+              "gate2"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "gate1"
+            ],
+            "first": [
+              "gate1",
+              "gate2"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "greeting",
+        "question": "早上好！",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "poem",
+        "question": "继续写一首春雨的诗。",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "arithmetic",
+        "question": "十九加三等于多少？",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "unseen",
+        "question": "项目 PEBBLE992 的情况如何？",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "new-task",
+        "question": "替我列三种纸飞机的折法。",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "unconnected",
+        "question": "为什么潮汐会周期性变化？",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "no-recall",
+        "question": "只按本轮，不要查 SLATE451。",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "sources": {
+      "yes0-0": {
+        "session": "yes0-0",
+        "role": "user",
+        "text": "AZ147 合成方盒为蓝色，表面有细条纹。",
+        "graph": false
+      },
+      "near0-0": {
+        "session": "near0-0",
+        "role": "user",
+        "text": "AZ174 合成方盒为绿色，表面有网格纹。",
+        "graph": false
+      },
+      "yes1-0": {
+        "session": "yes1-0",
+        "role": "user",
+        "text": "BK260 又称编号260，合成圆筒高十二格。",
+        "graph": false
+      },
+      "near1-0": {
+        "session": "near1-0",
+        "role": "user",
+        "text": "BK206 又称编号206，合成圆筒高九格。",
+        "graph": false
+      },
+      "yes2-0": {
+        "session": "yes2-0",
+        "role": "user",
+        "text": "CM318 合成薄片厚两格，边缘为白色。",
+        "graph": false
+      },
+      "near2-0": {
+        "session": "near2-0",
+        "role": "user",
+        "text": "CM381 合成薄片厚五格，边缘为黑色。",
+        "graph": false
+      },
+      "yes3-0": {
+        "session": "yes3-0",
+        "role": "user",
+        "text": "DN492 合成卡片原为红色，后更正为紫色。",
+        "graph": false
+      },
+      "near3-0": {
+        "session": "near3-0",
+        "role": "user",
+        "text": "DN429 合成卡片原为红色，后更正为灰色。",
+        "graph": false
+      },
+      "yes4-0": {
+        "session": "yes4-0",
+        "role": "user",
+        "text": "面团揉好后盖湿布醒二十分钟再整形。",
+        "graph": false
+      },
+      "near4-0": {
+        "session": "near4-0",
+        "role": "user",
+        "text": "花枝剪好后静置两小时再换水。",
+        "graph": false
+      },
+      "yes5-0": {
+        "session": "yes5-0",
+        "role": "user",
+        "text": "毛巾洗后发硬，可用温水加少量白醋浸泡后漂净，使其变软。",
+        "graph": false
+      },
+      "near5-0": {
+        "session": "near5-0",
+        "role": "user",
+        "text": "纸张受潮后板结，可用低温烘干再压平。",
+        "graph": false
+      },
+      "yes6-0": {
+        "session": "yes6-0",
+        "role": "user",
+        "text": "厚棉被抽真空收纳后，取出摊开轻拍即可恢复蓬松。",
+        "graph": false
+      },
+      "near6-0": {
+        "session": "near6-0",
+        "role": "user",
+        "text": "软面包压扁保存后，取出静置回软即可恢复松软。",
+        "graph": false
+      },
+      "yes7-0": {
+        "session": "yes7-0",
+        "role": "user",
+        "text": "土表干了先别浇，向下探两指仍湿润就再等等。",
+        "graph": false
+      },
+      "near7-0": {
+        "session": "near7-0",
+        "role": "user",
+        "text": "墙面涂料表干了先别擦，等整层干透再轻磨。",
+        "graph": false
+      },
+      "near8-0": {
+        "session": "near8-0",
+        "role": "user",
+        "text": "旧木椅日常清洁可先用软布擦去浮灰。",
+        "graph": false
+      },
+      "near9-0": {
+        "session": "near9-0",
+        "role": "user",
+        "text": "红豆沙甜品可加少量陈皮增香。",
+        "graph": false
+      },
+      "near10-0": {
+        "session": "near10-0",
+        "role": "user",
+        "text": "薄荷叶可用来泡水，清洗后沥干即可。",
+        "graph": false
+      },
+      "near11-0": {
+        "session": "near11-0",
+        "role": "user",
+        "text": "纸船折法：先对折纸张，再把两角折向中线。",
+        "graph": false
+      }
+    },
+    "background": 980,
+    "cases": [
+      {
+        "id": "1",
+        "question": "AZ147 合成方盒的颜色和纹理是什么？",
+        "seeds": [
+          "yes0-0"
+        ],
+        "required": [
+          "yes0-0"
+        ],
+        "allowed": [
+          "yes0-0"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "yes0-0"
+            ],
+            "first": [
+              "yes0-0"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "yes0-0"
+            ],
+            "first": [
+              "yes0-0"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "yes0-0"
+            ],
+            "first": [
+              "yes0-0"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "2",
+        "question": "BK260（编号260）合成圆筒有多高？",
+        "seeds": [
+          "yes1-0"
+        ],
+        "required": [
+          "yes1-0"
+        ],
+        "allowed": [
+          "yes1-0"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "yes1-0"
+            ],
+            "first": [
+              "yes1-0"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "yes1-0"
+            ],
+            "first": [
+              "yes1-0"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "yes1-0"
+            ],
+            "first": [
+              "yes1-0"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "3",
+        "question": "代号 ＣＭ３１８ 的合成薄片厚度是多少？",
+        "seeds": [
+          "yes2-0"
+        ],
+        "required": [
+          "yes2-0"
+        ],
+        "allowed": [
+          "yes2-0"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "yes2-0"
+            ],
+            "first": [
+              "yes2-0"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "yes2-0"
+            ],
+            "first": [
+              "yes2-0"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "yes2-0"
+            ],
+            "first": [
+              "yes2-0"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "4",
+        "question": "DN492 合成卡片更正前与更正后分别是什么颜色？",
+        "seeds": [
+          "yes3-0"
+        ],
+        "required": [
+          "yes3-0"
+        ],
+        "allowed": [
+          "yes3-0"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "yes3-0"
+            ],
+            "first": [
+              "yes3-0"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "yes3-0"
+            ],
+            "first": [
+              "yes3-0"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "yes3-0"
+            ],
+            "first": [
+              "yes3-0"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "5",
+        "question": "面团揉好后静置多久？",
+        "seeds": [
+          "yes4-0"
+        ],
+        "required": [
+          "yes4-0"
+        ],
+        "allowed": [
+          "yes4-0"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "yes4-0"
+            ],
+            "first": [
+              "yes4-0"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "yes4-0"
+            ],
+            "first": [
+              "yes4-0"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "yes4-0"
+            ],
+            "first": [
+              "yes4-0"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "6",
+        "question": "纯棉毛巾洗后板结，怎样处理能变软？",
+        "seeds": [
+          "yes5-0"
+        ],
+        "required": [
+          "yes5-0"
+        ],
+        "allowed": [
+          "yes5-0"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "yes5-0"
+            ],
+            "first": [
+              "yes5-0"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "yes5-0"
+            ],
+            "first": [
+              "yes5-0"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "yes5-0"
+            ],
+            "first": [
+              "yes5-0"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "7",
+        "question": "厚棉被压扁收纳后如何恢复蓬松？",
+        "seeds": [
+          "yes6-0"
+        ],
+        "required": [
+          "yes6-0"
+        ],
+        "allowed": [
+          "yes6-0"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "yes6-0"
+            ],
+            "first": [
+              "yes6-0"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "yes6-0"
+            ],
+            "first": [
+              "yes6-0"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "yes6-0"
+            ],
+            "first": [
+              "yes6-0"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "8",
+        "question": "盆栽土表干了还要马上浇水吗？",
+        "seeds": [
+          "yes7-0"
+        ],
+        "required": [
+          "yes7-0"
+        ],
+        "allowed": [
+          "yes7-0"
+        ],
+        "results": {
+          "literal": {
+            "hits": [
+              "yes7-0"
+            ],
+            "first": [
+              "yes7-0"
+            ],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [
+              "yes7-0"
+            ],
+            "first": [
+              "yes7-0"
+            ],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [
+              "yes7-0"
+            ],
+            "first": [
+              "yes7-0"
+            ],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "9",
+        "question": "怎样给旧木椅重新上漆？",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "10",
+        "question": "煮红豆前需要浸泡多久？",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "11",
+        "question": "阳台的薄荷叶子发黄是什么原因？",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      },
+      {
+        "id": "12",
+        "question": "请写一段描写纸船漂流的短诗。",
+        "seeds": [],
+        "required": [],
+        "allowed": [],
+        "results": {
+          "literal": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "semantic": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          },
+          "mixed": {
+            "hits": [],
+            "first": [],
+            "extra": []
+          }
+        }
+      }
+    ]
+  }
+}

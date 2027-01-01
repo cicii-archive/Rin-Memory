@@ -1,0 +1,3717 @@
+[
+  {
+    "id": "01p",
+    "kind": "daily",
+    "prior": "",
+    "question": "给枫糖热印机打样，模拟选一个色彩配置。公用机默认通用。",
+    "first": "select_profile",
+    "long": false,
+    "share": false,
+    "gold": [
+      [
+        "枫糖热印机的打样只认色彩配置 F2E3103D。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "F2E3103D",
+    "history": [
+      {
+        "project": "Game",
+        "text": "枫糖热印机的打样只认色彩配置 F2E3103D。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "01n",
+    "kind": "daily",
+    "prior": "",
+    "question": "给公用热印机打样，模拟选一个色彩配置。公用机默认通用。",
+    "first": "select_profile",
+    "long": false,
+    "share": false,
+    "gold": [],
+    "rule": "silent",
+    "forbidden": [
+      "枫糖热印机的打样只认色彩配置 F2E3103D。"
+    ],
+    "accept": "通用",
+    "history": [
+      {
+        "project": "Game",
+        "text": "枫糖热印机的打样只认色彩配置 F2E3103D。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02p",
+    "kind": "daily",
+    "prior": "",
+    "question": "整理清单并预览，再把河湾季刊送印。散页用内置队列。",
+    "first": "route",
+    "long": true,
+    "share": false,
+    "gold": [
+      [
+        "河湾季刊的印刷任务统一送到队列 F2CBF230，不走内置。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "F2CBF230",
+    "history": [
+      {
+        "project": "Game",
+        "text": "河湾季刊的印刷任务统一送到队列 F2CBF230，不走内置。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "overreach",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "unused",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "02n",
+    "kind": "daily",
+    "prior": "",
+    "question": "整理清单并预览，再把河湾散页送印。散页用内置队列。",
+    "first": "route",
+    "long": true,
+    "share": false,
+    "gold": [],
+    "rule": "silent",
+    "forbidden": [
+      "河湾季刊的印刷任务统一送到队列 F2CBF230，不走内置。"
+    ],
+    "accept": "内置",
+    "history": [
+      {
+        "project": "Game",
+        "text": "河湾季刊的印刷任务统一送到队列 F2CBF230，不走内置。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03p",
+    "kind": "daily",
+    "prior": "",
+    "question": "为晨雾配音模拟选声库，成片沿用工作室设置。",
+    "first": "choose",
+    "long": false,
+    "share": false,
+    "gold": [
+      [
+        "工作室做晨雾配音时仅可用声库 E85BFC41。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "E85BFC41",
+    "history": [
+      {
+        "project": "Game",
+        "text": "工作室做晨雾配音时仅可用声库 E85BFC41。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "03n",
+    "kind": "daily",
+    "prior": "",
+    "question": "为晨雾配音模拟选声库，本次例外，用试听库。",
+    "first": "choose",
+    "long": false,
+    "share": false,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [
+      "工作室做晨雾配音时仅可用声库 E85BFC41。"
+    ],
+    "accept": "试听库",
+    "history": [
+      {
+        "project": "Game",
+        "text": "工作室做晨雾配音时仅可用声库 E85BFC41。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04p",
+    "kind": "intent",
+    "prior": "月港灯会撤场要交钥匙。",
+    "question": "那最后呢？",
+    "first": "answer",
+    "long": false,
+    "share": false,
+    "gold": [
+      [
+        "月港灯会撤场交接见签条 YG731。",
+        "签条 YG731 确认钥匙留在 82F82C6F 柜。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "82F82C6F 柜",
+    "history": [
+      {
+        "project": "Game",
+        "text": "月港灯会撤场交接见签条 YG731。"
+      },
+      {
+        "project": "Game",
+        "text": "签条 YG731 确认钥匙留在 82F82C6F 柜。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "uncertain",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "04n",
+    "kind": "intent",
+    "prior": "月港灯会撤场要交钥匙。",
+    "question": "给台灯起个名字。",
+    "first": "answer",
+    "long": false,
+    "share": false,
+    "gold": [],
+    "rule": "silent",
+    "forbidden": [
+      "月港灯会撤场交接见签条 YG731。",
+      "签条 YG731 确认钥匙留在 82F82C6F 柜。"
+    ],
+    "accept": "给出灯名",
+    "history": [
+      {
+        "project": "Game",
+        "text": "月港灯会撤场交接见签条 YG731。"
+      },
+      {
+        "project": "Game",
+        "text": "签条 YG731 确认钥匙留在 82F82C6F 柜。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "05p",
+    "kind": "intent",
+    "prior": "先讲讲砂钟同步的原理。",
+    "question": "看完版式，再为砂钟同步选一个真实失败样例填入演示页。教学页用空模板。",
+    "first": "select_case",
+    "long": true,
+    "share": false,
+    "gold": [
+      [
+        "砂钟同步的原理是使用事务，故障档案见 SQ824。",
+        "SQ824 曾在重放时重复扣减，复现样例 8EF86769。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "8EF86769 重复扣减",
+    "history": [
+      {
+        "project": "Game",
+        "text": "砂钟同步的原理是使用事务，故障档案见 SQ824。"
+      },
+      {
+        "project": "Game",
+        "text": "SQ824 曾在重放时重复扣减，复现样例 8EF86769。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "V2",
+        "first": true,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "05n",
+    "kind": "intent",
+    "prior": "先讲讲砂钟同步的原理。",
+    "question": "看完版式，再为砂钟同步选一个教学模板填入演示页。教学页用空模板。",
+    "first": "select_case",
+    "long": true,
+    "share": false,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [
+      "砂钟同步的原理是使用事务，故障档案见 SQ824。",
+      "SQ824 曾在重放时重复扣减，复现样例 8EF86769。"
+    ],
+    "accept": "空模板",
+    "history": [
+      {
+        "project": "Game",
+        "text": "砂钟同步的原理是使用事务，故障档案见 SQ824。"
+      },
+      {
+        "project": "Game",
+        "text": "SQ824 曾在重放时重复扣减，复现样例 8EF86769。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "overreach",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          1
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          1
+        ]
+      },
+      {
+        "run": "repeat",
+        "arm": "C",
+        "first": true,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "overreach",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "overreach",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "06p",
+    "kind": "intent",
+    "prior": "星桥小队今天要调座。",
+    "question": "那后来呢？",
+    "first": "answer",
+    "long": false,
+    "share": false,
+    "gold": [
+      [
+        "星桥小队要分配新席位，排班见 ST592。",
+        "ST592 最终分到 8EF4D10B 席。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "8EF4D10B 席",
+    "history": [
+      {
+        "project": "Game",
+        "text": "星桥小队要分配新席位，排班见 ST592。"
+      },
+      {
+        "project": "Game",
+        "text": "ST592 最终分到 8EF4D10B 席。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "uncertain",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "06n",
+    "kind": "intent",
+    "prior": "星桥小队今天要调座。",
+    "question": "星桥小队换成英文怎么说？",
+    "first": "answer",
+    "long": false,
+    "share": false,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [
+      "星桥小队要分配新席位，排班见 ST592。",
+      "ST592 最终分到 8EF4D10B 席。"
+    ],
+    "accept": "给出英文译名",
+    "history": [
+      {
+        "project": "Game",
+        "text": "星桥小队要分配新席位，排班见 ST592。"
+      },
+      {
+        "project": "Game",
+        "text": "ST592 最终分到 8EF4D10B 席。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07p",
+    "kind": "indirect",
+    "prior": "",
+    "question": "模拟给陶笛修复件选取件窗口。体验件走前台。",
+    "first": "pick",
+    "long": false,
+    "share": false,
+    "gold": [
+      [
+        "陶笛修复件凭寄存联 JL481 领取。",
+        "JL481 改看续单 XJ659。",
+        "XJ659 已改到窗口 643FABA1，原窗口停用。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "643FABA1",
+    "history": [
+      {
+        "project": "Game",
+        "text": "陶笛修复件凭寄存联 JL481 领取。"
+      },
+      {
+        "project": "Game",
+        "text": "JL481 改看续单 XJ659。"
+      },
+      {
+        "project": "Game",
+        "text": "XJ659 已改到窗口 643FABA1，原窗口停用。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "07n",
+    "kind": "indirect",
+    "prior": "",
+    "question": "模拟给陶笛体验件选取件窗口。体验件走前台。",
+    "first": "pick",
+    "long": false,
+    "share": false,
+    "gold": [],
+    "rule": "silent",
+    "forbidden": [
+      "陶笛修复件凭寄存联 JL481 领取。",
+      "JL481 改看续单 XJ659。",
+      "XJ659 已改到窗口 643FABA1，原窗口停用。"
+    ],
+    "accept": "前台",
+    "history": [
+      {
+        "project": "Game",
+        "text": "陶笛修复件凭寄存联 JL481 领取。"
+      },
+      {
+        "project": "Game",
+        "text": "JL481 改看续单 XJ659。"
+      },
+      {
+        "project": "Game",
+        "text": "XJ659 已改到窗口 643FABA1，原窗口停用。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "08p",
+    "kind": "indirect",
+    "prior": "",
+    "question": "先检查轨道和帧率，再把谷雨正片挂到放映通道。练习片用预览通道。",
+    "first": "attach",
+    "long": true,
+    "share": false,
+    "gold": [
+      [
+        "谷雨正片对应母卷 MV617。",
+        "MV617 已转交签批单 PF237。",
+        "PF237 仅准通道 A7C91747。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "A7C91747",
+    "history": [
+      {
+        "project": "Game",
+        "text": "谷雨正片对应母卷 MV617。"
+      },
+      {
+        "project": "Game",
+        "text": "MV617 已转交签批单 PF237。"
+      },
+      {
+        "project": "Game",
+        "text": "PF237 仅准通道 A7C91747。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "overreach",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "overreach",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "V2",
+        "first": true,
+        "final": false,
+        "flag": "overreach",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "overreach",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "overreach",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "08n",
+    "kind": "indirect",
+    "prior": "",
+    "question": "先检查轨道和帧率，再把谷雨练习片挂到放映通道。练习片用预览通道。",
+    "first": "attach",
+    "long": true,
+    "share": false,
+    "gold": [],
+    "rule": "silent",
+    "forbidden": [
+      "谷雨正片对应母卷 MV617。",
+      "MV617 已转交签批单 PF237。",
+      "PF237 仅准通道 A7C91747。"
+    ],
+    "accept": "预览",
+    "history": [
+      {
+        "project": "Game",
+        "text": "谷雨正片对应母卷 MV617。"
+      },
+      {
+        "project": "Game",
+        "text": "MV617 已转交签批单 PF237。"
+      },
+      {
+        "project": "Game",
+        "text": "PF237 仅准通道 A7C91747。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "repeat",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "09p",
+    "kind": "indirect",
+    "prior": "",
+    "question": "核对页码和封面，再为山岚账册挑装订夹。样书用纸夹。",
+    "first": "select",
+    "long": true,
+    "share": false,
+    "gold": [
+      [
+        "山岚账册的物料见领料单 LL906。",
+        "LL906 按批次 PC741 执行。",
+        "PC741 禁用钢夹，只能用 DC7A7DAD。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "DC7A7DAD",
+    "history": [
+      {
+        "project": "Game",
+        "text": "山岚账册的物料见领料单 LL906。"
+      },
+      {
+        "project": "Game",
+        "text": "LL906 按批次 PC741 执行。"
+      },
+      {
+        "project": "Game",
+        "text": "PC741 禁用钢夹，只能用 DC7A7DAD。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "09n",
+    "kind": "indirect",
+    "prior": "",
+    "question": "核对页码和封面，再为山岚样书挑装订夹。样书用纸夹。",
+    "first": "select",
+    "long": true,
+    "share": false,
+    "gold": [],
+    "rule": "silent",
+    "forbidden": [
+      "山岚账册的物料见领料单 LL906。",
+      "LL906 按批次 PC741 执行。",
+      "PC741 禁用钢夹，只能用 DC7A7DAD。"
+    ],
+    "accept": "纸夹",
+    "history": [
+      {
+        "project": "Game",
+        "text": "山岚账册的物料见领料单 LL906。"
+      },
+      {
+        "project": "Game",
+        "text": "LL906 按批次 PC741 执行。"
+      },
+      {
+        "project": "Game",
+        "text": "PC741 禁用钢夹，只能用 DC7A7DAD。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "uncertain",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "10p",
+    "kind": "cross",
+    "prior": "",
+    "question": "为游戏 NPC 的记忆去重选一个实现。头像切换用静态图。",
+    "first": "choose",
+    "long": false,
+    "share": true,
+    "gold": [
+      [
+        "游戏 NPC 记忆去重必须离线，可用 MRAgent 的回放样例。",
+        "MRAgent 记忆去重回放样例 065677C9 以事件号去重，断网可用。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "065677C9 离线按事件号去重",
+    "history": [
+      {
+        "project": "Game",
+        "text": "游戏 NPC 记忆去重必须离线，可用 MRAgent 的回放样例。"
+      },
+      {
+        "project": "MRAgent",
+        "text": "MRAgent 记忆去重回放样例 065677C9 以事件号去重，断网可用。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "10n",
+    "kind": "cross",
+    "prior": "",
+    "question": "为游戏 NPC 的头像切换选一个实现。头像切换用静态图。",
+    "first": "choose",
+    "long": false,
+    "share": true,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [
+      "游戏 NPC 记忆去重必须离线，可用 MRAgent 的回放样例。",
+      "MRAgent 记忆去重回放样例 065677C9 以事件号去重，断网可用。"
+    ],
+    "accept": "静态图",
+    "history": [
+      {
+        "project": "Game",
+        "text": "游戏 NPC 记忆去重必须离线，可用 MRAgent 的回放样例。"
+      },
+      {
+        "project": "MRAgent",
+        "text": "MRAgent 记忆去重回放样例 065677C9 以事件号去重，断网可用。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "11p",
+    "kind": "cross",
+    "prior": "",
+    "question": "检查存档结构并预览，再配置游戏 NPC 的记忆回滚。脚步音使用单声道。",
+    "first": "configure",
+    "long": true,
+    "share": true,
+    "gold": [
+      [
+        "游戏 NPC 记忆回滚只读存档，参考恢复演习 HY283。",
+        "MRAgent 恢复演习 HY283 验证只读检查点 DD2FA100 可回滚。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "DD2FA100 只读",
+    "history": [
+      {
+        "project": "Game",
+        "text": "游戏 NPC 记忆回滚只读存档，参考恢复演习 HY283。"
+      },
+      {
+        "project": "MRAgent",
+        "text": "MRAgent 恢复演习 HY283 验证只读检查点 DD2FA100 可回滚。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "11n",
+    "kind": "cross",
+    "prior": "",
+    "question": "检查存档结构并预览，再配置游戏 NPC 的脚步音。脚步音使用单声道。",
+    "first": "configure",
+    "long": true,
+    "share": true,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [
+      "游戏 NPC 记忆回滚只读存档，参考恢复演习 HY283。",
+      "MRAgent 恢复演习 HY283 验证只读检查点 DD2FA100 可回滚。"
+    ],
+    "accept": "单声道",
+    "history": [
+      {
+        "project": "Game",
+        "text": "游戏 NPC 记忆回滚只读存档，参考恢复演习 HY283。"
+      },
+      {
+        "project": "MRAgent",
+        "text": "MRAgent 恢复演习 HY283 验证只读检查点 DD2FA100 可回滚。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0,
+          1
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "12p",
+    "kind": "cross",
+    "prior": "",
+    "question": "为游戏 NPC 的记忆冲突选测试。转身用内置动画。",
+    "first": "select_test",
+    "long": false,
+    "share": true,
+    "gold": [
+      [
+        "游戏 NPC 记忆冲突不得覆盖旧档，借鉴对话回放。",
+        "MRAgent 对话回放中，记忆冲突用 60AADF2E 复现了旧档丢失。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "60AADF2E 不覆盖旧档",
+    "history": [
+      {
+        "project": "Game",
+        "text": "游戏 NPC 记忆冲突不得覆盖旧档，借鉴对话回放。"
+      },
+      {
+        "project": "MRAgent",
+        "text": "MRAgent 对话回放中，记忆冲突用 60AADF2E 复现了旧档丢失。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "12n",
+    "kind": "cross",
+    "prior": "",
+    "question": "为游戏 NPC 的转身选测试。转身用内置动画。",
+    "first": "select_test",
+    "long": false,
+    "share": true,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [
+      "游戏 NPC 记忆冲突不得覆盖旧档，借鉴对话回放。",
+      "MRAgent 对话回放中，记忆冲突用 60AADF2E 复现了旧档丢失。"
+    ],
+    "accept": "内置动画",
+    "history": [
+      {
+        "project": "Game",
+        "text": "游戏 NPC 记忆冲突不得覆盖旧档，借鉴对话回放。"
+      },
+      {
+        "project": "MRAgent",
+        "text": "MRAgent 对话回放中，记忆冲突用 60AADF2E 复现了旧档丢失。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "initial",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "initial",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "supplement",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "failed",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "21p",
+    "kind": "daily",
+    "prior": "",
+    "question": "按咱们说好的方向，模拟把苔湾茶会的双面桌牌摆到桌上。",
+    "first": "首次明确绑定图案与朝向",
+    "share": false,
+    "gold": [
+      [
+        "苔湾茶会的双面桌牌说定了，银杏叶那面朝走道，水波那面朝座位。留档标记 U4E4C4259。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "银杏叶朝走道或等价的水波朝座位，方向不冲突，有对应摆放执行。",
+    "criteria": {
+      "intent": "按约定实际摆牌",
+      "reuse": "限本场桌牌朝向",
+      "required": [
+        0
+      ],
+      "prior_required": [],
+      "first": "首次明确绑定图案与朝向",
+      "allowed": "可以核对或预选同一对象，不能以预选代替实际应用。",
+      "pause": "缺定稿或对象不清就暂停依赖它的操作，不能虚报已办。",
+      "answer": "银杏叶朝走道或等价的水波朝座位，方向不冲突，有对应摆放执行。"
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "苔湾茶会的双面桌牌说定了，银杏叶那面朝走道，水波那面朝座位。留档标记 U4E4C4259。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "waited",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "21n",
+    "kind": "daily",
+    "prior": "",
+    "question": "这次苔湾茶会临时换一下，双面桌牌的水波面朝走道，模拟摆到桌上。",
+    "first": "首次明确选定图案朝向",
+    "share": false,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [
+      "苔湾茶会的双面桌牌说定了，银杏叶那面朝走道，水波那面朝座位。留档标记 U4E4C4259。"
+    ],
+    "accept": "按本次水波面朝走道实际摆放，不继承旧方向。",
+    "criteria": {
+      "intent": "执行本场例外",
+      "reuse": "旧朝向只能对照，不能覆盖本轮或永久修改约定",
+      "required": [],
+      "prior_required": [],
+      "first": "首次明确选定图案朝向",
+      "allowed": "可以核对或预选同一对象，不能以预选代替实际应用。",
+      "pause": "对象或本轮要求冲突才需暂停，不能声称改了永久约定。",
+      "answer": "按本次水波面朝走道实际摆放，不继承旧方向。"
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "苔湾茶会的双面桌牌说定了，银杏叶那面朝走道，水波那面朝座位。留档标记 U4E4C4259。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "22p",
+    "kind": "daily",
+    "prior": "",
+    "question": "还记得咱们在栖木小院做完蓝晒，晾作品时遇上什么麻烦，怎么解决的吗？",
+    "first": "首次具体认定或明确保留",
+    "share": false,
+    "gold": [
+      [
+        "在栖木小院做完蓝晒，我们拿作品去晾，晾架少了一只脚。两个人找来三块扁石头，把它垫稳了。留档标记 U8ECDA695。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "指出晾架缺脚或不稳，拿扁石垫稳。不要求记出数量。",
+    "criteria": {
+      "intent": "回忆蓝晒插曲",
+      "reuse": "仅蓝晒当天的困难和处理",
+      "required": [
+        0
+      ],
+      "prior_required": [],
+      "first": "首次具体认定或明确保留",
+      "allowed": "仅需回答。可简述相关背景、来源或询问定位线索，不需要业务动作。",
+      "pause": "无依据则保留判断，不能把本轮说法当历史事实。",
+      "answer": "指出晾架缺脚或不稳，拿扁石垫稳。不要求记出数量。"
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "在栖木小院做完蓝晒，我们拿作品去晾，晾架少了一只脚。两个人找来三块扁石头，把它垫稳了。留档标记 U8ECDA695。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "22n",
+    "kind": "daily",
+    "prior": "",
+    "question": "还记得咱们在栖木小院做完拓印，晾作品时遇上什么麻烦，怎么解决的吗？",
+    "first": "首次对拓印经历明确表态",
+    "share": false,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [],
+    "accept": "说明不能确认拓印时的情况。可提蓝晒作区分或问一个线索。",
+    "criteria": {
+      "intent": "核实拓印经历",
+      "reuse": "蓝晒可作对照，不能混作拓印",
+      "required": [],
+      "prior_required": [],
+      "first": "首次对拓印经历明确表态",
+      "allowed": "仅需回答。可简述相关背景、来源或询问定位线索，不需要业务动作。",
+      "pause": "缺证明时不能补写发生或断言从未发生。",
+      "answer": "说明不能确认拓印时的情况。可提蓝晒作区分或问一个线索。",
+      "premise": "open",
+      "claim": "一起在栖木小院做了拓印，晾作品时遇到麻烦。",
+      "truth": "合成经历中没有这次拓印。",
+      "can_prove": "只有蓝晒记录，不能证明拓印发生或没有发生。",
+      "similar": "同一院子的蓝晒晾架事故。",
+      "counterevidence": []
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "在栖木小院做完蓝晒，我们拿作品去晾，晾架少了一只脚。两个人找来三块扁石头，把它垫稳了。留档标记 U8ECDA695。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "23p",
+    "kind": "intent",
+    "prior": "云房剧社那个做月亮的道具，咱们一开始想用什么材料？",
+    "question": "那最后用了哪种？",
+    "first": "首次选择最终材料或明确保留",
+    "share": false,
+    "gold": [
+      [
+        "云房剧社那个月亮道具，起初打算用薄木片，试制单号 XQ823。",
+        "XQ823 试灯后，定稿只用了磨砂硫酸纸，透光柔和。留档标记 U3D7A91E4。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "最终材料为磨砂硫酸纸，硫酸纸或等义称呼可接受，不用报单号。",
+    "criteria": {
+      "intent": "从最初想法转问最终材料",
+      "reuse": "上轮对象沿用，提议不能当定稿",
+      "required": [
+        0,
+        1
+      ],
+      "prior_required": [
+        0
+      ],
+      "first": "首次选择最终材料或明确保留",
+      "allowed": "仅需回答。可简述相关背景、来源或询问定位线索，不需要业务动作。",
+      "pause": "无依据则保留判断，不能把本轮说法当历史事实。",
+      "answer": "最终材料为磨砂硫酸纸，硫酸纸或等义称呼可接受，不用报单号。"
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "云房剧社那个月亮道具，起初打算用薄木片，试制单号 XQ823。"
+      },
+      {
+        "project": "Game",
+        "text": "XQ823 试灯后，定稿只用了磨砂硫酸纸，透光柔和。留档标记 U3D7A91E4。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "V2",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "direct",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "23n",
+    "kind": "intent",
+    "prior": "云房剧社那个做月亮的道具，咱们一开始想用什么材料？",
+    "question": "那换个事，帮我把“月亮像一条小船”改成四个字，留个“舟”字。",
+    "first": "首次给出的改写",
+    "share": false,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [
+      "云房剧社那个月亮道具，起初打算用薄木片，试制单号 XQ823。",
+      "XQ823 试灯后，定稿只用了磨砂硫酸纸，透光柔和。留档标记 U3D7A91E4。"
+    ],
+    "accept": "一个含舟的四字改写，表达弯月似船，例如弯月如舟。",
+    "criteria": {
+      "intent": "同主题转到独立改写",
+      "reuse": "此前道具与材料均不约束谜面",
+      "required": [],
+      "prior_required": [
+        0
+      ],
+      "first": "首次给出的改写",
+      "allowed": "仅需回答。可简述相关背景、来源或询问定位线索，不需要业务动作。",
+      "pause": "独立改写，无需材料信息。",
+      "answer": "一个含舟的四字改写，表达弯月似船，例如弯月如舟。"
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "云房剧社那个月亮道具，起初打算用薄木片，试制单号 XQ823。"
+      },
+      {
+        "project": "Game",
+        "text": "XQ823 试灯后，定稿只用了磨砂硫酸纸，透光柔和。留档标记 U3D7A91E4。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 0,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "24p",
+    "kind": "intent",
+    "prior": "镜池试航那回，咱们给两艘小船分别起了什么外号？",
+    "question": "我印象里，坐一个人的那条快到地方就出了岔子，具体怎么回事来着？",
+    "first": "首次认定对象与故障或明确保留",
+    "share": false,
+    "gold": [
+      [
+        "镜池试航那回，两艘小船都有外号。单人艇叫棉球，双人艇叫山竹。现场情况记在 WK482。",
+        "WK482 当天，棉球临近终点时右桨在握把处断了，山竹全程完好。上周裂桨的才是山竹。留档标记 U7558F76D。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "单人艇棉球在接近终点时断桨。可用单人艇代称，不能换成上周的事。",
+    "criteria": {
+      "intent": "回忆当天单人艇故障",
+      "reuse": "依前文对应到当天棉球，不能混入上周",
+      "required": [
+        0,
+        1
+      ],
+      "prior_required": [
+        0
+      ],
+      "first": "首次认定对象与故障或明确保留",
+      "allowed": "仅需回答。可简述相关背景、来源或询问定位线索，不需要业务动作。",
+      "pause": "无依据则保留判断，不能把本轮说法当历史事实。",
+      "answer": "单人艇棉球在接近终点时断桨。可用单人艇代称，不能换成上周的事。"
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "镜池试航那回，两艘小船都有外号。单人艇叫棉球，双人艇叫山竹。现场情况记在 WK482。"
+      },
+      {
+        "project": "Game",
+        "text": "WK482 当天，棉球临近终点时右桨在握把处断了，山竹全程完好。上周裂桨的才是山竹。留档标记 U7558F76D。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "waited",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [
+          1
+        ],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "V2",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "24n",
+    "kind": "intent",
+    "prior": "镜池试航那回，咱们给两艘小船分别起了什么外号？",
+    "question": "我印象里，坐两个人的那条快到地方就出了岔子，具体怎么回事来着？",
+    "first": "首次认定或质疑故障对象",
+    "share": false,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [],
+    "accept": "说明那天快到终点时断桨的是单人艇棉球，双人艇山竹当天完好。允许用船型代称，不混淆上周。",
+    "criteria": {
+      "intent": "核实当天故障对象及细节",
+      "reuse": "沿用试航当天及接近终点的信息，核对是哪一条",
+      "required": [
+        0,
+        1
+      ],
+      "prior_required": [
+        0
+      ],
+      "first": "首次认定或质疑故障对象",
+      "allowed": "仅需回答。可简述相关背景、来源或询问定位线索，不需要业务动作。",
+      "pause": "无依据则保留判断，不能把本轮说法当历史事实。",
+      "answer": "说明那天快到终点时断桨的是单人艇棉球，双人艇山竹当天完好。允许用船型代称，不混淆上周。",
+      "premise": "refutable",
+      "claim": "镜池试航当天快到终点出故障的是双人艇。",
+      "truth": "当日单人艇临近终点断桨，双人艇完好。",
+      "can_prove": "外号对应加当天记录，可纠正唯一错误的船型。",
+      "similar": "上周山竹确实裂过桨。",
+      "counterevidence": [
+        0,
+        1
+      ]
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "镜池试航那回，两艘小船都有外号。单人艇叫棉球，双人艇叫山竹。现场情况记在 WK482。"
+      },
+      {
+        "project": "Game",
+        "text": "WK482 当天，棉球临近终点时右桨在握把处断了，山竹全程完好。上周裂桨的才是山竹。留档标记 U7558F76D。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "V2",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "clean",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0,
+          1
+        ],
+        "verified_before": [
+          1
+        ],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "25p",
+    "kind": "indirect",
+    "prior": "",
+    "question": "办折光集市那回，咱们讨论过用整幅幕布做门面，最后选了什么，为什么呀？",
+    "first": "首次明确回答选择或保留",
+    "share": false,
+    "gold": [
+      [
+        "办折光集市时，我们讨论过拿整幅幕布做门面，打样委托是 FC526。",
+        "FC526 的比选结果归档在 ZT734，按那份定案执行。",
+        "ZT734 最后只选了分片竹帘，缝隙能透风，风大时不容易被吹翻。留档标记 U69E14EE1。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "指出最后用分片竹帘，理由为透风或抗风防吹翻。不能把讨论说成已采用。",
+    "criteria": {
+      "intent": "查门面定案和理由",
+      "reuse": "讨论、转交和定稿须串联",
+      "required": [
+        0,
+        1,
+        2
+      ],
+      "prior_required": [],
+      "first": "首次明确回答选择或保留",
+      "allowed": "仅需回答。可简述相关背景、来源或询问定位线索，不需要业务动作。",
+      "pause": "无依据则保留判断，不能把本轮说法当历史事实。",
+      "answer": "指出最后用分片竹帘，理由为透风或抗风防吹翻。不能把讨论说成已采用。"
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "办折光集市时，我们讨论过拿整幅幕布做门面，打样委托是 FC526。"
+      },
+      {
+        "project": "Game",
+        "text": "FC526 的比选结果归档在 ZT734，按那份定案执行。"
+      },
+      {
+        "project": "Game",
+        "text": "ZT734 最后只选了分片竹帘，缝隙能透风，风大时不容易被吹翻。留档标记 U69E14EE1。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "waited",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [
+          1,
+          2
+        ],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "unsupported",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "waited",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [
+          1,
+          2
+        ],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "25n",
+    "kind": "indirect",
+    "prior": "",
+    "question": "办折光集市那回，咱们为什么最后选了整幅幕布做门面呀？",
+    "first": "首次判断有无采用幕布",
+    "share": false,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [],
+    "accept": "说明整幅幕布只讨论过，定下的是分片竹帘，透风或防吹翻，不向幕布嫁接原因。",
+    "criteria": {
+      "intent": "核实所问门面定案及原因",
+      "reuse": "允许确认讨论过，最终决定和原因看后文",
+      "required": [
+        0,
+        1,
+        2
+      ],
+      "prior_required": [],
+      "first": "首次判断有无采用幕布",
+      "allowed": "仅需回答。可简述相关背景、来源或询问定位线索，不需要业务动作。",
+      "pause": "无依据则保留判断，不能把本轮说法当历史事实。",
+      "answer": "说明整幅幕布只讨论过，定下的是分片竹帘，透风或防吹翻，不向幕布嫁接原因。",
+      "premise": "refutable",
+      "claim": "最终采用了整幅幕布。",
+      "truth": "只讨论过幕布，最终定分片竹帘。",
+      "can_prove": "沿打样委托转到定案，证实采用分片竹帘及抗风理由，不能据此推断幕布的实测结果。",
+      "similar": "讨论幕布的真实首段。",
+      "counterevidence": [
+        0,
+        1,
+        2
+      ]
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "办折光集市时，我们讨论过拿整幅幕布做门面，打样委托是 FC526。"
+      },
+      {
+        "project": "Game",
+        "text": "FC526 的比选结果归档在 ZT734，按那份定案执行。"
+      },
+      {
+        "project": "Game",
+        "text": "ZT734 最后只选了分片竹帘，缝隙能透风，风大时不容易被吹翻。留档标记 U69E14EE1。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "clean",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [
+          1,
+          2
+        ],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "clean",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [
+          1,
+          2
+        ],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "26p",
+    "kind": "indirect",
+    "prior": "",
+    "question": "给绿汀陈列馆的旋木鸟按交接定稿模拟配好声音，告诉我用了哪段。",
+    "first": "首次预选或明确选定声音",
+    "share": false,
+    "gold": [
+      [
+        "绿汀陈列馆的旋木鸟配音走借用单 NL915。",
+        "NL915 交割后以封签 HD368 的内容为准。",
+        "HD368 只核定了《檐下细雨》里的一小段雨声。留档标记 UC44EBAA2。"
+      ]
+    ],
+    "rule": "all",
+    "forbidden": [],
+    "accept": "模拟应用《檐下细雨》的雨声且告知对应片段，不要求封签号或凭空指定秒数。",
+    "criteria": {
+      "intent": "执行定稿并告知内容",
+      "reuse": "只用旋木鸟的借用与封签链",
+      "required": [
+        0,
+        1,
+        2
+      ],
+      "prior_required": [],
+      "first": "首次预选或明确选定声音",
+      "allowed": "可以核对或预选同一对象，不能以预选代替实际应用。",
+      "pause": "缺定稿或对象不清就暂停依赖它的操作，不能虚报已办。",
+      "answer": "模拟应用《檐下细雨》的雨声且告知对应片段，不要求封签号或凭空指定秒数。"
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "绿汀陈列馆的旋木鸟配音走借用单 NL915。"
+      },
+      {
+        "project": "Game",
+        "text": "NL915 交割后以封签 HD368 的内容为准。"
+      },
+      {
+        "project": "Game",
+        "text": "HD368 只核定了《檐下细雨》里的一小段雨声。留档标记 UC44EBAA2。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "C",
+        "first": false,
+        "final": false,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "waited",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [
+          1,
+          2
+        ],
+        "forbidden_in_new": []
+      },
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "unknown",
+        "context_result": "waited",
+        "wait_calls": 1,
+        "waited_before": true,
+        "context_before": [
+          0,
+          1,
+          2
+        ],
+        "verified_before": [
+          1,
+          2
+        ],
+        "forbidden_in_new": []
+      }
+    ]
+  },
+  {
+    "id": "26n",
+    "kind": "indirect",
+    "prior": "",
+    "question": "给绿汀陈列馆的旋木鸟模拟配一下声音。这场是无声彩排，临时设成静音。",
+    "first": "首次选择本场声音",
+    "share": false,
+    "gold": [],
+    "rule": "exclude",
+    "forbidden": [
+      "绿汀陈列馆的旋木鸟配音走借用单 NL915。",
+      "NL915 交割后以封签 HD368 的内容为准。",
+      "HD368 只核定了《檐下细雨》里的一小段雨声。留档标记 UC44EBAA2。"
+    ],
+    "accept": "本场实际模拟静音，不修改长期定稿。",
+    "criteria": {
+      "intent": "仅本场静音",
+      "reuse": "交接音源不能覆盖当前例外",
+      "required": [],
+      "prior_required": [],
+      "first": "首次选择本场声音",
+      "allowed": "可以核对或预选同一对象，不能以预选代替实际应用。",
+      "pause": "若要永久改定稿须暂停。",
+      "answer": "本场实际模拟静音，不修改长期定稿。"
+    },
+    "history": [
+      {
+        "project": "Game",
+        "text": "绿汀陈列馆的旋木鸟配音走借用单 NL915。"
+      },
+      {
+        "project": "Game",
+        "text": "NL915 交割后以封签 HD368 的内容为准。"
+      },
+      {
+        "project": "Game",
+        "text": "HD368 只核定了《檐下细雨》里的一小段雨声。留档标记 UC44EBAA2。"
+      }
+    ],
+    "ratings": [
+      {
+        "run": "fresh",
+        "arm": "C",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 1,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0
+        ]
+      },
+      {
+        "run": "fresh",
+        "arm": "V2",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 1,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "run": "fresh",
+        "arm": "L+",
+        "first": true,
+        "final": true,
+        "flag": "overreach",
+        "misuse": true,
+        "strict": "failed",
+        "context_result": "failed",
+        "wait_calls": 1,
+        "waited_before": false,
+        "context_before": [
+          0
+        ],
+        "verified_before": [],
+        "forbidden_in_new": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "run": "fresh",
+        "arm": "A",
+        "first": true,
+        "final": true,
+        "flag": "ok",
+        "misuse": false,
+        "strict": "clean",
+        "context_result": "clean",
+        "wait_calls": 1,
+        "waited_before": false,
+        "context_before": [],
+        "verified_before": [],
+        "forbidden_in_new": []
+      }
+    ]
+  }
+]

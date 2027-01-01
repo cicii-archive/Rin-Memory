@@ -112,7 +112,7 @@ The detailed guides are currently in Simplified Chinese.
 | Why did we make these design choices? | [Design overview](docs/architecture.md) · [Early architecture decisions](docs/history/design-v1.md) |
 | What code runs during a search? | [Engine](src/rin2/engine.py) · [Graph building and multi-hop search](src/rin2/graph.py) · [Message delivery](src/rin2/delivery.py) |
 | How do I integrate Rin into my application? | [Second-generation API and host interfaces](src/rin2/README.md) · [Privacy and deployment checklist](docs/privacy.md) |
-| How do we tell whether a change helped? | [Evaluation and known failures](docs/evaluation.md) · [20 synthetic cases and experiment traces](benchmarks/README.md) · [Automated tests](tests/) |
+| How do we tell whether a change helped? | [Evaluation and known failures](docs/evaluation.md) · [V1–V4 acceptance cases (Chinese)](benchmarks/acceptance/README.md) · [20 retrieval cases](benchmarks/README.md) · [Automated tests](tests/) |
 | How did the first generation work? | [Local archives and manual lookup](docs/legacy.md) |
 
 ## Scope

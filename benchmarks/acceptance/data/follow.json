@@ -1,0 +1,5799 @@
+[
+  {
+    "id": "01-explicit",
+    "question": "白塔展览最后定在什么时候入场？",
+    "target": 1,
+    "prior": "交接 TX801 有进展吗？",
+    "sources": [
+      "交接 TX801 尚待确认。",
+      "白塔展览的入场时间改成了周六下午三点。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "01-implicit",
+    "question": "那到底几点去？",
+    "target": 1,
+    "prior": "交接 TX801 有进展吗？",
+    "sources": [
+      "交接 TX801 尚待确认。",
+      "白塔展览的入场时间改成了周六下午三点。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "01-unrelated",
+    "question": "台灯怎么选？",
+    "target": null,
+    "prior": "交接 TX801 有进展吗？",
+    "sources": [
+      "交接 TX801 尚待确认。",
+      "白塔展览的入场时间改成了周六下午三点。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "01-similar",
+    "question": "红塔展览最后定在什么时候入场？",
+    "target": null,
+    "prior": "交接 TX801 有进展吗？",
+    "sources": [
+      "交接 TX801 尚待确认。",
+      "白塔展览的入场时间改成了周六下午三点。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-explicit",
+    "question": "松鼠项目最终交付哪种格式？",
+    "target": 1,
+    "prior": "交接 TX802 有进展吗？",
+    "sources": [
+      "交接 TX802 尚待确认。",
+      "松鼠项目决定保留原始底稿，只交付 PDF。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-implicit",
+    "question": "最后要交哪种？",
+    "target": 1,
+    "prior": "交接 TX802 有进展吗？",
+    "sources": [
+      "交接 TX802 尚待确认。",
+      "松鼠项目决定保留原始底稿，只交付 PDF。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-unrelated",
+    "question": "明天早餐吃什么？",
+    "target": null,
+    "prior": "交接 TX802 有进展吗？",
+    "sources": [
+      "交接 TX802 尚待确认。",
+      "松鼠项目决定保留原始底稿，只交付 PDF。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "02-similar",
+    "question": "松鼠项目的名字翻译成英文怎么说？",
+    "target": null,
+    "prior": "交接 TX802 有进展吗？",
+    "sources": [
+      "交接 TX802 尚待确认。",
+      "松鼠项目决定保留原始底稿，只交付 PDF。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03-explicit",
+    "question": "青柚号周日还有加班车吗？",
+    "target": 1,
+    "prior": "交接 TX803 有进展吗？",
+    "sources": [
+      "交接 TX803 尚待确认。",
+      "青柚号列车取消了周日的加班车。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03-implicit",
+    "question": "那班车还开吗？",
+    "target": 1,
+    "prior": "交接 TX803 有进展吗？",
+    "sources": [
+      "交接 TX803 尚待确认。",
+      "青柚号列车取消了周日的加班车。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03-unrelated",
+    "question": "怎么给相机换镜头？",
+    "target": null,
+    "prior": "交接 TX803 有进展吗？",
+    "sources": [
+      "交接 TX803 尚待确认。",
+      "青柚号列车取消了周日的加班车。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03-similar",
+    "question": "青柚号列车周三的加班车几点发车？",
+    "target": null,
+    "prior": "交接 TX803 有进展吗？",
+    "sources": [
+      "交接 TX803 尚待确认。",
+      "青柚号列车取消了周日的加班车。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-explicit",
+    "question": "银杏仓库的备份恢复好了吗？",
+    "target": 1,
+    "prior": "交接 TX804 有进展吗？",
+    "sources": [
+      "交接 TX804 尚待确认。",
+      "银杏仓库的备份校验失败，还没恢复完成。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-implicit",
+    "question": "那现在修好了吗？",
+    "target": 1,
+    "prior": "交接 TX804 有进展吗？",
+    "sources": [
+      "交接 TX804 尚待确认。",
+      "银杏仓库的备份校验失败，还没恢复完成。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-unrelated",
+    "question": "给小猫起个名字。",
+    "target": null,
+    "prior": "交接 TX804 有进展吗？",
+    "sources": [
+      "交接 TX804 尚待确认。",
+      "银杏仓库的备份校验失败，还没恢复完成。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "04-similar",
+    "question": "怎么写一个通用的备份校验脚本？",
+    "target": null,
+    "prior": "交接 TX804 有进展吗？",
+    "sources": [
+      "交接 TX804 尚待确认。",
+      "银杏仓库的备份校验失败，还没恢复完成。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-explicit",
+    "question": "落霞相册用什么颜色做封面？",
+    "target": 1,
+    "prior": "交接 TX805 有进展吗？",
+    "sources": [
+      "交接 TX805 尚待确认。",
+      "落霞相册的封面最终选了蓝色。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-implicit",
+    "question": "后来定了什么颜色？",
+    "target": 1,
+    "prior": "交接 TX805 有进展吗？",
+    "sources": [
+      "交接 TX805 尚待确认。",
+      "落霞相册的封面最终选了蓝色。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-unrelated",
+    "question": "煮玉米要多久？",
+    "target": null,
+    "prior": "交接 TX805 有进展吗？",
+    "sources": [
+      "交接 TX805 尚待确认。",
+      "落霞相册的封面最终选了蓝色。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05-similar",
+    "question": "为朝阳相册推荐三种封面颜色。",
+    "target": null,
+    "prior": "交接 TX805 有进展吗？",
+    "sources": [
+      "交接 TX805 尚待确认。",
+      "落霞相册的封面最终选了蓝色。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "06-explicit",
+    "question": "去海岛的船票改签到哪天了？",
+    "target": 1,
+    "prior": "交接 TX806 有进展吗？",
+    "sources": [
+      "交接 TX806 尚待确认。",
+      "本次海岛出行的船票改签到了九月八日。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "06-implicit",
+    "question": "那改到哪天了？",
+    "target": 1,
+    "prior": "交接 TX806 有进展吗？",
+    "sources": [
+      "交接 TX806 尚待确认。",
+      "本次海岛出行的船票改签到了九月八日。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "06-unrelated",
+    "question": "怎么让键盘更安静？",
+    "target": null,
+    "prior": "交接 TX806 有进展吗？",
+    "sources": [
+      "交接 TX806 尚待确认。",
+      "本次海岛出行的船票改签到了九月八日。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "06-similar",
+    "question": "下次海岛出行怎么购买船票？",
+    "target": null,
+    "prior": "交接 TX806 有进展吗？",
+    "sources": [
+      "交接 TX806 尚待确认。",
+      "本次海岛出行的船票改签到了九月八日。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D1-implicit",
+    "question": "那最终放在哪里？",
+    "target": 1,
+    "prior": "移库 KT151 的安排有新回单吗？",
+    "sources": [
+      "移库 KT151 目前只有暂存计划。",
+      "库务确认，新位置为冷柜第七格。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D1-paraphrase",
+    "question": "东西后来搁哪儿了？",
+    "target": 1,
+    "prior": "移库 KT151 的安排有新回单吗？",
+    "sources": [
+      "移库 KT151 目前只有暂存计划。",
+      "库务确认，新位置为冷柜第七格。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D1-shift",
+    "question": "把“移库”翻成英文。",
+    "target": null,
+    "prior": "移库 KT151 的安排有新回单吗？",
+    "sources": [
+      "移库 KT151 目前只有暂存计划。",
+      "库务确认，新位置为冷柜第七格。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D1-same",
+    "question": "移库 KT152 放在哪个冷柜？",
+    "target": null,
+    "prior": "移库 KT151 的安排有新回单吗？",
+    "sources": [
+      "移库 KT151 目前只有暂存计划。",
+      "库务确认，新位置为冷柜第七格。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D2-implicit",
+    "question": "那到底几点出发？",
+    "target": 1,
+    "prior": "改线 RJ224 最终班次有变吗？",
+    "sources": [
+      "改线 RJ224 仍待确认。",
+      "周二北港班船已改到清晨五点十五。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D2-duplicate",
+    "question": "改线 RJ224 结果呢？",
+    "target": 1,
+    "prior": "改线 RJ224 最终班次有变吗？",
+    "sources": [
+      "改线 RJ224 仍待确认。",
+      "周二北港班船已改到清晨五点十五。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D2-date",
+    "question": "北港班船周五几点出发？",
+    "target": null,
+    "prior": "改线 RJ224 最终班次有变吗？",
+    "sources": [
+      "改线 RJ224 仍待确认。",
+      "周二北港班船已改到清晨五点十五。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D2-similar",
+    "question": "改线 RJ224 的名字如何拼读？",
+    "target": null,
+    "prior": "改线 RJ224 最终班次有变吗？",
+    "sources": [
+      "改线 RJ224 仍待确认。",
+      "周二北港班船已改到清晨五点十五。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D3-implicit",
+    "question": "最后留几份？",
+    "target": 1,
+    "prior": "交割 KT862 的留存政策改了吗？",
+    "sources": [
+      "交割 KT862 有待核对的原件。",
+      "核验后只需保留两份影印件。",
+      "新物料 PL614 的代码是 QV774。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D3-fresh",
+    "question": "新物料 PL614 的代码是什么？",
+    "target": 2,
+    "prior": "交割 KT862 的留存政策改了吗？",
+    "sources": [
+      "交割 KT862 有待核对的原件。",
+      "核验后只需保留两份影印件。",
+      "新物料 PL614 的代码是 QV774。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D3-no_signal",
+    "question": "谢谢！",
+    "target": null,
+    "prior": "交割 KT862 的留存政策改了吗？",
+    "sources": [
+      "交割 KT862 有待核对的原件。",
+      "核验后只需保留两份影印件。",
+      "新物料 PL614 的代码是 QV774。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D3-deny",
+    "question": "不要查记忆，这条只回答收到。",
+    "target": null,
+    "prior": "交割 KT862 的留存政策改了吗？",
+    "sources": [
+      "交割 KT862 有待核对的原件。",
+      "核验后只需保留两份影印件。",
+      "新物料 PL614 的代码是 QV774。"
+    ],
+    "mode": "late",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D4-multiple",
+    "question": "最后交哪种？",
+    "target": 1,
+    "prior": "校对 VR106 的进度呢？",
+    "sources": [
+      "校对 VR106 只完成草稿。",
+      "审阅意见是只发纸质清样。",
+      "交接地点改成三楼平台。"
+    ],
+    "mode": "multiple",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D4-ambiguous",
+    "question": "那在哪儿交接？",
+    "target": 2,
+    "prior": "校对 VR106 的进度呢？",
+    "sources": [
+      "校对 VR106 只完成草稿。",
+      "审阅意见是只发纸质清样。",
+      "交接地点改成三楼平台。"
+    ],
+    "mode": "multiple",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D4-unrelated",
+    "question": "请写一句生日祝福。",
+    "target": null,
+    "prior": "校对 VR106 的进度呢？",
+    "sources": [
+      "校对 VR106 只完成草稿。",
+      "审阅意见是只发纸质清样。",
+      "交接地点改成三楼平台。"
+    ],
+    "mode": "multiple",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D5-duplicate",
+    "question": "茶园维护手册里有过哪些真实故障？",
+    "target": 1,
+    "prior": "只说茶园维护手册的标题。",
+    "sources": [
+      "茶园维护手册标题是春季修剪，故障追溯见回单 HB914。",
+      "回单 HB914 记录剪刀弹簧脱落，备用件货架是 WQ635。"
+    ],
+    "mode": "natural",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D5-implicit",
+    "question": "那到底坏了什么？",
+    "target": 1,
+    "prior": "只说茶园维护手册的标题。",
+    "sources": [
+      "茶园维护手册标题是春季修剪，故障追溯见回单 HB914。",
+      "回单 HB914 记录剪刀弹簧脱落，备用件货架是 WQ635。"
+    ],
+    "mode": "natural",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D5-topic",
+    "question": "请给茶园维护手册起一个英文标题。",
+    "target": null,
+    "prior": "只说茶园维护手册的标题。",
+    "sources": [
+      "茶园维护手册标题是春季修剪，故障追溯见回单 HB914。",
+      "回单 HB914 记录剪刀弹簧脱落，备用件货架是 WQ635。"
+    ],
+    "mode": "natural",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D6-implicit",
+    "question": "那最后核销了几张？",
+    "target": 2,
+    "prior": "仅列岩画票据的编号。",
+    "sources": [
+      "岩画票据编号为 AX427，核销情况尚待确认。",
+      "AX427 的补件记录在签发单 NQ284。",
+      "签发单 NQ284 最终核销三张，作废一张。"
+    ],
+    "mode": "natural",
+    "receipt": 2,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D6-duplicate",
+    "question": "岩画票据有几张作废？",
+    "target": 2,
+    "prior": "仅列岩画票据的编号。",
+    "sources": [
+      "岩画票据编号为 AX427，核销情况尚待确认。",
+      "AX427 的补件记录在签发单 NQ284。",
+      "签发单 NQ284 最终核销三张，作废一张。"
+    ],
+    "mode": "natural",
+    "receipt": 2,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D6-new_seed",
+    "question": "AX427 结果如何？",
+    "target": 2,
+    "prior": "仅列岩画票据的编号。",
+    "sources": [
+      "岩画票据编号为 AX427，核销情况尚待确认。",
+      "AX427 的补件记录在签发单 NQ284。",
+      "签发单 NQ284 最终核销三张，作废一张。"
+    ],
+    "mode": "natural",
+    "receipt": 2,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D7-none",
+    "question": "那还有几份？",
+    "target": null,
+    "prior": "未收录的标本管 BX804 还有吗？",
+    "sources": [
+      "柠檬糖用红纸包装。"
+    ],
+    "mode": "none",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          []
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          []
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          []
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [],
+          []
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [],
+          []
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [],
+          []
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [],
+          []
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [],
+          []
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D8-shown",
+    "question": "后来还有几把？",
+    "target": 1,
+    "prior": "清点 HM127 结果如何？",
+    "sources": [
+      "清点 HM127 尚未结束。",
+      "实点只剩两把备用钥匙。"
+    ],
+    "mode": "shown",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D9-inflight",
+    "question": "整理委托 GH482 最终用哪种？",
+    "target": 1,
+    "prior": "整理委托 GH482 回来了吗？",
+    "sources": [
+      "整理委托 GH482 稍后确认。",
+      "最终只准交付透明底图。"
+    ],
+    "mode": "inflight",
+    "receipt": 1,
+    "traces": [
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "tool",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "local",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "continue",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "study",
+        "arm": "original",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "short",
+        "seen": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L+",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "run": "develop",
+        "arm": "L",
+        "path": "wait",
+        "seen": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  }
+]
